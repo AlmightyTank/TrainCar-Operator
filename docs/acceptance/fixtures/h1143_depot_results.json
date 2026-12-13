@@ -1,0 +1,327 @@
+{
+  "cases": [
+    {
+      "name": "genesis zero cash",
+      "ownedEngines": "1",
+      "ownedCars": "1",
+      "activeEngines": "1",
+      "activeCars": "1",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "loan": false,
+      "netHour": "1803478",
+      "aid": "602",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": true
+    },
+    {
+      "name": "depleted fuel",
+      "ownedEngines": "1",
+      "ownedCars": "10",
+      "activeEngines": "1",
+      "activeCars": "10",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "loan": false,
+      "netHour": "18359689",
+      "aid": "1205",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": true
+    },
+    {
+      "name": "degraded",
+      "ownedEngines": "1",
+      "ownedCars": "10",
+      "activeEngines": "1",
+      "activeCars": "10",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "loan": false,
+      "netHour": "18359689",
+      "aid": "111205",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": true
+    },
+    {
+      "name": "no cargo",
+      "ownedEngines": "1",
+      "ownedCars": "0",
+      "activeEngines": "1",
+      "activeCars": "0",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "loan": true,
+      "netHour": "1803478",
+      "aid": "1202",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": false
+    },
+    {
+      "name": "million engines",
+      "ownedEngines": "1000000",
+      "ownedCars": "0",
+      "activeEngines": "1",
+      "activeCars": "0",
+      "parkedEngines": "999999",
+      "parkedCars": "0",
+      "loan": true,
+      "netHour": "1803478",
+      "aid": "1202",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": false
+    },
+    {
+      "name": "million cargo",
+      "ownedEngines": "1",
+      "ownedCars": "1000000",
+      "activeEngines": "1",
+      "activeCars": "10",
+      "parkedEngines": "0",
+      "parkedCars": "999990",
+      "loan": false,
+      "netHour": "18359689",
+      "aid": "1205",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": false
+    },
+    {
+      "name": "astronomical viable",
+      "ownedEngines": "100000000000000000000",
+      "ownedCars": "1000000000000000000000",
+      "activeEngines": "100000000000000000000",
+      "activeCars": "1000000000000000000000",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "loan": false,
+      "netHour": "1835968900000000000000000000",
+      "aid": "11120500000000000000000000",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": true
+    },
+    {
+      "name": "astronomical cargo overload",
+      "ownedEngines": "1",
+      "ownedCars": "100000000000000000000",
+      "activeEngines": "1",
+      "activeCars": "10",
+      "parkedEngines": "0",
+      "parkedCars": "99999999999999999990",
+      "loan": false,
+      "netHour": "18359689",
+      "aid": "1205",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": false
+    },
+    {
+      "name": "astronomical excess engines",
+      "ownedEngines": "100000000000000000000",
+      "ownedCars": "1",
+      "activeEngines": "1",
+      "activeCars": "1",
+      "parkedEngines": "99999999999999999999",
+      "parkedCars": "0",
+      "loan": false,
+      "netHour": "1803478",
+      "aid": "1202",
+      "fundingMinutes": "15",
+      "entireOwnedConsistActive": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "genesis zero cash preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "genesis zero cash productive section",
+      "ok": true
+    },
+    {
+      "name": "genesis zero cash assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "genesis zero cash loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel productive section",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "degraded preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "degraded productive section",
+      "ok": true
+    },
+    {
+      "name": "degraded assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "degraded loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "no cargo preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "no cargo productive section",
+      "ok": true
+    },
+    {
+      "name": "no cargo assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "no cargo loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "million engines preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "million engines productive section",
+      "ok": true
+    },
+    {
+      "name": "million engines assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "million engines loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "million cargo preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "million cargo productive section",
+      "ok": true
+    },
+    {
+      "name": "million cargo assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "million cargo loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable productive section",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "astronomical cargo overload preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "astronomical cargo overload productive section",
+      "ok": true
+    },
+    {
+      "name": "astronomical cargo overload assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "astronomical cargo overload loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "astronomical excess engines preserved ownership",
+      "ok": true
+    },
+    {
+      "name": "astronomical excess engines productive section",
+      "ok": true
+    },
+    {
+      "name": "astronomical excess engines assistance <=15 minutes",
+      "ok": true
+    },
+    {
+      "name": "astronomical excess engines loan only when zero cargo",
+      "ok": true
+    },
+    {
+      "name": "reject overload atomically",
+      "ok": true
+    },
+    {
+      "name": "reject unfunded repair",
+      "ok": true
+    },
+    {
+      "name": "balanced reactivation",
+      "ok": true
+    },
+    {
+      "name": "bulk full reactivation",
+      "ok": true
+    },
+    {
+      "name": "reactivation no issuance",
+      "ok": true
+    },
+    {
+      "name": "astronomical aggregate reactivation",
+      "ok": true
+    },
+    {
+      "name": "recapture before restricted credit",
+      "ok": true
+    },
+    {
+      "name": "work receipt replay",
+      "ok": true
+    },
+    {
+      "name": "loan not owned or milestone eligible",
+      "ok": true
+    },
+    {
+      "name": "viable train uses ordinary route only",
+      "ok": true
+    },
+    {
+      "name": "detect cost suspension advantage",
+      "ok": true
+    }
+  ],
+  "total": 47,
+  "passed": 47,
+  "blockers": [
+    "Full reactivation of arbitrary pathological stock requires a complementary composition; balanced range reactivation is proven only for tested cases.",
+    "Depot cost suspension can reward deliberate composition failure; restricted credit and recapture alone do not prove strategy dominance.",
+    "Loan-backed no-cargo operation needs a durable exit and repeat-entry policy."
+  ]
+}
