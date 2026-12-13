@@ -31,3 +31,10 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-21 (P): typed energy pools, full-output tick demand, deterministic wear and repairs (OM-03–04). C/E/G resolve costs, initial fuel and batching.
 - DEC-22 (P): immutable serial intervals and exact integer aggregates, order-statistic index candidate (TS-01–05). G chooses numeric/storage implementation.
 - DEC-23 (O): C owns transaction prices, initial cash/fuel, deficit recovery; D owns mixed-era track adapters; E owns research and manufacturing; H approves pacing. DEC-08 is specified as a candidate, not final balance.
+
+## v0.0C candidates
+- DEC-24 (P): integer cents, atomic cash/reservations and fuel pricing (ECO-01–04); G durability.
+- DEC-25 (P): typed continuous cargo work and optional deterministic contracts (CG-01–03, FC-01–02).
+- DEC-26 (P): fixed marginal prices by family, paid basis and resale cap (PS-01–04); H pacing.
+- DEC-27 (P): standby and restricted recovery credit (ER-01–03); D depot, H incentives, E/G offline.
+- DEC-28 (O): final cargo and cosmic rates, unlock costs, manufacturing inputs, recovery viability and runtime budgets (D/E/G/H). DEC-09 and DEC-23 refined, not silently superseded.

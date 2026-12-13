@@ -29,3 +29,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## v0.0B gate
 [Detailed B acceptance](acceptance/V0.0B_ACCEPTANCE.md) maps TS, LOCO, RS and OM requirements to 16 future runtime scenarios and 14 golden fixtures. Documentation arithmetic checks are not gameplay test results. Preserve AC-01–15.
+
+## v0.0C gate
+[Detailed C acceptance](acceptance/V0.0C_ACCEPTANCE.md): 16 requirements mapped to 16 planned runtime tests and 21 executed arithmetic checks. Preserve AC-01–15 and B-AC01–16; runtime evidence remains pending.

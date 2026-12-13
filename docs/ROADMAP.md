@@ -5,8 +5,8 @@ Each slice depends on review/merge of its predecessor. Status is not equivalent 
 | Slice | Deliverables and exit gate | Status |
 |---|---|---|
 | v0.0A — Game Identity & Master Design | Five linked documents, TCO-01–15 and acceptance mapping; owner review | Merged (PR #1) |
-| v0.0B — Train Simulation & Rolling Stock | Ordered consist model, stock catalog, traction/weight/speed/energy/condition formulas, placement and invariants, golden fixtures | Candidate |
-| v0.0C — Economy & Cargo Systems | Currency, deterministic ledger, cargo throughput, contracts, costs, bulk prices/refunds, deficit recovery and balance fixtures | Pending |
+| v0.0B — Train Simulation & Rolling Stock | Ordered consist model, stock catalog, traction/weight/speed/energy/condition formulas, placement and invariants, golden fixtures | Merged (PR #2) |
+| v0.0C — Economy & Cargo Systems | Currency, deterministic ledger, cargo throughput, contracts, costs, bulk prices/refunds, deficit recovery and balance fixtures | Candidate |
 | v0.0D — World & Cosmic Progression | Fixed physical length thresholds, milestone unlock dependencies, environment catalog, Earth transition and persistence tests | Pending |
 | v0.0E — Research, Upgrades & Automation | Research DAG, manufacturing recipes/queues, automation rules and spending caps, offline earning policy and fixtures | Pending |
 | v0.0F — Visual Design & User Interface | Side-scrolling art/asset plan, virtualized navigation, responsive screen layouts, accessibility and input acceptance | Pending |

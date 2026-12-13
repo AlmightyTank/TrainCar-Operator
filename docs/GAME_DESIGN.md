@@ -55,3 +55,6 @@ See [decisions](DECISIONS.md), [roadmap](ROADMAP.md) and [acceptance](ACCEPTANCE
 
 ## v0.0B refinement candidate
 See [train simulation](TRAIN_SIMULATION.md), [rolling stock](ROLLING_STOCK.md), [locomotives](LOCOMOTIVES.md), [operating mechanics](OPERATING_MECHANICS.md) and [B acceptance](acceptance/V0.0B_ACCEPTANCE.md). No inherited requirement is superseded.
+
+## v0.0C refinement candidate
+See [economy](ECONOMY.md), [cargo](CARGO_SYSTEMS.md), [contracts](FREIGHT_CONTRACTS.md), [pricing](PRICING_AND_SCALING.md), [recovery](ECONOMIC_RECOVERY.md) and [C acceptance](acceptance/V0.0C_ACCEPTANCE.md). B merged PR #2; preserve all inherited IDs and normal operating formulas. C standby is a separate mode.
