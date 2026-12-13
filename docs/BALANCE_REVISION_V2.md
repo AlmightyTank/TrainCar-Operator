@@ -75,3 +75,6 @@ Affected PS-02/03, ECO-01/02/03, TS-04, MF-01/02, UP-01/02, AU-02/03/04, ER-02/I
 
 ## H.1.1 batch 4.2
 [Batch 4.2](LENGTH_PRICING_AND_RECOVERY.md): proposed exact length interpolation, seven mixed profiles; finite rescue not practical at astronomical overload, no activation.
+
+## H.1.1 batch 4.3
+[Batch 4.3](RECOVERY_DEPOT_AND_REACTIVATION.md): candidate custody and viability guard; no final approval.

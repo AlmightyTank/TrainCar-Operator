@@ -93,3 +93,7 @@ No mandatory reset, forced online service or paid world may be introduced throug
 ## H.1.1 batch 4.2
 - DEC-61 (P): lifetime issued millimeter surcharge, interpolation of HC prefix, no sale reset; conversion length accounting pending.
 - DEC-62 (O): temporary recovery equipment proves finite reference funding but pathological duration and repeat incentives fail; consider explicit custody/reactivation amendment.
+
+## H.1.1 batch 4.3
+- DEC-63 (P): depot custody and progressive reactivation, no free length or ordinary cash.
+- DEC-64 (O): viability guard changes manual overload policy; practical full reactivation and repeat loan guarantee unresolved.

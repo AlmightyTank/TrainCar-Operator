@@ -65,3 +65,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## H.1.1 batch 4.2
 [HL-01–04](LENGTH_PRICING_AND_RECOVERY.md): 47/47 length assertions, 40/40 recovery assertions including detected residual defect, seven conserving profiles. Practical severe recovery gate FAIL.
+
+## H.1.1 batch 4.3
+[HD-01–05](RECOVERY_DEPOT_AND_REACTIVATION.md): 63 reference assertions; minimum productive service passes, full guarantee and anti-repeat remain blocked.

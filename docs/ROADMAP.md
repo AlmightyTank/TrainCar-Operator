@@ -33,3 +33,6 @@ H.1.1 batch 4.1 reference audit committed; severe recovery guarantee and mixed-f
 
 ## H.1.1 batch 4.2
 H.1.1 batch 4.2 reference audit committed. Practical severe recovery and anti-repeat proof still block final approval; length-based candidate pending review. I blocked.
+
+## H.1.1 batch 4.3
+H.1.1 batch 4.3 depot reference committed. Owner decision needed on minimum productive recovery vs full-consist guarantee and mutation restrictions; I blocked.

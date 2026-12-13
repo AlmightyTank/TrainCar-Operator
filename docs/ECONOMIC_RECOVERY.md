@@ -10,3 +10,6 @@ Fuel shortage: buy/refuel or package. Insufficient power: unload, add distribute
 
 ## v0.0D proposed ER-02 refinement
 [IF-04](INFRASTRUCTURE.md) supersedes only candidate rescue search and package selection: universal depot, finite conservative block bound, all necessary repairs, all fuel pools, restricted operating reserve. Other ER-01–03 constraints preserved; no cash conversion or normal-mode formula change. Pending D review and H/G validation.
+
+## H.1.1 batch 4.3
+[HD-01–05](RECOVERY_DEPOT_AND_REACTIVATION.md) proposes custody and reactivation amendment; inherited recovery rules unchanged pending owner approval.
