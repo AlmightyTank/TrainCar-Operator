@@ -2,7 +2,7 @@
 Status P: candidate analysis, NOT activation. All inherited identifiers and live catalogs preserved. Batch 4 reference audit complete; balance approval blocked by service/freight recalibration and severe-recovery incentive defect. No claim of full gameplay validation.
 
 ## HS-01 — Vehicle-level economics
-[Service reference](acceptance/fixtures/h11_services_reference.mjs), [results](acceptance/fixtures/h11_services_results.json). 126 family-level rows (21 families × levels 0–5), exact existing upgrade factors and base-step prices. Locomotive comparison uses conservative full 20km/s-in-mm/s target of 20000 mm/s at r30 with max fully loaded C01 support; the unit is 20 m/s, not 20 km/s. Capital includes surcharge, full support stock and base upgrade cost. Car comparison assumes full-speed full-condition revenue and excludes extra traction capital. Thus not a matched-cash fleet trajectory; relative rankings indicate potential dominance, not a guarantee. Earth nominal acquisition counter used as common comparison position, not actual unlock availability (L07–09 remain gated).
+[Service reference](acceptance/fixtures/h11_services_reference.mjs), [results](acceptance/fixtures/h11_services_results.json). 126 family-level rows (21 families × levels 0–5), exact existing upgrade factors and base-step prices. Locomotive comparison uses conservative full 20 m/s target (20000 mm/s) at r30 with max fully loaded C01 support. Capital includes surcharge, full support stock and base upgrade cost. Car comparison assumes full-speed full-condition revenue and excludes extra traction capital. Thus not a matched-cash fleet trajectory; relative rankings indicate potential dominance, not a guarantee. Earth nominal acquisition counter used as common comparison position, not actual unlock availability (L07–09 remain gated).
 | Family | Level 0 steady net cents/h | Capital cents | Ideal payback h |
 |---|---:|---:|---:|
 | L01 | 22038847 | 4550800453 | 207 |
@@ -67,3 +67,6 @@ If repaired fully loaded consist fails positive margin or minimum 50% speed, IF-
 
 ## H.1.1 batch 4.1
 [Batch 4.1](MIXED_FLEET_AND_RECOVERY_REFINEMENT.md): retain HS-05 rejection, ordinary aid separate from severe depot candidate. Mixed-fleet results and remaining blockers recorded.
+
+## Current design status
+Historical HS candidate results remain evidence; approved FE/HR design supersedes them. See [final calibration](FINAL_ECONOMIC_CALIBRATION.md).
