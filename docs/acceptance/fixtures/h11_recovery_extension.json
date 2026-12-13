@@ -1,0 +1,220 @@
+{
+  "scenarios": [
+    {
+      "name": "zero cash",
+      "fullFuelTarget": "600",
+      "fuelToBuy": "0",
+      "startupReserve": "602",
+      "revisedAidPackage": "602",
+      "minutes": "15",
+      "severeStockHours": "0"
+    },
+    {
+      "name": "depleted fuel",
+      "fullFuelTarget": "600",
+      "fuelToBuy": "600",
+      "startupReserve": "605",
+      "revisedAidPackage": "1205",
+      "minutes": "15",
+      "severeStockHours": "0"
+    },
+    {
+      "name": "degraded engines",
+      "fullFuelTarget": "600",
+      "fuelToBuy": "600",
+      "startupReserve": "605",
+      "revisedAidPackage": "11205",
+      "minutes": "15",
+      "severeStockHours": "0"
+    },
+    {
+      "name": "extreme overload",
+      "fullFuelTarget": "72001200",
+      "fuelToBuy": "72001200",
+      "startupReserve": "72934540",
+      "revisedAidPackage": "144935740",
+      "minutes": "15",
+      "severeStockHours": "251"
+    },
+    {
+      "name": "excess operating expenses",
+      "fullFuelTarget": "696000600",
+      "fuelToBuy": "696000600",
+      "startupReserve": "698467272",
+      "revisedAidPackage": "1394467872",
+      "minutes": "15",
+      "severeStockHours": "344"
+    },
+    {
+      "name": "unprofitable composition",
+      "fullFuelTarget": "1200",
+      "fuelToBuy": "1200",
+      "startupReserve": "1207",
+      "revisedAidPackage": "2407",
+      "minutes": "15",
+      "severeStockHours": "1"
+    },
+    {
+      "name": "astronomical viable deficit",
+      "fullFuelTarget": "60000000000000000000000",
+      "fuelToBuy": "60000000000000000000000",
+      "startupReserve": "60500000000000000000000",
+      "revisedAidPackage": "2120500000000000000000000",
+      "minutes": "15",
+      "severeStockHours": "0"
+    },
+    {
+      "name": "astronomical overload",
+      "fullFuelTarget": "7200000000000000001200",
+      "fuelToBuy": "7200000000000000001200",
+      "startupReserve": "7293333333333333334540",
+      "revisedAidPackage": "14493333333333333335740",
+      "minutes": "15",
+      "severeStockHours": "1661"
+    }
+  ],
+  "rates": [
+    {
+      "id": "C01",
+      "old": "511",
+      "candidate": "511",
+      "length": "20000",
+      "premium": 100
+    },
+    {
+      "id": "C02",
+      "old": "700",
+      "candidate": "482",
+      "length": "18000",
+      "premium": 105
+    },
+    {
+      "id": "C03",
+      "old": "1000",
+      "candidate": "551",
+      "length": "20000",
+      "premium": 108
+    },
+    {
+      "id": "C04",
+      "old": "1400",
+      "candidate": "618",
+      "length": "22000",
+      "premium": 110
+    },
+    {
+      "id": "C05",
+      "old": "2200",
+      "candidate": "686",
+      "length": "24000",
+      "premium": 112
+    },
+    {
+      "id": "C06",
+      "old": "3400",
+      "candidate": "646",
+      "length": "22000",
+      "premium": 115
+    },
+    {
+      "id": "C07",
+      "old": "1600",
+      "candidate": "662",
+      "length": "24000",
+      "premium": 108
+    },
+    {
+      "id": "C08",
+      "old": "5000",
+      "candidate": "763",
+      "length": "26000",
+      "premium": 115
+    }
+  ],
+  "counterexample": {
+    "name": "engine-only million-vehicle consist",
+    "normalNetHour": "-36101000000",
+    "restrictedWorkPerHour": "1669060967301",
+    "result": "FAIL: size-only depot work can reward deliberately unprofitable composition"
+  },
+  "checks": [
+    {
+      "name": "zero cash post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "degraded engines post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "extreme overload post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "excess operating expenses post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "unprofitable composition post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable deficit post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload post-acquisition fuel and reserve",
+      "ok": true
+    },
+    {
+      "name": "rate bound C01",
+      "ok": true
+    },
+    {
+      "name": "rate bound C02",
+      "ok": true
+    },
+    {
+      "name": "rate bound C03",
+      "ok": true
+    },
+    {
+      "name": "rate bound C04",
+      "ok": true
+    },
+    {
+      "name": "rate bound C05",
+      "ok": true
+    },
+    {
+      "name": "rate bound C06",
+      "ok": true
+    },
+    {
+      "name": "rate bound C07",
+      "ok": true
+    },
+    {
+      "name": "rate bound C08",
+      "ok": true
+    },
+    {
+      "name": "no cash benefit from repeatedly recaptured operating grant",
+      "ok": true
+    },
+    {
+      "name": "after full recapture normal margin restored",
+      "ok": true
+    },
+    {
+      "name": "detect severe-work incentive defect",
+      "ok": true
+    }
+  ],
+  "passed": 19,
+  "total": 19
+}
