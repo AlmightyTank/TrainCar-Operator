@@ -38,3 +38,10 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-26 (P): fixed marginal prices by family, paid basis and resale cap (PS-01–04); H pacing.
 - DEC-27 (P): standby and restricted recovery credit (ER-01–03); D depot, H incentives, E/G offline.
 - DEC-28 (O): final cargo and cosmic rates, unlock costs, manufacturing inputs, recovery viability and runtime budgets (D/E/G/H). DEC-09 and DEC-23 refined, not silently superseded.
+
+## v0.0D candidates
+- DEC-29 (P): 18 fixed milestones, exact mm and permanent free entitlements; WP-01–04, EC-01–02, CC-01–02. H pacing.
+- DEC-30 (P): universal mixed-era fictional adapters and optional infrastructure costs, IF-01–03.
+- DEC-31 (P): 24 environments including depot, ENV-01–02; F art.
+- DEC-32 (P): ER-02 rescue refinement, finite bound and all-pool restricted reserve, IF-04; G/H validation.
+- DEC-33 (O): cosmic cargo extensions, research, balance and visual implementation (E/F/G/H). Preserve DEC-10/23/27 history.
