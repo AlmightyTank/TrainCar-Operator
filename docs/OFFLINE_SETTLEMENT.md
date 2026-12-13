@@ -1,0 +1,9 @@
+# v0.0G — Offline settlement
+## OS-01 (R/P) — Planning
+OP-01–03 UTC integer seconds candidate range 0..253402300799; invalid zero reward/no high-water change. elapsed=max(0,now-highWater), credited=min(elapsed,28800) if enabled else zero, discard remainder. Atomically persist max(old,now), interval (saveId,checkpointId,startTick,endTick=start+credited), cursor=start and original policy flags before work. Normal checkpoint high-water uses validated wall maxima and monotonic elapsed without double count. Pause/exit checkpoint. Finish pending before new elapsed. No reset on rollback, no perfect offline clock trust; H tests forward-clock abuse.
+
+## OS-02 (R/P) — Chunk settlement
+Reference one-second SI-01 ticks from cursor to end, same authorized flags, no manual replay. Candidate chunk <=120 logical ticks, work slice <=8ms (yield after indivisible tick, long tick diagnostic). Commit staged state/receipts/cursor generation before progress reporting. Crash discards uncommitted chunk, restores durable cursor. Storage failure stops, last valid generation and pending retained. Terminal receipt/summary once at end. Replayed complete interval no-op, overlap only uncommitted suffix after identity/range validation; conflicting metadata rejects. Standby contracts expire in credited ticks only.
+
+## OS-03 (R/P) — Batching
+One-tick oracle until proof. Split at command, policy cadence/epoch, fuel threshold, upkeep debit, target speed, load/condition, wear/repair, research/manufacturing completion, contract deadline/completion, recovery cycle, milestone or resource limit. Constant nonnegative rate x, divisor d, remainder r: n ticks pay floor((r+n*x)/d), remainder mod d; valid only without intermediate eligibility/affordability or receipt-order changes. Preserve logical receipt identity/ordered commitment and full state hash, else use oracle. No skipped fuel or expenses/multiplier. Runtime exact full-state and crash-boundary tests mandatory.

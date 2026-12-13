@@ -59,3 +59,10 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-41 (P): train-first responsive shell, exact navigation and command lifecycle (UI/NV).
 - DEC-42 (P): 44px targets, 100–200% text, contrast and input matrix, reduced motion (IA/UX).
 - DEC-43 (O): G final device budgets, renderer and accessibility capabilities; owner art style and asset licensing before production. Prior decisions preserved.
+
+## v0.0G candidates
+- DEC-44 (P): pure GDScript base-10000 exact integers, AVL rope and bounded resource failure.
+- DEC-45 (P): single writer, staged tick, command receipts.
+- DEC-46 (P): canonical JSON SHA-256, two generations, durable offline cursor.
+- DEC-47 (P): Compatibility renderer, platform adapters and provisional budgets.
+- DEC-48 (O): engine pin, actual durability, receipt growth, performance and H pacing; earlier decisions preserved.

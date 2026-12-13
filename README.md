@@ -5,7 +5,7 @@ One continuous train. Earth first. The universe next.
 A single-player, offline-first, 2D side-scrolling incremental train tycoon planned for Windows, Android and Web using Godot 4.x and GDScript. Build a train long enough to encircle Earth, then extend it into space without resetting progress.
 
 ## Planning status
-v0.0A merged (PR #1); v0.0B merged (PR #2); v0.0C merged (PR #3); v0.0D merged (PR #4); v0.0E merged (PR #5); v0.0F design candidate. Gameplay is not implemented.
+v0.0A merged (PR #1); v0.0B merged (PR #2); v0.0C merged (PR #3); v0.0D merged (PR #4); v0.0E merged (PR #5); v0.0F merged (PR #6); v0.0G design candidate. Gameplay is not implemented.
 
 - [Master game design](docs/GAME_DESIGN.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -55,3 +55,15 @@ No hosted dependencies, CI workflows, commercial SDKs or deployment are authoriz
 - [INPUT_ACCESSIBILITY.md](docs/INPUT_ACCESSIBILITY.md)
 - [TUTORIAL_UX.md](docs/TUTORIAL_UX.md)
 - [V0.0F_ACCEPTANCE.md](docs/acceptance/V0.0F_ACCEPTANCE.md)
+
+## Technical planning
+- [TECHNICAL_ARCHITECTURE.md](docs/TECHNICAL_ARCHITECTURE.md)
+- [EXACT_ARITHMETIC.md](docs/EXACT_ARITHMETIC.md)
+- [AGGREGATED_TRAIN_STORAGE.md](docs/AGGREGATED_TRAIN_STORAGE.md)
+- [SIMULATION_ENGINE.md](docs/SIMULATION_ENGINE.md)
+- [COMMAND_PROTOCOL.md](docs/COMMAND_PROTOCOL.md)
+- [SAVE_PERSISTENCE.md](docs/SAVE_PERSISTENCE.md)
+- [OFFLINE_SETTLEMENT.md](docs/OFFLINE_SETTLEMENT.md)
+- [PLATFORM_ARCHITECTURE.md](docs/PLATFORM_ARCHITECTURE.md)
+- [PERFORMANCE_BUDGETS.md](docs/PERFORMANCE_BUDGETS.md)
+- [V0.0G_ACCEPTANCE.md](docs/acceptance/V0.0G_ACCEPTANCE.md)
