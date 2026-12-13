@@ -21,3 +21,6 @@ No GitHub Actions, paid services, deployment or commercial integration authorize
 H.1 — Economic Rebalancing & Progression Pacing: candidate reference and specifications; owner review and unresolved design corrections required before v0.0I. H.1 is a refinement of H, not a tenth denominator milestone.
 
 H.1.1 batch 2: order-neutral pricing and terrestrial reference candidate committed; batch 3 cosmic/frontier, batch 4 services/recovery, batch 5 approval remain. I blocked.
+
+## H.1.1 batch 3
+H.1.1 batch 3 cosmic/frontier reference and specification committed. Batch 4 manufacturing/research/recovery, batch 5 final approval remain. I blocked.

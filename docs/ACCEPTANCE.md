@@ -53,3 +53,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## H.1.1 batch 2 reference gate
 [HT-01–04](TERRESTRIAL_CALIBRATION.md): 1842 passing integrity assertions, 15 calibration trials and six active terrestrial windows. No runtime acceptance; cosmic and recovery pending.
+
+## H.1.1 batch 3
+[HC-01–04 cosmic reference gate](COSMIC_CALIBRATION.md): 44/44 reference assertions, six cosmic windows met, actual runtime and F:100 crossing pending.

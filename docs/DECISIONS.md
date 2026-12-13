@@ -78,3 +78,6 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-54 (O): first-purchase exception, recovery-rate correction, actual diverse compositions/automation and owner activation approval.
 
 - DEC-55 (P): replace order-dependent candidate with common additive acquisition surcharge; terrestrial anchor calibration only, full surcharge on manufacture and conversion. Owner approval pending.
+
+## H.1.1 batch 3
+- DEC-56 (P): extended common surcharge schedule with positive constant tail; choose near-730-day candidate over lower unconstrained aggregate error. Approval and batch 4 anti-abuse review pending.

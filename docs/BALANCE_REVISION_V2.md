@@ -63,3 +63,6 @@ Affected PS-02/03, ECO-01/02/03, TS-04, MF-01/02, UP-01/02, AU-02/03/04, ER-02/I
 
 ## H.1.1 batch 2
 [Terrestrial candidate](TERRESTRIAL_CALIBRATION.md) validates introductory purchase reference and order-neutral surcharge; manufacturing full surcharge proposal, no activated catalog change. First-purchase and mixed quote issues addressed in reference design, runtime/cosmic and other economy gates pending.
+
+## H.1.1 batch 3
+[HC-01–04](COSMIC_CALIBRATION.md) selected full terrestrial/cosmic surcharge schedule; provisional, service/recovery and activation pending.

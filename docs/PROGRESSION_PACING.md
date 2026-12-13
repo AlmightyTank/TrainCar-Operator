@@ -53,3 +53,6 @@ Actual genesis cash/stock/coal, one-second acceleration first hour, traction and
 
 ## H.1.1 terrestrial follow-up
 [HT-03](TERRESTRIAL_CALIBRATION.md): 6/6 active terrestrial windows, failed casual early cases retained. Prior cosmic weighted-model results not transferable to additive pricing; recalibrate next.
+
+## H.1.1 batch 3
+[Cosmic results](COSMIC_CALIBRATION.md): six cosmic windows met, Galactic 731.96d, frontier 10 reached, frontier 100 not reached in bounded model. Sensitivity failures retained.

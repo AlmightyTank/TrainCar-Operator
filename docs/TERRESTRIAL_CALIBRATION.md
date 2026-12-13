@@ -42,3 +42,6 @@ Casual early targets fail; 75% utilization near upper Earth bound; passive no pu
 
 ## HT-04 — Integrity evidence and next gate
 [Order-neutral source](acceptance/fixtures/h11_order_neutral_reference.mjs), [results](acceptance/fixtures/h11_order_neutral_results.json): 1842/1842 assertions, 1680 cross-family partition/permutation fixtures across eight positions, 147 kit guard fixtures, positive boundary and fixed-ratio affordability. Original 20 C01+2 L01 discrepancy eliminated: 59191518 cents in one or two batches under new curve. Mathematical telescoping proves same contiguous total for all sizes; fixtures do not prove runtime state/receipt behavior. Cosmic anchor fitting, frontier, high-value family dominance, actual service/automation, recovery, migration and approval still open. No engine or paid CI.
+
+## H.1.1 batch 3
+[HC-01–04](COSMIC_CALIBRATION.md) extends the same terrestrial anchors; selected active terrestrial crossings reproduced.

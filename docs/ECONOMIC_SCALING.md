@@ -22,3 +22,6 @@ Constant fixed marginal, linear and quadratic marginal, revenue /10, and researc
 
 ## H.1.1 terrestrial candidate
 [HT-01–04](TERRESTRIAL_CALIBRATION.md) proposes common additive surcharge instead of per-family weighted prefix. Old candidate retained as historical rejected trial. Cosmic anchors pending.
+
+## H.1.1 batch 3
+[Cosmic calibration](COSMIC_CALIBRATION.md) extends additive candidate with constant positive tail; old weighted candidate remains historical.
