@@ -32,3 +32,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## v0.0C gate
 [Detailed C acceptance](acceptance/V0.0C_ACCEPTANCE.md): 16 requirements mapped to 16 planned runtime tests and 21 executed arithmetic checks. Preserve AC-01–15 and B-AC01–16; runtime evidence remains pending.
+
+## v0.0D gate
+[Detailed D acceptance](acceptance/V0.0D_ACCEPTANCE.md): 15 requirements, 15 future runtime tests, 18 executed reference checks. Preserve earlier IDs; runtime validation pending.

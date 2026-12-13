@@ -1,0 +1,16 @@
+# v0.0D — World progression
+
+R = inherited/requested constraint; P = proposed rule or balancing value, pending review; O = unresolved integration. All numeric thresholds, costs and route profiles are P. Preserve all A–C requirement and catalog IDs.
+
+## WP-01 (R) — Authority
+Immutable IDs Wxx (world), Exx (environment), Ixx (infrastructure), Mxx (milestone); no reuse. Versioned catalog and save carry current world/environment, route, owned entitlements, achieved milestone set, unique achievement receipts, revision and frontier high-water index. Length L=sum(q*configuredLengthMm) per TS-02 using arbitrary-precision integer mm, including locomotives and coupler allowance. Distance traveled, count, lifetime cargo and length are separate. Current length may decrease; achievements and eligibility never regress. Show actual length and next unearned threshold, not count-derived progress.
+
+## WP-02 (R/P) — Unlock order
+Genesis W00/I00/E01, L01/C01 eligible, no milestone. After accepted length-changing mutation evaluate M01–M18 in order, inclusive L>=threshold; M01 has no predecessor, others require preceding M. Grant all crossed milestones, not just highest. Each grants permanent matching world eligibility and free baseline infrastructure entitlement plus named catalog eligibility (not research completion or free stock). Earned eligibility is never revoked. Receipt key (saveId,milestoneId); no cash, fuel, vehicles or research reward; replay is no-op. No paid or research gate on length achievement; starter vehicles remain expandable at every stage. Actual vehicle purchasing retains TS-04, B catalog and E research requirements. Unlock never switches active route automatically.
+
+## WP-03 (R/P) — Route entry and Earth transition
+EnterWorld(world,environment,expectedRevision,commandId) validates entitlement, environment mapping, infrastructure and active contract compatibility at tick boundary. Compatible contracts retain reservations, deadlines, progress; incompatible ones reject atomically until explicitly cancelled under FC-02. No implicit unloading, energy discard, conversion, payout or refuel. Preserve every vehicle ID/order/condition/load, cash/reservations/ledger, fuel/energy, research, achievements, statistics, remainders and save identity. Only world/route, scenery seed and revision change. Next normal tick uses new route inputs to OM-01/02. M06 celebrates Earth once and unlocks orbital gateway; M07 lunar arrival later. Return to previously unlocked worlds free, no credited travel or revenue from switching. No mandatory reset, forced purchase, paid expansion or online dependency.
+
+## WP-04 (R) — Restore and extension
+G must validate catalog version, prerequisite closure and achievement receipts, retain unlocked worlds even when current length is shorter. Do not regenerate rewards from restore. Unknown/corrupt IDs fail closed with checkpoint recovery. Append future IDs through versioned migrations; do not retroactively change earned threshold meanings. Frontier compact high-water receipt range per CC-02. No designed maximum length.
+See [Earth](EARTH_CAMPAIGN.md), [cosmic](COSMIC_CAMPAIGN.md), [environments](ENVIRONMENTS.md), [infrastructure](INFRASTRUCTURE.md), [acceptance](acceptance/V0.0D_ACCEPTANCE.md).

@@ -58,3 +58,6 @@ See [train simulation](TRAIN_SIMULATION.md), [rolling stock](ROLLING_STOCK.md), 
 
 ## v0.0C refinement candidate
 See [economy](ECONOMY.md), [cargo](CARGO_SYSTEMS.md), [contracts](FREIGHT_CONTRACTS.md), [pricing](PRICING_AND_SCALING.md), [recovery](ECONOMIC_RECOVERY.md) and [C acceptance](acceptance/V0.0C_ACCEPTANCE.md). B merged PR #2; preserve all inherited IDs and normal operating formulas. C standby is a separate mode.
+
+## v0.0D refinement candidate
+See [world progression](WORLD_PROGRESSION.md), [Earth](EARTH_CAMPAIGN.md), [cosmic](COSMIC_CAMPAIGN.md), [environments](ENVIRONMENTS.md), [infrastructure](INFRASTRUCTURE.md) and [D acceptance](acceptance/V0.0D_ACCEPTANCE.md). C merged PR #3. IF-04 explicitly refines ER-02 rescue package; normal operating and economic formulas unchanged.

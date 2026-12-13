@@ -7,3 +7,6 @@ Always offer local station service while in standby, irrespective of route, powe
 
 ## ER-03 (R) — Recovery cases
 Fuel shortage: buy/refuel or package. Insufficient power: unload, add distributed engines, or package. Zero cash: restricted work. Degraded engines: repair at rest. Excessive costs/unprofitable composition: standby, reconfigure, package. All cases retain save and existing assets unless voluntarily sold; no prestige or mandatory payment. No debt; no negative balances. No automatic teleport in normal mode; depot is fictional rescue service, D defines route presentation. No claim of runtime validation.
+
+## v0.0D proposed ER-02 refinement
+[IF-04](INFRASTRUCTURE.md) supersedes only candidate rescue search and package selection: universal depot, finite conservative block bound, all necessary repairs, all fuel pools, restricted operating reserve. Other ER-01–03 constraints preserved; no cash conversion or normal-mode formula change. Pending D review and H/G validation.
