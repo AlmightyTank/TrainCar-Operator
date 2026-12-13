@@ -130,3 +130,6 @@
 
 ## RA-02 (R/P) — Gates
 Development: local slice tests, exact oracle, deterministic replay, regression, no unresolved corruption/ledger failure. Alpha: core playable, all stock, economy/cargo, Earth path, save restore, input smoke; numerical rules explicitly approved. Beta: all worlds, research, manufacture, automation/offline/recovery, 24 environments, 16 screens, exact stress and platform exports. RC: all applicable IDs evidenced; fault injection, accessibility, privacy/license review, no critical/high unresolved defects, owner art/balance approval. Production: signed/versioned package, rollback plan, Windows/Android/Web smoke, commercial store approval if enabled, support/export instructions. No deployment authorized by H. Evidence build/device/fixture/expected/actual/log/owner/status. Reference checks never substitute runtime tests.
+
+## H.1 supplement
+[H1-AC01–09](acceptance/V0.0H1_ACCEPTANCE.md) extend the matrix; prior IDs preserved. Candidate activation and runtime acceptance pending.

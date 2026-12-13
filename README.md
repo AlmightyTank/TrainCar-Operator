@@ -81,3 +81,9 @@ No hosted dependencies, CI workflows, commercial SDKs or deployment are authoriz
 - [IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md)
 - [V0.0H_ACCEPTANCE.md](docs/acceptance/V0.0H_ACCEPTANCE.md)
 - [V0.0H_BALANCE_REFERENCE.md](docs/acceptance/V0.0H_BALANCE_REFERENCE.md)
+
+## H.1 pacing review
+- [Progression pacing](docs/PROGRESSION_PACING.md)
+- [Economic scaling](docs/ECONOMIC_SCALING.md)
+- [Candidate V2](docs/BALANCE_REVISION_V2.md)
+- [H.1 acceptance](docs/acceptance/V0.0H1_ACCEPTANCE.md)

@@ -47,3 +47,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## v0.0H gate
 [Detailed H acceptance](acceptance/V0.0H_ACCEPTANCE.md), [balance references](acceptance/V0.0H_BALANCE_REFERENCE.md) and [consolidated matrix](RELEASE_ACCEPTANCE.md): 123 inherited acceptance rows, 21 new requirements, 24 passing reference checks. Pacing proxy fails target; runtime and commercial validation pending. No inherited formula changes.
+
+## H.1 gate
+[H.1 acceptance](acceptance/V0.0H1_ACCEPTANCE.md): nine new criteria, 252 catalog checks; reference timing and remaining blockers recorded. No approval of V2.

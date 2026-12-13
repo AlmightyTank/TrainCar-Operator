@@ -72,3 +72,7 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-50 (P): cosmetic-only optional rewards and USD4.99 one-time premium; no gameplay gates.
 - DEC-51 (O): channel, audience, consent, price, restoration and legal/platform review before commercial enablement.
 - DEC-52 (P): consolidated traceability and decomposed implementation roadmap, runtime gates pending. Preserve earlier decisions.
+
+## H.1 candidates
+- DEC-53 (P): smooth global acquisition-weight prefix, explicit version and immutable position counter; mixed quote calibration pending.
+- DEC-54 (O): first-purchase exception, recovery-rate correction, actual diverse compositions/automation and owner activation approval.

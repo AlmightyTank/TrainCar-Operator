@@ -17,3 +17,5 @@ Each slice depends on review/merge of its predecessor. Status is not equivalent 
 A–H are specification-only; I is foundation implementation, not gameplay. After I: v0.1 core simulation; v0.2 rolling stock; v0.3 economy; v0.4 visual environments; v0.5 research; v0.6 automation and offline; v0.7 Earth; v0.8 Beyond Earth; v0.9 balance/optimization; v1.0 release. These implementation phases are provisional and will be decomposed after planning.
 
 No GitHub Actions, paid services, deployment or commercial integration authorized by A. Subsequent slices require explicit authorization for cost-bearing services. Completion reporting: approved merged slices / 9; no credit for draft, open PR or unverified work.
+
+H.1 — Economic Rebalancing & Progression Pacing: candidate reference and specifications; owner review and unresolved design corrections required before v0.0I. H.1 is a refinement of H, not a tenth denominator milestone.
