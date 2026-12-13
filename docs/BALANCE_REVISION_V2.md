@@ -66,3 +66,6 @@ Affected PS-02/03, ECO-01/02/03, TS-04, MF-01/02, UP-01/02, AU-02/03/04, ER-02/I
 
 ## H.1.1 batch 3
 [HC-01–04](COSMIC_CALIBRATION.md) selected full terrestrial/cosmic surcharge schedule; provisional, service/recovery and activation pending.
+
+## H.1.1 batch 4
+[HS-01–06](SERVICE_AND_RECOVERY_CALIBRATION.md): candidate length-normalized freight rates, capacity50 factory and work reduction, revised counter/quote policy and ordinary recovery assistance. Severe size-based recovery rejected; advanced fleet calibration and final approval pending.

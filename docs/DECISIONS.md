@@ -81,3 +81,7 @@ No mandatory reset, forced online service or paid world may be introduced throug
 
 ## H.1.1 batch 3
 - DEC-56 (P): extended common surcharge schedule with positive constant tail; choose near-730-day candidate over lower unconstrained aggregate error. Approval and batch 4 anti-abuse review pending.
+
+## H.1.1 batch 4
+- DEC-57 (P): full common surcharge at manufacture settlement, issue-only acquisition counter, conversion priced without increment, completion re-quote. Candidate factory50 and rate/upgrade adjustments.
+- DEC-58 (O): ordinary recovery 15min funding reference, severe size-based credit rejected for deliberate-failure incentive; safe practical alternative required.

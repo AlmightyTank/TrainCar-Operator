@@ -166,3 +166,6 @@ One C12 at 5 work/h: time=720*work; savings=B-kit; ideal factory payback=ceil(50
 | C10 | 360000 | 24 | 17280 | 240000 | 360000 |
 | C11 | 900000 | 60 | 43200 | 600000 | 360000 |
 | C12 | 3000000 | 200 | 144000 | 2000000 | 360000 |
+
+## H.1.1 batch 4
+[H.1.1 service analysis](SERVICE_AND_RECOVERY_CALIBRATION.md): 189 manufacturing comparisons and 138-node exogenous world-gated desk schedule. Candidate capacity50 and work divisor250000 pending actual simulation.

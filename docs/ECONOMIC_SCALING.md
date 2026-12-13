@@ -25,3 +25,6 @@ Constant fixed marginal, linear and quadratic marginal, revenue /10, and researc
 
 ## H.1.1 batch 3
 [Cosmic calibration](COSMIC_CALIBRATION.md) extends additive candidate with constant positive tail; old weighted candidate remains historical.
+
+## H.1.1 batch 4
+[HS-03](SERVICE_AND_RECOVERY_CALIBRATION.md) proposes issue-only counter, completion re-quote and no increment on conversion; supersedes previous burn-on-cancel candidate only. No activation.

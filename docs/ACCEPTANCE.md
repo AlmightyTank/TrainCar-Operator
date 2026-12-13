@@ -56,3 +56,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## H.1.1 batch 3
 [HC-01–04 cosmic reference gate](COSMIC_CALIBRATION.md): 44/44 reference assertions, six cosmic windows met, actual runtime and F:100 crossing pending.
+
+## H.1.1 batch 4
+[HS-01–06](SERVICE_AND_RECOVERY_CALIBRATION.md): 260 reference assertions passed including expected severe-recovery defect detection; no runtime acceptance. Balance activation blocked by HS-05 and mixed-fleet/service calibration.

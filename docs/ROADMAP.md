@@ -24,3 +24,6 @@ H.1.1 batch 2: order-neutral pricing and terrestrial reference candidate committ
 
 ## H.1.1 batch 3
 H.1.1 batch 3 cosmic/frontier reference and specification committed. Batch 4 manufacturing/research/recovery, batch 5 final approval remain. I blocked.
+
+## H.1.1 batch 4
+H.1.1 batch 4 service and recovery reference audit committed; severe recovery incentive defect and mixed-fleet/service recalibration remain design blockers. Batch 5 approval package must retain these failures; I blocked.
