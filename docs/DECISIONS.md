@@ -52,3 +52,10 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-36 (P): six opt-in tiers, bounded scheduler and viable expansion.
 - DEC-37 (P): free eight-hour cap, clock high-water and cursor; no perfect local clock trust claim.
 - DEC-38 (O): G durability/budgets; H balance, recovery incentives and clock manipulation. Earlier decisions preserved.
+
+## v0.0F candidates
+- DEC-39 (P): colorful side-on illustrated sprite direction, 8px/m, owner pixel-art versus illustration choice remains O (VD/VA).
+- DEC-40 (P): 24 layered environments and bounded scene budgets (EA).
+- DEC-41 (P): train-first responsive shell, exact navigation and command lifecycle (UI/NV).
+- DEC-42 (P): 44px targets, 100–200% text, contrast and input matrix, reduced motion (IA/UX).
+- DEC-43 (O): G final device budgets, renderer and accessibility capabilities; owner art style and asset licensing before production. Prior decisions preserved.
