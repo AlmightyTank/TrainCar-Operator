@@ -35,3 +35,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## v0.0D gate
 [Detailed D acceptance](acceptance/V0.0D_ACCEPTANCE.md): 15 requirements, 15 future runtime tests, 18 executed reference checks. Preserve earlier IDs; runtime validation pending.
+
+## v0.0E gate
+[Detailed E acceptance](acceptance/V0.0E_ACCEPTANCE.md): 18 requirements and mapped future runtime tests, 22 executed reference checks. Earlier IDs preserved. Runtime pending.

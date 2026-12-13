@@ -61,3 +61,6 @@ See [economy](ECONOMY.md), [cargo](CARGO_SYSTEMS.md), [contracts](FREIGHT_CONTRA
 
 ## v0.0D refinement candidate
 See [world progression](WORLD_PROGRESSION.md), [Earth](EARTH_CAMPAIGN.md), [cosmic](COSMIC_CAMPAIGN.md), [environments](ENVIRONMENTS.md), [infrastructure](INFRASTRUCTURE.md) and [D acceptance](acceptance/V0.0D_ACCEPTANCE.md). C merged PR #3. IF-04 explicitly refines ER-02 rescue package; normal operating and economic formulas unchanged.
+
+## v0.0E refinement candidate
+D merged PR #4. See [research](RESEARCH_SYSTEM.md), [tree](TECHNOLOGY_TREE.md), [upgrades](UPGRADE_SYSTEM.md), [manufacturing](MANUFACTURING.md), [automation](AUTOMATION.md), [offline](OFFLINE_PROGRESSION.md) and [E acceptance](acceptance/V0.0E_ACCEPTANCE.md). A–D formulas preserved.

@@ -45,3 +45,10 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-31 (P): 24 environments including depot, ENV-01–02; F art.
 - DEC-32 (P): ER-02 rescue refinement, finite bound and all-pool restricted reserve, IF-04; G/H validation.
 - DEC-33 (O): cosmic cargo extensions, research, balance and visual implementation (E/F/G/H). Preserve DEC-10/23/27 history.
+
+## v0.0E candidates
+- DEC-34 (P): base desk, C11, immutable DAG and RP reservations.
+- DEC-35 (P): existing upgrade gates and paid kit manufacture.
+- DEC-36 (P): six opt-in tiers, bounded scheduler and viable expansion.
+- DEC-37 (P): free eight-hour cap, clock high-water and cursor; no perfect local clock trust claim.
+- DEC-38 (O): G durability/budgets; H balance, recovery incentives and clock manipulation. Earlier decisions preserved.
