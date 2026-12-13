@@ -100,3 +100,6 @@ No mandatory reset, forced online service or paid world may be introduced throug
 
 ## Owner approval — 2026-12-13
 - DEC-65 (R, owner approval 2026-12-13): FE-01–04 and HR-01–04 approved as V2 implementation baseline, with mixed strategy variance accepted as design interpretation; all runtime gates retained. Supersedes earlier candidate-only approval status, not historical measurements.
+
+
+- DEC-66 (P): Godot 4.8-stable standard and matching 4.8.stable templates, Compatibility renderer, local-only Python standard-library harness. Engine published 2026-12-10. No automatic download, paid CI, or deployment. Device/export and runtime verification pending.

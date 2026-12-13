@@ -93,3 +93,7 @@ No hosted dependencies, CI workflows, commercial SDKs or deployment are authoriz
 
 - [H.1.1 acceptance](docs/acceptance/V0.0H11_ACCEPTANCE.md)
 - [Final documentation audit](docs/acceptance/V0.0H11_DOCUMENTATION_AUDIT.md)
+
+
+## Local foundation
+Godot 4.8-stable standard (matching templates). Open project.godot or run `python tools/validate_foundation.py --godot /path/to/godot`. Static-only checks: `python tools/validate_foundation.py`. See [foundation setup](docs/FOUNDATION_SETUP.md), [dependency inventory](docs/DEPENDENCY_INVENTORY.md) and [acceptance](docs/acceptance/V0.0I_ACCEPTANCE.md). Gameplay disabled. No runtime smoke or export claimed.

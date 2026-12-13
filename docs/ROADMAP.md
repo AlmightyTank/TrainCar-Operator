@@ -42,3 +42,7 @@ H.1.1 design approved by owner 2026-12-13; final branch submission and merge pen
 
 ## Current submission status
 Owner authorized follow-up PR on existing branch. Historical batch statuses above describe their original gates, not current approval status. v0.0I may begin after specification merge; integrated economy and release gates remain mandatory. See [audit](acceptance/V0.0H11_DOCUMENTATION_AUDIT.md).
+
+
+## v0.0I current status
+Foundation candidate: Godot 4.8-stable, Compatibility, local harness, platform presets and safe placeholder. PR pending; runtime acceptance blocked until pinned engine and platform tools run. H.1.1 merged PR #9; no changes to approved Balance V2.

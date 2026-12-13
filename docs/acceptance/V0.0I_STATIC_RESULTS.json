@@ -1,0 +1,91 @@
+{
+  "commit": "7083ddbd5a454e694f31786284501835e00db349",
+  "checks": [
+    {
+      "name": "engine pin",
+      "ok": true
+    },
+    {
+      "name": "no dependencies",
+      "ok": true
+    },
+    {
+      "name": "disabled gameplay",
+      "ok": true
+    },
+    {
+      "name": "config bounds",
+      "ok": true
+    },
+    {
+      "name": "compatibility renderer",
+      "ok": true
+    },
+    {
+      "name": "windows x64",
+      "ok": true
+    },
+    {
+      "name": "android arm64 offline",
+      "ok": true
+    },
+    {
+      "name": "web single thread",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/bootstrap/main.tscn",
+      "ok": true
+    },
+    {
+      "name": "resource res://config/foundation.json",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/bootstrap/startup.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/bootstrap/main.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/application/foundation_config.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/platform/storage_probe.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/application/diagnostics.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/application/foundation_config.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/application/diagnostics.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/platform/storage_probe.gd",
+      "ok": true
+    },
+    {
+      "name": "resource res://src/bootstrap/startup.gd",
+      "ok": true
+    },
+    {
+      "name": "no workflows",
+      "ok": true
+    },
+    {
+      "name": "no runtime save file writes",
+      "ok": true
+    }
+  ],
+  "passed": 21,
+  "runtime": "NOT RUN: no Godot executable installed in available environment"
+}

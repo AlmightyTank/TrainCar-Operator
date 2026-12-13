@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "engine": {
+    "name": "Godot",
+    "version": "4.8-stable",
+    "edition": "standard",
+    "templates": "4.8.stable",
+    "source": "https://godotengine.org/download/archive/4.8-stable/",
+    "license": "MIT"
+  },
+  "renderer": "gl_compatibility",
+  "platforms": [
+    "Windows x64",
+    "Android arm64",
+    "Web single-thread"
+  ],
+  "dependencies": [],
+  "python": "3.11+",
+  "commercial": false
+}
