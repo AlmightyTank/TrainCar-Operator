@@ -1,0 +1,28 @@
+# Acceptance and traceability
+
+## v0.0A documentation gate
+The gate is separate from future gameplay tests. Candidate review requires all five files, all nine roadmap entries in order, unique TCO-01 through TCO-15 requirement definitions and one mapped acceptance row per requirement; all internal Markdown links resolve. Every provisional numeric value is clearly marked, every unresolved decision has a later owner slice, and the change contains only the five requested Markdown paths. Verify no workflow files, SDKs, runtime code or paid operations are added. Review baseline and branch/PR uniqueness before writing; record commit and PR after creation. Owner merge is not asserted by this document.
+
+## Future acceptance matrix
+All runtime criteria below are planned and unexecuted. P performance and balance targets require later approval. Each test must record engine/build, fixture, expected/actual result, and failure diagnostics.
+
+| Test | Requirement | Measurable pass criterion | Owner |
+|---|---|---|---|
+| AC-01 | TCO-01 | Each target build starts one local single-player session and shows side-on train with no server dependency. | I/0.4 |
+| AC-02 | TCO-02 | Add, insert, reorder and upgrade stock in fixtures; one consist remains, counts and configured coupled length reconcile exactly after each command. | B/0.2 |
+| AC-03 | TCO-03 | Complete three successive purchase/earn cycles; no forced reset; recover from an operating deficit without wiping assets. | C/0.3 |
+| AC-04 | TCO-04 | New save has one engine and one freight car; first expansion achievable; complete, skip and revisit tutorial; no exclusive reward. | F/0.4 |
+| AC-05 | TCO-05 | Idle and active fixtures reconcile gross, costs and net; active contract is optional; idle earns without clicks. | C/0.3 |
+| AC-06 | TCO-06 | One positive and one rejected fixture per ten system interfaces; failed transactions leave balances and stock unchanged; successful settlement occurs once. | B–E/0.6 |
+| AC-07 | TCO-07 | Test threshold minus one length unit, exact threshold and threshold plus one; only latter two unlock Earth; distance traveled alone never unlocks it. | D/0.7 |
+| AC-08 | TCO-08 | Progress Earth to lunar and later milestone fixtures; preserve stock, cash, research and achievements; no payment or reset required. | D/0.8 |
+| AC-09 | TCO-09 | Append stock, verify visible change; jump to first/middle/last/index at 10^6 logical vehicles; bulk order equals declared pricing policy. | F/G/0.4 |
+| AC-10 | TCO-10 | Complete core flow with keyboard/mouse and touch; verify text scaling, non-color cues, focus, reduced motion and audio; proposed contrast/touch thresholds measured after F approval. | F/0.9 |
+| AC-11 | TCO-11 | Fixed-segment fixtures at 10^6 and 10^15 vehicles plus values beyond signed 64-bit; exact totals and split/merge conservation; no count-proportional node allocation; safe numeric failure rather than wrap. | G/0.9 |
+| AC-12 | TCO-12 | With network disabled save/restart/restore; corrupt primary recovers checkpoint; negative elapsed yields zero reward, repeated catch-up cannot double-credit, capped long elapsed bounded; browser backup round-trip. | E/G/0.6 |
+| AC-13 | TCO-13 | Local Windows/Android/Web build and smoke evidence; benchmark declared devices using fixed workload; proposed p95 <=16.7 ms and bounded renderer tested after budget approval. | G/I/0.9 |
+| AC-14 | TCO-14 | Decline all monetization and reach each world through fixture progression; ad unavailable/offline never blocks play; audit no mandatory ad, account or energy gating. | H/0.9 |
+| AC-15 | TCO-15 | A diff restricted to five Markdown files; later release scope audit finds no multiplayer/fleet/server requirement or unauthorized commercial integration. | A/H |
+
+## Failure and release policy
+Fail closed on invalid commands or corrupt saves; record defects and reproduce locally. Do not treat design review, synthetic tests or an open PR as runtime acceptance. Final release requires approved numerical rules, all applicable runtime tests, platform export verification, accessibility review and documented licensing/privacy decisions.
