@@ -5,7 +5,7 @@ One continuous train. Earth first. The universe next.
 A single-player, offline-first, 2D side-scrolling incremental train tycoon planned for Windows, Android and Web using Godot 4.x and GDScript. Build a train long enough to encircle Earth, then extend it into space without resetting progress.
 
 ## Planning status
-v0.0A merged (PR #1); v0.0B merged (PR #2); v0.0C merged (PR #3); v0.0D merged (PR #4); v0.0E design candidate. Gameplay is not implemented.
+v0.0A merged (PR #1); v0.0B merged (PR #2); v0.0C merged (PR #3); v0.0D merged (PR #4); v0.0E merged (PR #5); v0.0F design candidate. Gameplay is not implemented.
 
 - [Master game design](docs/GAME_DESIGN.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -45,3 +45,13 @@ No hosted dependencies, CI workflows, commercial SDKs or deployment are authoriz
 - [AUTOMATION.md](docs/AUTOMATION.md)
 - [OFFLINE_PROGRESSION.md](docs/OFFLINE_PROGRESSION.md)
 - [V0.0E_ACCEPTANCE.md](docs/acceptance/V0.0E_ACCEPTANCE.md)
+
+## Visual and UI planning
+- [VISUAL_DESIGN.md](docs/VISUAL_DESIGN.md)
+- [ROLLING_STOCK_ART.md](docs/ROLLING_STOCK_ART.md)
+- [ENVIRONMENT_ART.md](docs/ENVIRONMENT_ART.md)
+- [UI_DESIGN.md](docs/UI_DESIGN.md)
+- [TRAIN_NAVIGATION.md](docs/TRAIN_NAVIGATION.md)
+- [INPUT_ACCESSIBILITY.md](docs/INPUT_ACCESSIBILITY.md)
+- [TUTORIAL_UX.md](docs/TUTORIAL_UX.md)
+- [V0.0F_ACCEPTANCE.md](docs/acceptance/V0.0F_ACCEPTANCE.md)
