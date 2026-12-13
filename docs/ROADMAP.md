@@ -19,3 +19,5 @@ A–H are specification-only; I is foundation implementation, not gameplay. Afte
 No GitHub Actions, paid services, deployment or commercial integration authorized by A. Subsequent slices require explicit authorization for cost-bearing services. Completion reporting: approved merged slices / 9; no credit for draft, open PR or unverified work.
 
 H.1 — Economic Rebalancing & Progression Pacing: candidate reference and specifications; owner review and unresolved design corrections required before v0.0I. H.1 is a refinement of H, not a tenth denominator milestone.
+
+H.1.1 batch 2: order-neutral pricing and terrestrial reference candidate committed; batch 3 cosmic/frontier, batch 4 services/recovery, batch 5 approval remain. I blocked.

@@ -60,3 +60,6 @@ Recovery ER/IF: repairs/refuel first; assistance stock counts as issued, subsidy
 
 ## BR-04 — Activation and compatibility
 Affected PS-02/03, ECO-01/02/03, TS-04, MF-01/02, UP-01/02, AU-02/03/04, ER-02/IF-04, SP-02, CP-03. New persisted global issued counter and reserved position intervals, immutable quote/version, canonical transaction order, no retroactive repricing. Pre-v2 saves preserve actual basis, seed counter from documented issued serial high-water and validated historical acquisitions where available; if insufficient history, owner migration decision required, fail closed not reset. All 21 families, 138 nodes, 21 recipes, six tiers and 18 thresholds preserved. Requires full genesis, diverse family trajectories, manufacturing and research settlement, contract/recovery exploit checks and explicit owner approval. H.1 candidate does not replace live rules.
+
+## H.1.1 batch 2
+[Terrestrial candidate](TERRESTRIAL_CALIBRATION.md) validates introductory purchase reference and order-neutral surcharge; manufacturing full surcharge proposal, no activated catalog change. First-purchase and mixed quote issues addressed in reference design, runtime/cosmic and other economy gates pending.

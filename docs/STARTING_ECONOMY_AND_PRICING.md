@@ -12,3 +12,6 @@ Canonical grouping alone does not provide mixed-family bulk/sequential equivalen
 
 ## HP-04 — Executed reference evidence
 Run `node docs/acceptance/fixtures/h11_pricing_reference.mjs`. [Source](acceptance/fixtures/h11_pricing_reference.mjs), [results](acceptance/fixtures/h11_pricing_results.json). 21 catalog families, 315 homogeneous split checks, 315 kit versus resale checks, 642/642 reference assertions passed, including expected detection of mixed-order failure. The failure is a DESIGN BLOCKER, not a passing equivalence test. Starter purchase arithmetic is validated; no integrated runtime, persistence fault injection, terrestrial timing or cosmic simulation executed in this batch. No gameplay code. Next: choose/calibrate order-neutral candidate and verify early milestone timing, then cosmic and service/recovery balance.
+
+## Batch 2 follow-up
+[HT-01–04](TERRESTRIAL_CALIBRATION.md) replaces the order-dependent candidate for reference calibration only. Common surcharge resolves partition discrepancy; active economy unchanged.

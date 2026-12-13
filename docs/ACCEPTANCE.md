@@ -50,3 +50,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## H.1 gate
 [H.1 acceptance](acceptance/V0.0H1_ACCEPTANCE.md): nine new criteria, 252 catalog checks; reference timing and remaining blockers recorded. No approval of V2.
+
+## H.1.1 batch 2 reference gate
+[HT-01–04](TERRESTRIAL_CALIBRATION.md): 1842 passing integrity assertions, 15 calibration trials and six active terrestrial windows. No runtime acceptance; cosmic and recovery pending.

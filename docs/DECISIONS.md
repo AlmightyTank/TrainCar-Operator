@@ -76,3 +76,5 @@ No mandatory reset, forced online service or paid world may be introduced throug
 ## H.1 candidates
 - DEC-53 (P): smooth global acquisition-weight prefix, explicit version and immutable position counter; mixed quote calibration pending.
 - DEC-54 (O): first-purchase exception, recovery-rate correction, actual diverse compositions/automation and owner activation approval.
+
+- DEC-55 (P): replace order-dependent candidate with common additive acquisition surcharge; terrestrial anchor calibration only, full surcharge on manufacture and conversion. Owner approval pending.
