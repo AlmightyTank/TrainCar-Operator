@@ -28,3 +28,6 @@ Constant fixed marginal, linear and quadratic marginal, revenue /10, and researc
 
 ## H.1.1 batch 4
 [HS-03](SERVICE_AND_RECOVERY_CALIBRATION.md) proposes issue-only counter, completion re-quote and no increment on conversion; supersedes previous burn-on-cancel candidate only. No activation.
+
+## H.1.1 batch 4.2
+[HL-01](LENGTH_PRICING_AND_RECOVERY.md) candidate supersedes count surcharge only if approved; exact 20m prefix compatibility and millimeter telescoping tested.

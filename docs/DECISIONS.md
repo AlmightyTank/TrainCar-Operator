@@ -89,3 +89,7 @@ No mandatory reset, forced online service or paid world may be introduced throug
 ## H.1.1 batch 4.1
 - DEC-59 (P/O): productive depot envelope candidate rejects count-only credit; zero-cargo fallback and custody rule approval unresolved.
 - DEC-60 (O): normalized cargo rates tested across seven world-gated profiles; passenger and service pacing require further design and research-gated validation.
+
+## H.1.1 batch 4.2
+- DEC-61 (P): lifetime issued millimeter surcharge, interpolation of HC prefix, no sale reset; conversion length accounting pending.
+- DEC-62 (O): temporary recovery equipment proves finite reference funding but pathological duration and repeat incentives fail; consider explicit custody/reactivation amendment.

@@ -62,3 +62,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## H.1.1 batch 4.1
 [HSR-01–03](MIXED_FLEET_AND_RECOVERY_REFINEMENT.md): 41/41 recovery reference assertions, seven conserving mixed-fleet trajectories; expected design failures retained. No runtime acceptance or activation.
+
+## H.1.1 batch 4.2
+[HL-01–04](LENGTH_PRICING_AND_RECOVERY.md): 47/47 length assertions, 40/40 recovery assertions including detected residual defect, seven conserving profiles. Practical severe recovery gate FAIL.

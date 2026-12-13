@@ -30,3 +30,6 @@ H.1.1 batch 4 service and recovery reference audit committed; severe recovery in
 
 ## H.1.1 batch 4.1
 H.1.1 batch 4.1 reference audit committed; severe recovery guarantee and mixed-fleet pacing remain open. Batch 5 cannot approve V2 while these gates remain; I blocked.
+
+## H.1.1 batch 4.2
+H.1.1 batch 4.2 reference audit committed. Practical severe recovery and anti-repeat proof still block final approval; length-based candidate pending review. I blocked.
