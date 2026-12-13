@@ -87,3 +87,6 @@ No hosted dependencies, CI workflows, commercial SDKs or deployment are authoriz
 - [Economic scaling](docs/ECONOMIC_SCALING.md)
 - [Candidate V2](docs/BALANCE_REVISION_V2.md)
 - [H.1 acceptance](docs/acceptance/V0.0H1_ACCEPTANCE.md)
+
+## Owner approval — 2026-12-13
+[Final economic calibration](docs/FINAL_ECONOMIC_CALIBRATION.md) and [approval package](docs/BALANCE_V2_APPROVAL.md): owner-approved design baseline, runtime acceptance pending.

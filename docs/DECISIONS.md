@@ -97,3 +97,6 @@ No mandatory reset, forced online service or paid world may be introduced throug
 ## H.1.1 batch 4.3
 - DEC-63 (P): depot custody and progressive reactivation, no free length or ordinary cash.
 - DEC-64 (O): viability guard changes manual overload policy; practical full reactivation and repeat loan guarantee unresolved.
+
+## Owner approval — 2026-12-13
+- DEC-65 (R, owner approval 2026-12-13): FE-01–04 and HR-01–04 approved as V2 implementation baseline, with mixed strategy variance accepted as design interpretation; all runtime gates retained. Supersedes earlier candidate-only approval status, not historical measurements.

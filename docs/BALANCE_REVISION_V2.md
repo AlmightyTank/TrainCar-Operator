@@ -78,3 +78,6 @@ Affected PS-02/03, ECO-01/02/03, TS-04, MF-01/02, UP-01/02, AU-02/03/04, ER-02/I
 
 ## H.1.1 batch 4.3
 [Batch 4.3](RECOVERY_DEPOT_AND_REACTIVATION.md): candidate custody and viability guard; no final approval.
+
+## Owner approval — 2026-12-13
+Owner approved consolidated [FE-01–04](FINAL_ECONOMIC_CALIBRATION.md) as implementation baseline; earlier candidates superseded where explicitly amended. No runtime activation.

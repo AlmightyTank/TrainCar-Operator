@@ -68,3 +68,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## H.1.1 batch 4.3
 [HD-01–05](RECOVERY_DEPOT_AND_REACTIVATION.md): 63 reference assertions; minimum productive service passes, full guarantee and anti-repeat remain blocked.
+
+## Owner approval — 2026-12-13
+Owner approved H.1.1 design baseline; see [final calibration](FINAL_ECONOMIC_CALIBRATION.md) and [H11 gates](acceptance/V0.0H11_ACCEPTANCE.md). Integrated/runtime tests remain pending.
