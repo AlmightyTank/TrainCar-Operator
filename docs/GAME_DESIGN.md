@@ -67,3 +67,6 @@ D merged PR #4. See [research](RESEARCH_SYSTEM.md), [tree](TECHNOLOGY_TREE.md), 
 
 ## v0.0F refinement candidate
 E merged PR #5. See [visual design](VISUAL_DESIGN.md), [stock art](ROLLING_STOCK_ART.md), [environment art](ENVIRONMENT_ART.md), [UI](UI_DESIGN.md), [navigation](TRAIN_NAVIGATION.md), [accessibility](INPUT_ACCESSIBILITY.md), [tutorial](TUTORIAL_UX.md) and [F acceptance](acceptance/V0.0F_ACCEPTANCE.md). All authoritative A–E values and contracts preserved.
+
+## v0.0G refinement candidate
+F merged PR #6. See [architecture](TECHNICAL_ARCHITECTURE.md), [arithmetic](EXACT_ARITHMETIC.md), [storage](AGGREGATED_TRAIN_STORAGE.md), [simulation](SIMULATION_ENGINE.md), [commands](COMMAND_PROTOCOL.md), [persistence](SAVE_PERSISTENCE.md), [offline](OFFLINE_SETTLEMENT.md), [platforms](PLATFORM_ARCHITECTURE.md), [budgets](PERFORMANCE_BUDGETS.md) and [G acceptance](acceptance/V0.0G_ACCEPTANCE.md). A–F formulas and IDs preserved.

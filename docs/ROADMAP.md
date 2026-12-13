@@ -9,8 +9,8 @@ Each slice depends on review/merge of its predecessor. Status is not equivalent 
 | v0.0C — Economy & Cargo Systems | Currency, deterministic ledger, cargo throughput, contracts, costs, bulk prices/refunds, deficit recovery and balance fixtures | Merged (PR #3) |
 | v0.0D — World & Cosmic Progression | Fixed physical length thresholds, milestone unlock dependencies, environment catalog, Earth transition and persistence tests | Merged (PR #4) |
 | v0.0E — Research, Upgrades & Automation | Research DAG, manufacturing recipes/queues, automation rules and spending caps, offline earning policy and fixtures | Merged (PR #5) |
-| v0.0F — Visual Design & User Interface | Side-scrolling art/asset plan, virtualized navigation, responsive screen layouts, accessibility and input acceptance | Candidate |
-| v0.0G — Technical Architecture & Persistence | Exact large-number representation, deterministic tick/aggregation, command contracts, save schema, migrations, offline catch-up, performance budgets and test plan | Pending |
+| v0.0F — Visual Design & User Interface | Side-scrolling art/asset plan, virtualized navigation, responsive screen layouts, accessibility and input acceptance | Merged (PR #6) |
+| v0.0G — Technical Architecture & Persistence | Exact large-number representation, deterministic tick/aggregation, command contracts, save schema, migrations, offline catch-up, performance budgets and test plan | Candidate |
 | v0.0H — Balance, Monetization & Acceptance | Progression simulations, economy pacing, fair optional monetization proposal, privacy/platform review and consolidated release gates | Pending |
 | v0.0I — Repository & Project Foundation | Pinned Godot/GDScript project, local test harness, Windows/Android/Web export setup, dependency/license inventory and local smoke-test evidence | Pending |
 

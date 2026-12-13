@@ -41,3 +41,6 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## v0.0F gate
 [Detailed F acceptance](acceptance/V0.0F_ACCEPTANCE.md): 19 requirement IDs and planned tests, 21 executed design checks. Runtime evidence pending; prior IDs preserved.
+
+## v0.0G gate
+[Detailed G acceptance](acceptance/V0.0G_ACCEPTANCE.md): 24 requirements, 21 reference checks; full runtime evidence pending. Prior IDs preserved.
