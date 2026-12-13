@@ -1,0 +1,329 @@
+{
+  "results": [
+    {
+      "name": "zero cash",
+      "engines": "1",
+      "cars": "1",
+      "repair": "0",
+      "fuel": "0",
+      "reserve": "602",
+      "package": "602",
+      "aidCycles": "15",
+      "ordinary": true,
+      "initialSpeed": "20000",
+      "initialNetHour": "1803478",
+      "addedBlocks": "0",
+      "stockPrice": "0",
+      "restrictedWorkPerHour": "18359689",
+      "stockWorkHours": "0",
+      "finalSpeed": "20000",
+      "finalNetHour": "1803478"
+    },
+    {
+      "name": "depleted fuel",
+      "engines": "1",
+      "cars": "10",
+      "repair": "0",
+      "fuel": "600",
+      "reserve": "605",
+      "package": "1205",
+      "aidCycles": "15",
+      "ordinary": true,
+      "initialSpeed": "20000",
+      "initialNetHour": "18359689",
+      "addedBlocks": "0",
+      "stockPrice": "0",
+      "restrictedWorkPerHour": "18359689",
+      "stockWorkHours": "0",
+      "finalSpeed": "20000",
+      "finalNetHour": "18359689"
+    },
+    {
+      "name": "degraded engines",
+      "engines": "1",
+      "cars": "10",
+      "repair": "10000",
+      "fuel": "600",
+      "reserve": "605",
+      "package": "11205",
+      "aidCycles": "15",
+      "ordinary": true,
+      "initialSpeed": "20000",
+      "initialNetHour": "18359689",
+      "addedBlocks": "0",
+      "stockPrice": "0",
+      "restrictedWorkPerHour": "18359689",
+      "stockWorkHours": "0",
+      "finalSpeed": "20000",
+      "finalNetHour": "18359689"
+    },
+    {
+      "name": "extreme overload",
+      "engines": "1",
+      "cars": "1000000",
+      "repair": "0",
+      "fuel": "600",
+      "reserve": "333935",
+      "package": "334535",
+      "aidCycles": "15",
+      "ordinary": false,
+      "initialSpeed": "0",
+      "initialNetHour": "-21036101",
+      "addedBlocks": "120001",
+      "stockPrice": "417400167921757",
+      "restrictedWorkPerHour": "1669060967301",
+      "stockWorkHours": "251",
+      "finalSpeed": "20000",
+      "finalNetHour": "4042760003588"
+    },
+    {
+      "name": "excess operating expenses",
+      "engines": "1000000",
+      "cars": "1",
+      "repair": "0",
+      "fuel": "600000000",
+      "reserve": "601666667",
+      "package": "1201666667",
+      "aidCycles": "15",
+      "ordinary": false,
+      "initialSpeed": "20000",
+      "initialNetHour": "-36099160421",
+      "addedBlocks": "160001",
+      "stockPrice": "572800704827296",
+      "restrictedWorkPerHour": "1669060967301",
+      "stockWorkHours": "344",
+      "finalSpeed": "20000",
+      "finalNetHour": "2901469439268"
+    },
+    {
+      "name": "unprofitable composition",
+      "engines": "1",
+      "cars": "0",
+      "repair": "0",
+      "fuel": "600",
+      "reserve": "602",
+      "package": "1202",
+      "aidCycles": "15",
+      "ordinary": false,
+      "initialSpeed": "20000",
+      "initialNetHour": "-36101",
+      "addedBlocks": "1",
+      "stockPrice": "1983666",
+      "restrictedWorkPerHour": "18359689",
+      "stockWorkHours": "1",
+      "finalSpeed": "20000",
+      "finalNetHour": "18323588"
+    },
+    {
+      "name": "astronomical viable deficit",
+      "engines": "100000000000000000000",
+      "cars": "1000000000000000000000",
+      "repair": "2000000000000000000000000",
+      "fuel": "60000000000000000000000",
+      "reserve": "60500000000000000000000",
+      "package": "2120500000000000000000000",
+      "aidCycles": "15",
+      "ordinary": true,
+      "initialSpeed": "20000",
+      "initialNetHour": "1835968900000000000000000000",
+      "addedBlocks": "0",
+      "stockPrice": "0",
+      "restrictedWorkPerHour": "1835968900000000000000000000",
+      "stockWorkHours": "0",
+      "finalSpeed": "20000",
+      "finalNetHour": "1835968900000000000000000000"
+    },
+    {
+      "name": "astronomical overload",
+      "engines": "1",
+      "cars": "100000000000000000000",
+      "repair": "0",
+      "fuel": "600",
+      "reserve": "33333333333333333935",
+      "package": "33333333333333334535",
+      "aidCycles": "15",
+      "ordinary": false,
+      "initialSpeed": "0",
+      "initialNetHour": "-2100000000000000036101",
+      "addedBlocks": "12000000000000000001",
+      "stockPrice": "277209000000000000023100750000",
+      "restrictedWorkPerHour": "166906263636363636361967301",
+      "stockWorkHours": "1661",
+      "finalSpeed": "20000",
+      "finalNetHour": "404274168000000000018323588"
+    }
+  ],
+  "checks": [
+    {
+      "name": "zero cash capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "zero cash existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "zero cash viable result",
+      "ok": true
+    },
+    {
+      "name": "zero cash full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel viable result",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "degraded engines capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "degraded engines existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "degraded engines viable result",
+      "ok": true
+    },
+    {
+      "name": "degraded engines full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "extreme overload capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "extreme overload existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "extreme overload viable result",
+      "ok": true
+    },
+    {
+      "name": "extreme overload full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "excess operating expenses capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "excess operating expenses existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "excess operating expenses viable result",
+      "ok": true
+    },
+    {
+      "name": "excess operating expenses full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "unprofitable composition capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "unprofitable composition existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "unprofitable composition viable result",
+      "ok": true
+    },
+    {
+      "name": "unprofitable composition full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable deficit capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable deficit existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable deficit viable result",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable deficit full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload capped ordinary aid",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload existing stock retained",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload viable result",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload full acquisition paid",
+      "ok": true
+    },
+    {
+      "name": "unique grant",
+      "ok": true
+    },
+    {
+      "name": "recovery expense recapture",
+      "ok": true
+    },
+    {
+      "name": "no partial free stock",
+      "ok": true
+    },
+    {
+      "name": "full price permanent acquisition",
+      "ok": true
+    },
+    {
+      "name": "cancel does not advance position",
+      "ok": true
+    },
+    {
+      "name": "conversion priced but no issued position",
+      "ok": true
+    },
+    {
+      "name": "buy/sell advancement cash loss 1000",
+      "ok": true
+    },
+    {
+      "name": "buy/sell advancement cash loss 2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "buy/sell advancement cash loss 473036523629039900",
+      "ok": true
+    },
+    {
+      "name": "buy/sell advancement cash loss 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "ok": true
+    }
+  ],
+  "passed": 42,
+  "total": 42,
+  "blockNet": "18359689"
+}
