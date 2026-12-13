@@ -1,0 +1,19 @@
+# Planning roadmap
+
+Each slice depends on review/merge of its predecessor. Status is not equivalent to runtime validation. Do not create duplicate branches or PRs. Reuse existing work, audit baseline, update requirement traceability and decision register, and provide evidence before requesting review.
+
+| Slice | Deliverables and exit gate | Status |
+|---|---|---|
+| v0.0A — Game Identity & Master Design | Five linked documents, TCO-01–15 and acceptance mapping; owner review | Candidate |
+| v0.0B — Train Simulation & Rolling Stock | Ordered consist model, stock catalog, traction/weight/speed/energy/condition formulas, placement and invariants, golden fixtures | Pending |
+| v0.0C — Economy & Cargo Systems | Currency, deterministic ledger, cargo throughput, contracts, costs, bulk prices/refunds, deficit recovery and balance fixtures | Pending |
+| v0.0D — World & Cosmic Progression | Fixed physical length thresholds, milestone unlock dependencies, environment catalog, Earth transition and persistence tests | Pending |
+| v0.0E — Research, Upgrades & Automation | Research DAG, manufacturing recipes/queues, automation rules and spending caps, offline earning policy and fixtures | Pending |
+| v0.0F — Visual Design & User Interface | Side-scrolling art/asset plan, virtualized navigation, responsive screen layouts, accessibility and input acceptance | Pending |
+| v0.0G — Technical Architecture & Persistence | Exact large-number representation, deterministic tick/aggregation, command contracts, save schema, migrations, offline catch-up, performance budgets and test plan | Pending |
+| v0.0H — Balance, Monetization & Acceptance | Progression simulations, economy pacing, fair optional monetization proposal, privacy/platform review and consolidated release gates | Pending |
+| v0.0I — Repository & Project Foundation | Pinned Godot/GDScript project, local test harness, Windows/Android/Web export setup, dependency/license inventory and local smoke-test evidence | Pending |
+
+A–H are specification-only; I is foundation implementation, not gameplay. After I: v0.1 core simulation; v0.2 rolling stock; v0.3 economy; v0.4 visual environments; v0.5 research; v0.6 automation and offline; v0.7 Earth; v0.8 Beyond Earth; v0.9 balance/optimization; v1.0 release. These implementation phases are provisional and will be decomposed after planning.
+
+No GitHub Actions, paid services, deployment or commercial integration authorized by A. Subsequent slices require explicit authorization for cost-bearing services. Completion reporting: approved merged slices / 9; no credit for draft, open PR or unverified work.

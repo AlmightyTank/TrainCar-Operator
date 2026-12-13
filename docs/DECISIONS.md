@@ -1,0 +1,26 @@
+# Decision register
+
+R = owner-requested baseline, documented for review; P = provisional proposal; O = unresolved. No P or O item is an approved balancing rule. Amend with date, rationale, affected requirement IDs and owner approval; preserve superseded history.
+
+| ID | Status | Decision / rationale | Owner slice |
+|---|---|---|---|
+| DEC-01 | R | One continuous train; no separate fleets or forced prestige (TCO-02,03,08). | A |
+| DEC-02 | R | Earth first, then cosmic expansion; physical length rather than travel distance (TCO-07,08). | A |
+| DEC-03 | R | Offline-first single-player, Godot 4.x/GDScript, Windows Android Web (TCO-01,12,13). | A |
+| DEC-04 | R | Aggregated simulation and virtualized rendering, no design cap (TCO-09,11). | A |
+| DEC-05 | R | Optional monetization only, all worlds free, no mandatory ads/energy gating (TCO-14). | A |
+| DEC-06 | P | Steam locomotive + boxcar, $1,000 cash, $5/s net, 10-vehicle tutorial target (TCO-04). | B/C/H |
+| DEC-07 | P | Nominal 20 m vehicle, 40,075 km Earth reference, 384,400 km lunar reference (TCO-07,08). | B/D |
+| DEC-08 | O | Traction, speed, energy/condition curves and stock catalog; placement of distributed power (TCO-06). | B |
+| DEC-09 | O | Currency precision, pricing, throughput, contract cancellation, deficit recovery (TCO-05,06). | C |
+| DEC-10 | O | Cosmic order, fixed thresholds, track unlocks, environment pacing (TCO-07,08). | D |
+| DEC-11 | O | Research costs, automation policies, manufacturing and offline cap (TCO-06,12). | E/G |
+| DEC-12 | O | Art style, resolution, audio, UI and accessible input implementation (TCO-09,10). | F |
+| DEC-13 | O | Exact numeric representation, segment limits, save durability, clock policy and export/import (TCO-11,12). | G |
+| DEC-14 | P | 60 FPS, p95 <=16.7 ms, 10^6/10^15 logical vehicles, 44 logical pixel touch targets, 4.5:1 contrast (TCO-10,13). | F/G/I |
+| DEC-15 | O | Optional ads/premium feasibility, prices, privacy, store policies, licensing (TCO-14). | H/I |
+| DEC-16 | O | Exact engine version, reference hardware, browser/device matrix and build tools (TCO-13). | G/I |
+| DEC-17 | R | A is documentation-only; no CI, paid services, deployment or commercial integrations (TCO-15). | A |
+| DEC-18 | O | License and release distribution terms; do not assume a public repository grants reuse rights. | I |
+
+No mandatory reset, forced online service or paid world may be introduced through a balancing decision.
