@@ -1,6 +1,6 @@
 # TrainCar Operator — Master game design (v0.0A)
 
-Status: candidate for owner review. Requirements marked R express the requested design baseline; P values are proposals, not shipped or balanced mechanics. Later specifications may refine implementation without silently changing R requirements.
+Status: v0.0A merged (PR #1). Requirements marked R express the requested design baseline; P values are proposals, not shipped or balanced mechanics. Later specifications may refine implementation without silently changing R requirements.
 
 ## Identity and audience
 - TCO-01 (R): single-player, offline-first, 2D side-scrolling incremental tycoon. Accessible to casual idle-game players and railway enthusiasts; management depth is optional, not a prerequisite for basic growth. The player is a train operator, not a network dispatcher.
@@ -52,3 +52,6 @@ Initial stock families: boxcars, hoppers, tankers, flatcars, container cars, ref
 Earth completion is a celebrated checkpoint, not a terminal screen. Cosmic milestones continue on the same save. Insufficient funds or traction rejects/limits an action with an explanation; operating deficits have an explicit recoverable mode designed in C. A save error preserves the last known valid checkpoint. No forced reset to recover from ordinary gameplay constraints.
 
 See [decisions](DECISIONS.md), [roadmap](ROADMAP.md) and [acceptance](ACCEPTANCE.md).
+
+## v0.0B refinement candidate
+See [train simulation](TRAIN_SIMULATION.md), [rolling stock](ROLLING_STOCK.md), [locomotives](LOCOMOTIVES.md), [operating mechanics](OPERATING_MECHANICS.md) and [B acceptance](acceptance/V0.0B_ACCEPTANCE.md). No inherited requirement is superseded.

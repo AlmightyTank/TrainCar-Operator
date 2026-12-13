@@ -24,3 +24,10 @@ R = owner-requested baseline, documented for review; P = provisional proposal; O
 | DEC-18 | O | License and release distribution terms; do not assume a public repository grants reuse rights. | I |
 
 No mandatory reset, forced online service or paid world may be introduced through a balancing decision.
+
+## v0.0B refinement candidates (preserve original decision history)
+- DEC-19 (P): abstract traction, power, resistance and speed model; additive distributed engines, no coupler force simulation (DEC-08, OM-01–02). H balance.
+- DEC-20 (P): nine locomotive and twelve stock families, versioned catalog and five upgrade levels (LOCO-01, RS-01). C/D/E/H refine.
+- DEC-21 (P): typed energy pools, full-output tick demand, deterministic wear and repairs (OM-03–04). C/E/G resolve costs, initial fuel and batching.
+- DEC-22 (P): immutable serial intervals and exact integer aggregates, order-statistic index candidate (TS-01–05). G chooses numeric/storage implementation.
+- DEC-23 (O): C owns transaction prices, initial cash/fuel, deficit recovery; D owns mixed-era track adapters; E owns research and manufacturing; H approves pacing. DEC-08 is specified as a candidate, not final balance.
