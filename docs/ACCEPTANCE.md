@@ -71,3 +71,7 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## Owner approval — 2026-12-13
 Owner approved H.1.1 design baseline; see [final calibration](FINAL_ECONOMIC_CALIBRATION.md) and [H11 gates](acceptance/V0.0H11_ACCEPTANCE.md). Integrated/runtime tests remain pending.
+
+
+## v0.0I supplement
+[I-AC01–08](acceptance/V0.0I_ACCEPTANCE.md) distinguish static checks from actual engine/platform smoke; inherited runtime gates preserved.

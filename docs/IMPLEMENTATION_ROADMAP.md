@@ -15,3 +15,7 @@ I pins engine/templates, local harness, platform smoke and license manifest firs
 | v1.0 | A RC evidence; B license/privacy; C packaging/rollback; D owner approval | RA-02 |
 
 Persistence interface begins v0.1, durable implementation v0.6; earlier slices serializable and local checkpoint tests. Owner art choice before production assets. No Actions, paid services, automatic merge or deployment without explicit approval.
+
+
+## v0.0I foundation candidate
+See [foundation setup](FOUNDATION_SETUP.md) and [I acceptance](acceptance/V0.0I_ACCEPTANCE.md). Do not start gameplay implementation until foundation acceptance/merge.
