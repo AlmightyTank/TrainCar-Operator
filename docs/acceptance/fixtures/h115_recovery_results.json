@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "name": "structural entry",
+      "ok": true
+    },
+    {
+      "name": "no duplicate active episode",
+      "ok": true
+    },
+    {
+      "name": "no loan ownership or length",
+      "ok": true
+    },
+    {
+      "name": "aid receipt once",
+      "ok": true
+    },
+    {
+      "name": "out-of-order work rejected",
+      "ok": true
+    },
+    {
+      "name": "work recapture and capped credit",
+      "ok": true
+    },
+    {
+      "name": "replay rejected",
+      "ok": true
+    },
+    {
+      "name": "no cash or progress from work",
+      "ok": true
+    },
+    {
+      "name": "full current price exit",
+      "ok": true
+    },
+    {
+      "name": "duplicate settlement rejected",
+      "ok": true
+    },
+    {
+      "name": "last cargo guard",
+      "ok": true
+    },
+    {
+      "name": "ordinary viable recovery cannot borrow",
+      "ok": true
+    },
+    {
+      "name": "closed episode work rejected",
+      "ok": true
+    },
+    {
+      "name": "legacy repeated recovery available",
+      "ok": true
+    },
+    {
+      "name": "outstanding aid not reset",
+      "ok": true
+    },
+    {
+      "name": "prior episode receipt isolated",
+      "ok": true
+    },
+    {
+      "name": "second genuine recovery full price",
+      "ok": true
+    },
+    {
+      "name": "recapture conservation 1",
+      "ok": true
+    },
+    {
+      "name": "recapture conservation 602",
+      "ok": true
+    },
+    {
+      "name": "recapture conservation 1205",
+      "ok": true
+    },
+    {
+      "name": "recapture conservation 1000000000000000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "paid rescue cannot yield immediate resale profit 20000",
+      "ok": true
+    },
+    {
+      "name": "positive length surcharge 20000",
+      "ok": true
+    },
+    {
+      "name": "paid rescue cannot yield immediate resale profit 40075000000",
+      "ok": true
+    },
+    {
+      "name": "positive length surcharge 40075000000",
+      "ok": true
+    },
+    {
+      "name": "paid rescue cannot yield immediate resale profit 9460730472580800000000",
+      "ok": true
+    },
+    {
+      "name": "positive length surcharge 9460730472580800000000",
+      "ok": true
+    },
+    {
+      "name": "paid rescue cannot yield immediate resale profit 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "positive length surcharge 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "ok": true
+    }
+  ],
+  "total": 29,
+  "passed": 29,
+  "scenarios": [
+    {
+      "issuedMm": "20000",
+      "exitBoxcarPriceCents": "127000",
+      "hoursAtFixedNet": "1"
+    },
+    {
+      "issuedMm": "40075000000",
+      "exitBoxcarPriceCents": "350025000",
+      "hoursAtFixedNet": "195"
+    },
+    {
+      "issuedMm": "9460730472580800000000",
+      "exitBoxcarPriceCents": "2100025000",
+      "hoursAtFixedNet": "1165"
+    },
+    {
+      "issuedMm": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "exitBoxcarPriceCents": "2100025000",
+      "hoursAtFixedNet": "1165"
+    }
+  ],
+  "limitation": "Guard and restricted ledger prevent tested repeat path; full normal command coverage, physical restart, arbitrary fleet, custody advantage and offline persistence still require implementation. No global optimal-strategy proof."
+}
