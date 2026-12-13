@@ -1,0 +1,12 @@
+{
+  "total": 1842,
+  "passed": 1842,
+  "pairChecks": 1680,
+  "kitChecks": 147,
+  "example": {
+    "grouped": "59191518",
+    "split": "59191518",
+    "maxBlocks": "3"
+  },
+  "failed": []
+}

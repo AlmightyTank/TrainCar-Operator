@@ -133,3 +133,6 @@ Development: local slice tests, exact oracle, deterministic replay, regression, 
 
 ## H.1 supplement
 [H1-AC01–09](acceptance/V0.0H1_ACCEPTANCE.md) extend the matrix; prior IDs preserved. Candidate activation and runtime acceptance pending.
+
+## H.1.1 supplement
+[H11-AC01–13](acceptance/V0.0H11_ACCEPTANCE.md) extend prior gates. Owner-approved design baseline; runtime, migration and release tests pending. Historical H/H.1 candidate wording does not override FE/HR.

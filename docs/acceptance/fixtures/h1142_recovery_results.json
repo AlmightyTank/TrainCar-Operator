@@ -1,0 +1,282 @@
+{
+  "cases": [
+    {
+      "name": "zero cash",
+      "e": "1",
+      "c": "1",
+      "ordinary": true,
+      "loanUsed": false,
+      "addedBlocks": "0",
+      "cost": "0",
+      "restrictedRate": "0",
+      "fundingHours": "0",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "1803478"
+    },
+    {
+      "name": "depleted fuel",
+      "e": "1",
+      "c": "10",
+      "ordinary": true,
+      "loanUsed": false,
+      "addedBlocks": "0",
+      "cost": "0",
+      "restrictedRate": "0",
+      "fundingHours": "0",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "18359689"
+    },
+    {
+      "name": "degraded",
+      "e": "1",
+      "c": "10",
+      "ordinary": true,
+      "loanUsed": false,
+      "addedBlocks": "0",
+      "cost": "0",
+      "restrictedRate": "0",
+      "fundingHours": "0",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "18359689"
+    },
+    {
+      "name": "no cargo",
+      "e": "1",
+      "c": "0",
+      "ordinary": false,
+      "loanUsed": true,
+      "addedBlocks": "1",
+      "cost": "1983666",
+      "restrictedRate": "1803478",
+      "fundingHours": "2",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "18323588"
+    },
+    {
+      "name": "million engines only",
+      "e": "1000000",
+      "c": "0",
+      "ordinary": false,
+      "loanUsed": true,
+      "addedBlocks": "160000",
+      "cost": "572796711732780",
+      "restrictedRate": "1803478",
+      "fundingHours": "317606709",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "2901449240000"
+    },
+    {
+      "name": "million cargo",
+      "e": "1",
+      "c": "1000000",
+      "ordinary": false,
+      "loanUsed": false,
+      "addedBlocks": "120001",
+      "cost": "417400167921757",
+      "restrictedRate": "22038847",
+      "fundingHours": "18939293",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "4042760003588"
+    },
+    {
+      "name": "astronomical viable",
+      "e": "100000000000000000000",
+      "c": "1000000000000000000000",
+      "ordinary": true,
+      "loanUsed": false,
+      "addedBlocks": "0",
+      "cost": "0",
+      "restrictedRate": "0",
+      "fundingHours": "0",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "1835968900000000000000000000"
+    },
+    {
+      "name": "astronomical overload",
+      "e": "1",
+      "c": "100000000000000000000",
+      "ordinary": false,
+      "loanUsed": false,
+      "addedBlocks": "12000000000000000001",
+      "cost": "277209000000000000023100750000",
+      "restrictedRate": "22038847",
+      "fundingHours": "12578198850420804682891",
+      "aidMinutes": "15",
+      "fullSpeed": "20000",
+      "fullNet": "404274168000000000018323588"
+    }
+  ],
+  "tests": [
+    {
+      "name": "zero cash finite",
+      "ok": true
+    },
+    {
+      "name": "zero cash restored whole train",
+      "ok": true
+    },
+    {
+      "name": "zero cash ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "zero cash full price",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel finite",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel restored whole train",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel full price",
+      "ok": true
+    },
+    {
+      "name": "degraded finite",
+      "ok": true
+    },
+    {
+      "name": "degraded restored whole train",
+      "ok": true
+    },
+    {
+      "name": "degraded ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "degraded full price",
+      "ok": true
+    },
+    {
+      "name": "no cargo finite",
+      "ok": true
+    },
+    {
+      "name": "no cargo restored whole train",
+      "ok": true
+    },
+    {
+      "name": "no cargo ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "no cargo full price",
+      "ok": true
+    },
+    {
+      "name": "million engines only finite",
+      "ok": true
+    },
+    {
+      "name": "million engines only restored whole train",
+      "ok": true
+    },
+    {
+      "name": "million engines only ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "million engines only full price",
+      "ok": true
+    },
+    {
+      "name": "million cargo finite",
+      "ok": true
+    },
+    {
+      "name": "million cargo restored whole train",
+      "ok": true
+    },
+    {
+      "name": "million cargo ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "million cargo full price",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable finite",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable restored whole train",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable full price",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload finite",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload restored whole train",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload ordinary aid duration",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload full price",
+      "ok": true
+    },
+    {
+      "name": "million engine fallback fixed",
+      "ok": true
+    },
+    {
+      "name": "one engine fallback fixed",
+      "ok": true
+    },
+    {
+      "name": "loan unique",
+      "ok": true
+    },
+    {
+      "name": "loan excluded from stock length and cash",
+      "ok": true
+    },
+    {
+      "name": "work replay rejected",
+      "ok": true
+    },
+    {
+      "name": "settlement full price permanent output and loan return",
+      "ok": true
+    },
+    {
+      "name": "post-close work rejected",
+      "ok": true
+    },
+    {
+      "name": "residual counterexample detected",
+      "ok": true
+    }
+  ],
+  "passed": 40,
+  "total": 40,
+  "blocker": "Finite constructive funding achieved; fixed fallback can still be repeated after deliberate asset disposal, and severe funding can take impractical time. No global anti-repeat proof.",
+  "starterRate": "1803478"
+}

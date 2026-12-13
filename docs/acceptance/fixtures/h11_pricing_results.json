@@ -1,0 +1,2671 @@
+{
+  "catalogCount": 21,
+  "homogeneousChecks": 315,
+  "kitChecks": 315,
+  "total": 642,
+  "passed": 642,
+  "tests": [
+    {
+      "name": "split L01 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @0",
+      "ok": true
+    },
+    {
+      "name": "split L01 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @10",
+      "ok": true
+    },
+    {
+      "name": "split L01 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @100",
+      "ok": true
+    },
+    {
+      "name": "split L01 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L01 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L01 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L01 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L01 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L01 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @0",
+      "ok": true
+    },
+    {
+      "name": "split L02 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @10",
+      "ok": true
+    },
+    {
+      "name": "split L02 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @100",
+      "ok": true
+    },
+    {
+      "name": "split L02 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L02 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L02 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L02 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L02 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L02 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @0",
+      "ok": true
+    },
+    {
+      "name": "split L03 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @10",
+      "ok": true
+    },
+    {
+      "name": "split L03 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @100",
+      "ok": true
+    },
+    {
+      "name": "split L03 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L03 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L03 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L03 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L03 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L03 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @0",
+      "ok": true
+    },
+    {
+      "name": "split L04 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @10",
+      "ok": true
+    },
+    {
+      "name": "split L04 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @100",
+      "ok": true
+    },
+    {
+      "name": "split L04 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L04 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L04 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L04 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L04 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L04 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @0",
+      "ok": true
+    },
+    {
+      "name": "split L05 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @10",
+      "ok": true
+    },
+    {
+      "name": "split L05 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @100",
+      "ok": true
+    },
+    {
+      "name": "split L05 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L05 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L05 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L05 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L05 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L05 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @0",
+      "ok": true
+    },
+    {
+      "name": "split L06 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @10",
+      "ok": true
+    },
+    {
+      "name": "split L06 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @100",
+      "ok": true
+    },
+    {
+      "name": "split L06 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L06 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L06 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L06 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L06 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L06 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @0",
+      "ok": true
+    },
+    {
+      "name": "split L07 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @10",
+      "ok": true
+    },
+    {
+      "name": "split L07 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @100",
+      "ok": true
+    },
+    {
+      "name": "split L07 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L07 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L07 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L07 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L07 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L07 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @0",
+      "ok": true
+    },
+    {
+      "name": "split L08 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @10",
+      "ok": true
+    },
+    {
+      "name": "split L08 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @100",
+      "ok": true
+    },
+    {
+      "name": "split L08 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L08 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L08 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L08 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L08 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L08 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @0",
+      "ok": true
+    },
+    {
+      "name": "split L09 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @10",
+      "ok": true
+    },
+    {
+      "name": "split L09 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @100",
+      "ok": true
+    },
+    {
+      "name": "split L09 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @1000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @10000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @100000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split L09 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split L09 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split L09 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split L09 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale L09 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @0",
+      "ok": true
+    },
+    {
+      "name": "split C01 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @10",
+      "ok": true
+    },
+    {
+      "name": "split C01 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @100",
+      "ok": true
+    },
+    {
+      "name": "split C01 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C01 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C01 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C01 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C01 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C01 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @0",
+      "ok": true
+    },
+    {
+      "name": "split C02 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @10",
+      "ok": true
+    },
+    {
+      "name": "split C02 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @100",
+      "ok": true
+    },
+    {
+      "name": "split C02 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C02 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C02 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C02 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C02 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C02 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @0",
+      "ok": true
+    },
+    {
+      "name": "split C03 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @10",
+      "ok": true
+    },
+    {
+      "name": "split C03 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @100",
+      "ok": true
+    },
+    {
+      "name": "split C03 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C03 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C03 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C03 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C03 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C03 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @0",
+      "ok": true
+    },
+    {
+      "name": "split C04 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @10",
+      "ok": true
+    },
+    {
+      "name": "split C04 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @100",
+      "ok": true
+    },
+    {
+      "name": "split C04 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C04 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C04 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C04 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C04 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C04 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @0",
+      "ok": true
+    },
+    {
+      "name": "split C05 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @10",
+      "ok": true
+    },
+    {
+      "name": "split C05 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @100",
+      "ok": true
+    },
+    {
+      "name": "split C05 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C05 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C05 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C05 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C05 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C05 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @0",
+      "ok": true
+    },
+    {
+      "name": "split C06 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @10",
+      "ok": true
+    },
+    {
+      "name": "split C06 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @100",
+      "ok": true
+    },
+    {
+      "name": "split C06 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C06 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C06 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C06 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C06 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C06 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @0",
+      "ok": true
+    },
+    {
+      "name": "split C07 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @10",
+      "ok": true
+    },
+    {
+      "name": "split C07 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @100",
+      "ok": true
+    },
+    {
+      "name": "split C07 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C07 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C07 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C07 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C07 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C07 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @0",
+      "ok": true
+    },
+    {
+      "name": "split C08 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @10",
+      "ok": true
+    },
+    {
+      "name": "split C08 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @100",
+      "ok": true
+    },
+    {
+      "name": "split C08 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C08 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C08 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C08 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C08 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C08 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @0",
+      "ok": true
+    },
+    {
+      "name": "split C09 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @10",
+      "ok": true
+    },
+    {
+      "name": "split C09 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @100",
+      "ok": true
+    },
+    {
+      "name": "split C09 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C09 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C09 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C09 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C09 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C09 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @0",
+      "ok": true
+    },
+    {
+      "name": "split C10 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @10",
+      "ok": true
+    },
+    {
+      "name": "split C10 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @100",
+      "ok": true
+    },
+    {
+      "name": "split C10 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C10 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C10 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C10 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C10 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C10 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @0",
+      "ok": true
+    },
+    {
+      "name": "split C11 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @10",
+      "ok": true
+    },
+    {
+      "name": "split C11 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @100",
+      "ok": true
+    },
+    {
+      "name": "split C11 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C11 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C11 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C11 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C11 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C11 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @0",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @0",
+      "ok": true
+    },
+    {
+      "name": "split C12 @10",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @10",
+      "ok": true
+    },
+    {
+      "name": "split C12 @100",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @100",
+      "ok": true
+    },
+    {
+      "name": "split C12 @1000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @1000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @10000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @10000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @100000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @100000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @2003750",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @2003750",
+      "ok": true
+    },
+    {
+      "name": "split C12 @19220000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @19220000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @218500000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @218500000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @2730000000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @375000000000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @473036523629040",
+      "ok": true
+    },
+    {
+      "name": "split C12 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @2067169608258905",
+      "ok": true
+    },
+    {
+      "name": "split C12 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @473036523629040000",
+      "ok": true
+    },
+    {
+      "name": "split C12 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "kit exceeds base resale C12 @100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "intro affordable at genesis",
+      "ok": true
+    },
+    {
+      "name": "duplicate intro",
+      "ok": true
+    },
+    {
+      "name": "conflicting ID",
+      "ok": true
+    },
+    {
+      "name": "second intro blocked",
+      "ok": true
+    },
+    {
+      "name": "stale revision",
+      "ok": true
+    },
+    {
+      "name": "canonical input order",
+      "ok": true
+    },
+    {
+      "name": "mixed split discrepancy detected",
+      "ok": true
+    },
+    {
+      "name": "max affordable homogeneous",
+      "ok": true
+    },
+    {
+      "name": "reserve advances positions",
+      "ok": true
+    },
+    {
+      "name": "cancel returns cash not positions",
+      "ok": true
+    },
+    {
+      "name": "resale no position reset",
+      "ok": true
+    },
+    {
+      "name": "conversion consumes new position",
+      "ok": true
+    }
+  ],
+  "example": {
+    "position": "1000",
+    "grouped": "45813000",
+    "split": "45661000",
+    "difference": "152000",
+    "maxAffordable": "125"
+  },
+  "discrepancies": [
+    {
+      "position": "0",
+      "one": "1991875000",
+      "split": "1345490250",
+      "difference": "646384750"
+    },
+    {
+      "position": "10",
+      "one": "2014271250",
+      "split": "1364908250",
+      "difference": "649363000"
+    },
+    {
+      "position": "100",
+      "one": "2218916250",
+      "split": "1547860000",
+      "difference": "671056250"
+    },
+    {
+      "position": "1000",
+      "one": "4343235000",
+      "split": "3585610000",
+      "difference": "757625000"
+    },
+    {
+      "position": "10000",
+      "one": "25284810000",
+      "split": "24819785000",
+      "difference": "465025000"
+    },
+    {
+      "position": "100000",
+      "one": "157650146250",
+      "split": "157595811000",
+      "difference": "54335250"
+    },
+    {
+      "position": "2003750",
+      "one": "487498112250",
+      "split": "487498758250",
+      "difference": "-646000"
+    },
+    {
+      "position": "19220000",
+      "one": "450001305500",
+      "split": "450000835250",
+      "difference": "470250"
+    },
+    {
+      "position": "218500000",
+      "one": "749999970000",
+      "split": "749999979500",
+      "difference": "-9500"
+    },
+    {
+      "position": "2730000000",
+      "one": "675000000000",
+      "split": "675000000000",
+      "difference": "0"
+    },
+    {
+      "position": "375000000000",
+      "one": "900000000000",
+      "split": "900000000000",
+      "difference": "0"
+    },
+    {
+      "position": "473036523629040",
+      "one": "1350000000000",
+      "split": "1350000000000",
+      "difference": "0"
+    },
+    {
+      "position": "2067169608258905",
+      "one": "2624999999750",
+      "split": "2624999999750",
+      "difference": "0"
+    },
+    {
+      "position": "473036523629040000",
+      "one": "2250000000000",
+      "split": "2250000000000",
+      "difference": "0"
+    }
+  ],
+  "maxAbsDifference": "757625000"
+}

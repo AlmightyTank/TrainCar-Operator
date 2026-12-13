@@ -50,3 +50,24 @@ Fail closed on invalid commands or corrupt saves; record defects and reproduce l
 
 ## H.1 gate
 [H.1 acceptance](acceptance/V0.0H1_ACCEPTANCE.md): nine new criteria, 252 catalog checks; reference timing and remaining blockers recorded. No approval of V2.
+
+## H.1.1 batch 2 reference gate
+[HT-01–04](TERRESTRIAL_CALIBRATION.md): 1842 passing integrity assertions, 15 calibration trials and six active terrestrial windows. No runtime acceptance; cosmic and recovery pending.
+
+## H.1.1 batch 3
+[HC-01–04 cosmic reference gate](COSMIC_CALIBRATION.md): 44/44 reference assertions, six cosmic windows met, actual runtime and F:100 crossing pending.
+
+## H.1.1 batch 4
+[HS-01–06](SERVICE_AND_RECOVERY_CALIBRATION.md): 260 reference assertions passed including expected severe-recovery defect detection; no runtime acceptance. Balance activation blocked by HS-05 and mixed-fleet/service calibration.
+
+## H.1.1 batch 4.1
+[HSR-01–03](MIXED_FLEET_AND_RECOVERY_REFINEMENT.md): 41/41 recovery reference assertions, seven conserving mixed-fleet trajectories; expected design failures retained. No runtime acceptance or activation.
+
+## H.1.1 batch 4.2
+[HL-01–04](LENGTH_PRICING_AND_RECOVERY.md): 47/47 length assertions, 40/40 recovery assertions including detected residual defect, seven conserving profiles. Practical severe recovery gate FAIL.
+
+## H.1.1 batch 4.3
+[HD-01–05](RECOVERY_DEPOT_AND_REACTIVATION.md): 63 reference assertions; minimum productive service passes, full guarantee and anti-repeat remain blocked.
+
+## Owner approval — 2026-12-13
+Owner approved H.1.1 design baseline; see [final calibration](FINAL_ECONOMIC_CALIBRATION.md) and [H11 gates](acceptance/V0.0H11_ACCEPTANCE.md). Integrated/runtime tests remain pending.

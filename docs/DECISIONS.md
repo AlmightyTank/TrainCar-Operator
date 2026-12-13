@@ -76,3 +76,27 @@ No mandatory reset, forced online service or paid world may be introduced throug
 ## H.1 candidates
 - DEC-53 (P): smooth global acquisition-weight prefix, explicit version and immutable position counter; mixed quote calibration pending.
 - DEC-54 (O): first-purchase exception, recovery-rate correction, actual diverse compositions/automation and owner activation approval.
+
+- DEC-55 (P): replace order-dependent candidate with common additive acquisition surcharge; terrestrial anchor calibration only, full surcharge on manufacture and conversion. Owner approval pending.
+
+## H.1.1 batch 3
+- DEC-56 (P): extended common surcharge schedule with positive constant tail; choose near-730-day candidate over lower unconstrained aggregate error. Approval and batch 4 anti-abuse review pending.
+
+## H.1.1 batch 4
+- DEC-57 (P): full common surcharge at manufacture settlement, issue-only acquisition counter, conversion priced without increment, completion re-quote. Candidate factory50 and rate/upgrade adjustments.
+- DEC-58 (O): ordinary recovery 15min funding reference, severe size-based credit rejected for deliberate-failure incentive; safe practical alternative required.
+
+## H.1.1 batch 4.1
+- DEC-59 (P/O): productive depot envelope candidate rejects count-only credit; zero-cargo fallback and custody rule approval unresolved.
+- DEC-60 (O): normalized cargo rates tested across seven world-gated profiles; passenger and service pacing require further design and research-gated validation.
+
+## H.1.1 batch 4.2
+- DEC-61 (P): lifetime issued millimeter surcharge, interpolation of HC prefix, no sale reset; conversion length accounting pending.
+- DEC-62 (O): temporary recovery equipment proves finite reference funding but pathological duration and repeat incentives fail; consider explicit custody/reactivation amendment.
+
+## H.1.1 batch 4.3
+- DEC-63 (P): depot custody and progressive reactivation, no free length or ordinary cash.
+- DEC-64 (O): viability guard changes manual overload policy; practical full reactivation and repeat loan guarantee unresolved.
+
+## Owner approval — 2026-12-13
+- DEC-65 (R, owner approval 2026-12-13): FE-01–04 and HR-01–04 approved as V2 implementation baseline, with mixed strategy variance accepted as design interpretation; all runtime gates retained. Supersedes earlier candidate-only approval status, not historical measurements.

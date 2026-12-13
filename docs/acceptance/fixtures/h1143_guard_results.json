@@ -1,0 +1,97 @@
+{
+  "tests": [
+    {
+      "name": "reject last cargo sale",
+      "ok": true
+    },
+    {
+      "name": "reject last engine sale",
+      "ok": true
+    },
+    {
+      "name": "reject excessive engines",
+      "ok": true
+    },
+    {
+      "name": "reject overload",
+      "ok": true
+    },
+    {
+      "name": "accept viable addition",
+      "ok": true
+    },
+    {
+      "name": "stale revision",
+      "ok": true
+    },
+    {
+      "name": "one lifetime emergency loan",
+      "ok": true
+    },
+    {
+      "name": "credit cap and replay",
+      "ok": true
+    },
+    {
+      "name": "no loan length or cash",
+      "ok": true
+    },
+    {
+      "name": "full priced rescue fixture",
+      "ok": true
+    },
+    {
+      "name": "no repeated loan",
+      "ok": true
+    },
+    {
+      "name": "detect repeated legacy no-cargo deadlock",
+      "ok": true
+    },
+    {
+      "name": "constructive complement 1/1000000",
+      "ok": true
+    },
+    {
+      "name": "constructive complement 1000000/0",
+      "ok": true
+    },
+    {
+      "name": "constructive complement 1/100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "constructive complement 100000000000000000000/1",
+      "ok": true
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "complement": [
+    {
+      "e": "1",
+      "c": "1000000",
+      "addE": "99999",
+      "addC": "0"
+    },
+    {
+      "e": "1000000",
+      "c": "0",
+      "addE": "0",
+      "addC": "10000000"
+    },
+    {
+      "e": "1",
+      "c": "100000000000000000000",
+      "addE": "9999999999999999999",
+      "addC": "0"
+    },
+    {
+      "e": "100000000000000000000",
+      "c": "1",
+      "addE": "0",
+      "addC": "999999999999999999999"
+    }
+  ],
+  "blocker": "Guard rejects tested voluntary nonviable compositions; one-time loan cannot safely guarantee repeated legacy zero-cargo recovery; paid complement remains potentially impractical."
+}

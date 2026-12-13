@@ -60,3 +60,24 @@ Recovery ER/IF: repairs/refuel first; assistance stock counts as issued, subsidy
 
 ## BR-04 — Activation and compatibility
 Affected PS-02/03, ECO-01/02/03, TS-04, MF-01/02, UP-01/02, AU-02/03/04, ER-02/IF-04, SP-02, CP-03. New persisted global issued counter and reserved position intervals, immutable quote/version, canonical transaction order, no retroactive repricing. Pre-v2 saves preserve actual basis, seed counter from documented issued serial high-water and validated historical acquisitions where available; if insufficient history, owner migration decision required, fail closed not reset. All 21 families, 138 nodes, 21 recipes, six tiers and 18 thresholds preserved. Requires full genesis, diverse family trajectories, manufacturing and research settlement, contract/recovery exploit checks and explicit owner approval. H.1 candidate does not replace live rules.
+
+## H.1.1 batch 2
+[Terrestrial candidate](TERRESTRIAL_CALIBRATION.md) validates introductory purchase reference and order-neutral surcharge; manufacturing full surcharge proposal, no activated catalog change. First-purchase and mixed quote issues addressed in reference design, runtime/cosmic and other economy gates pending.
+
+## H.1.1 batch 3
+[HC-01–04](COSMIC_CALIBRATION.md) selected full terrestrial/cosmic surcharge schedule; provisional, service/recovery and activation pending.
+
+## H.1.1 batch 4
+[HS-01–06](SERVICE_AND_RECOVERY_CALIBRATION.md): candidate length-normalized freight rates, capacity50 factory and work reduction, revised counter/quote policy and ordinary recovery assistance. Severe size-based recovery rejected; advanced fleet calibration and final approval pending.
+
+## H.1.1 batch 4.1
+[HSR-01–03](MIXED_FLEET_AND_RECOVERY_REFINEMENT.md): productive depot envelope removes count-only credit in reference but zero-cargo recovery and whole-consist return unproven; seven mixed-fleet trajectories reveal passenger acceleration and service slowdown. No final approval.
+
+## H.1.1 batch 4.2
+[Batch 4.2](LENGTH_PRICING_AND_RECOVERY.md): proposed exact length interpolation, seven mixed profiles; finite rescue not practical at astronomical overload, no activation.
+
+## H.1.1 batch 4.3
+[Batch 4.3](RECOVERY_DEPOT_AND_REACTIVATION.md): candidate custody and viability guard; no final approval.
+
+## Owner approval — 2026-12-13
+Owner approved consolidated [FE-01–04](FINAL_ECONOMIC_CALIBRATION.md) as implementation baseline; earlier candidates superseded where explicitly amended. No runtime activation.
