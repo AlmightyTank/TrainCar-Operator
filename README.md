@@ -5,7 +5,7 @@ One continuous train. Earth first. The universe next.
 A single-player, offline-first, 2D side-scrolling incremental train tycoon planned for Windows, Android and Web using Godot 4.x and GDScript. Build a train long enough to encircle Earth, then extend it into space without resetting progress.
 
 ## Planning status
-v0.0A merged (PR #1); v0.0B merged (PR #2); v0.0C merged (PR #3); v0.0D merged (PR #4); v0.0E merged (PR #5); v0.0F merged (PR #6); v0.0G design candidate. Gameplay is not implemented.
+v0.0A merged (PR #1); v0.0B merged (PR #2); v0.0C merged (PR #3); v0.0D merged (PR #4); v0.0E merged (PR #5); v0.0F merged (PR #6); v0.0G merged (PR #7); v0.0H design candidate. Gameplay is not implemented.
 
 - [Master game design](docs/GAME_DESIGN.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -67,3 +67,17 @@ No hosted dependencies, CI workflows, commercial SDKs or deployment are authoriz
 - [PLATFORM_ARCHITECTURE.md](docs/PLATFORM_ARCHITECTURE.md)
 - [PERFORMANCE_BUDGETS.md](docs/PERFORMANCE_BUDGETS.md)
 - [V0.0G_ACCEPTANCE.md](docs/acceptance/V0.0G_ACCEPTANCE.md)
+
+## Balance and release planning
+- [BALANCE_DESIGN.md](docs/BALANCE_DESIGN.md)
+- [ECONOMIC_SIMULATIONS.md](docs/ECONOMIC_SIMULATIONS.md)
+- [VEHICLE_BALANCE.md](docs/VEHICLE_BALANCE.md)
+- [RESEARCH_MANUFACTURING_BALANCE.md](docs/RESEARCH_MANUFACTURING_BALANCE.md)
+- [AUTOMATION_OFFLINE_BALANCE.md](docs/AUTOMATION_OFFLINE_BALANCE.md)
+- [ECONOMIC_EXPLOIT_AUDIT.md](docs/ECONOMIC_EXPLOIT_AUDIT.md)
+- [MONETIZATION.md](docs/MONETIZATION.md)
+- [PRIVACY_PLATFORM_COMPLIANCE.md](docs/PRIVACY_PLATFORM_COMPLIANCE.md)
+- [RELEASE_ACCEPTANCE.md](docs/RELEASE_ACCEPTANCE.md)
+- [IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md)
+- [V0.0H_ACCEPTANCE.md](docs/acceptance/V0.0H_ACCEPTANCE.md)
+- [V0.0H_BALANCE_REFERENCE.md](docs/acceptance/V0.0H_BALANCE_REFERENCE.md)

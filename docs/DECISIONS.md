@@ -66,3 +66,9 @@ No mandatory reset, forced online service or paid world may be introduced throug
 - DEC-46 (P): canonical JSON SHA-256, two generations, durable offline cursor.
 - DEC-47 (P): Compatibility renderer, platform adapters and provisional budgets.
 - DEC-48 (O): engine pin, actual durability, receipt growth, performance and H pacing; earlier decisions preserved.
+
+## v0.0H candidates
+- DEC-49 (P): excessive growth in optimistic reinvestment proxy; candidate rate and manufacturing revisions require approval.
+- DEC-50 (P): cosmetic-only optional rewards and USD4.99 one-time premium; no gameplay gates.
+- DEC-51 (O): channel, audience, consent, price, restoration and legal/platform review before commercial enablement.
+- DEC-52 (P): consolidated traceability and decomposed implementation roadmap, runtime gates pending. Preserve earlier decisions.
