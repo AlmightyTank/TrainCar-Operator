@@ -1,0 +1,8007 @@
+{
+  "manufacturing": [
+    {
+      "position": "1000000",
+      "id": "L01",
+      "capacity": 5,
+      "purchase": "260867695",
+      "kit": "260667695",
+      "work": "20",
+      "seconds": "14400",
+      "saving": "200000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L01",
+      "capacity": 25,
+      "purchase": "260867695",
+      "kit": "260667695",
+      "work": "20",
+      "seconds": "2880",
+      "saving": "200000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L01",
+      "capacity": 50,
+      "purchase": "260867695",
+      "kit": "260667695",
+      "work": "20",
+      "seconds": "1440",
+      "saving": "200000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L02",
+      "capacity": 5,
+      "purchase": "262867695",
+      "kit": "261867695",
+      "work": "100",
+      "seconds": "72000",
+      "saving": "1000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L02",
+      "capacity": 25,
+      "purchase": "262867695",
+      "kit": "261867695",
+      "work": "100",
+      "seconds": "14400",
+      "saving": "1000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L02",
+      "capacity": 50,
+      "purchase": "262867695",
+      "kit": "261867695",
+      "work": "100",
+      "seconds": "7200",
+      "saving": "1000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L03",
+      "capacity": 5,
+      "purchase": "270367695",
+      "kit": "266367695",
+      "work": "400",
+      "seconds": "288000",
+      "saving": "4000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L03",
+      "capacity": 25,
+      "purchase": "270367695",
+      "kit": "266367695",
+      "work": "400",
+      "seconds": "57600",
+      "saving": "4000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L03",
+      "capacity": 50,
+      "purchase": "270367695",
+      "kit": "266367695",
+      "work": "400",
+      "seconds": "28800",
+      "saving": "4000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L04",
+      "capacity": 5,
+      "purchase": "310367695",
+      "kit": "290367695",
+      "work": "2000",
+      "seconds": "1440000",
+      "saving": "20000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L04",
+      "capacity": 25,
+      "purchase": "310367695",
+      "kit": "290367695",
+      "work": "2000",
+      "seconds": "288000",
+      "saving": "20000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L04",
+      "capacity": 50,
+      "purchase": "310367695",
+      "kit": "290367695",
+      "work": "2000",
+      "seconds": "144000",
+      "saving": "20000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L05",
+      "capacity": 5,
+      "purchase": "510367695",
+      "kit": "410367695",
+      "work": "10000",
+      "seconds": "7200000",
+      "saving": "100000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L05",
+      "capacity": 25,
+      "purchase": "510367695",
+      "kit": "410367695",
+      "work": "10000",
+      "seconds": "1440000",
+      "saving": "100000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L05",
+      "capacity": 50,
+      "purchase": "510367695",
+      "kit": "410367695",
+      "work": "10000",
+      "seconds": "720000",
+      "saving": "100000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L06",
+      "capacity": 5,
+      "purchase": "1260367695",
+      "kit": "860367695",
+      "work": "40000",
+      "seconds": "28800000",
+      "saving": "400000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L06",
+      "capacity": 25,
+      "purchase": "1260367695",
+      "kit": "860367695",
+      "work": "40000",
+      "seconds": "5760000",
+      "saving": "400000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L06",
+      "capacity": 50,
+      "purchase": "1260367695",
+      "kit": "860367695",
+      "work": "40000",
+      "seconds": "2880000",
+      "saving": "400000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L07",
+      "capacity": 5,
+      "purchase": "10260367695",
+      "kit": "6260367695",
+      "work": "400000",
+      "seconds": "288000000",
+      "saving": "4000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L07",
+      "capacity": 25,
+      "purchase": "10260367695",
+      "kit": "6260367695",
+      "work": "400000",
+      "seconds": "57600000",
+      "saving": "4000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L07",
+      "capacity": 50,
+      "purchase": "10260367695",
+      "kit": "6260367695",
+      "work": "400000",
+      "seconds": "28800000",
+      "saving": "4000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L08",
+      "capacity": 5,
+      "purchase": "100260367695",
+      "kit": "60260367695",
+      "work": "4000000",
+      "seconds": "2880000000",
+      "saving": "40000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L08",
+      "capacity": 25,
+      "purchase": "100260367695",
+      "kit": "60260367695",
+      "work": "4000000",
+      "seconds": "576000000",
+      "saving": "40000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L08",
+      "capacity": 50,
+      "purchase": "100260367695",
+      "kit": "60260367695",
+      "work": "4000000",
+      "seconds": "288000000",
+      "saving": "40000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "L09",
+      "capacity": 5,
+      "purchase": "1000260367695",
+      "kit": "600260367695",
+      "work": "40000000",
+      "seconds": "28800000000",
+      "saving": "400000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "L09",
+      "capacity": 25,
+      "purchase": "1000260367695",
+      "kit": "600260367695",
+      "work": "40000000",
+      "seconds": "5760000000",
+      "saving": "400000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "L09",
+      "capacity": 50,
+      "purchase": "1000260367695",
+      "kit": "600260367695",
+      "work": "40000000",
+      "seconds": "2880000000",
+      "saving": "400000000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C01",
+      "capacity": 5,
+      "purchase": "260392695",
+      "kit": "260382695",
+      "work": "1",
+      "seconds": "720",
+      "saving": "10000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C01",
+      "capacity": 25,
+      "purchase": "260392695",
+      "kit": "260382695",
+      "work": "1",
+      "seconds": "144",
+      "saving": "10000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C01",
+      "capacity": 50,
+      "purchase": "260392695",
+      "kit": "260382695",
+      "work": "1",
+      "seconds": "72",
+      "saving": "10000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C02",
+      "capacity": 5,
+      "purchase": "260412695",
+      "kit": "260394695",
+      "work": "2",
+      "seconds": "1440",
+      "saving": "18000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "21300417"
+    },
+    {
+      "position": "1000000",
+      "id": "C02",
+      "capacity": 25,
+      "purchase": "260412695",
+      "kit": "260394695",
+      "work": "2",
+      "seconds": "288",
+      "saving": "18000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "4248716"
+    },
+    {
+      "position": "1000000",
+      "id": "C02",
+      "capacity": 50,
+      "purchase": "260412695",
+      "kit": "260394695",
+      "work": "2",
+      "seconds": "144",
+      "saving": "18000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "2123650"
+    },
+    {
+      "position": "1000000",
+      "id": "C03",
+      "capacity": 5,
+      "purchase": "260447695",
+      "kit": "260415695",
+      "work": "4",
+      "seconds": "2880",
+      "saving": "32000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "23972992"
+    },
+    {
+      "position": "1000000",
+      "id": "C03",
+      "capacity": 25,
+      "purchase": "260447695",
+      "kit": "260415695",
+      "work": "4",
+      "seconds": "576",
+      "saving": "32000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "4780204"
+    },
+    {
+      "position": "1000000",
+      "id": "C03",
+      "capacity": 50,
+      "purchase": "260447695",
+      "kit": "260415695",
+      "work": "4",
+      "seconds": "288",
+      "saving": "32000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "2389206"
+    },
+    {
+      "position": "1000000",
+      "id": "C04",
+      "capacity": 5,
+      "purchase": "260467695",
+      "kit": "260427695",
+      "work": "4",
+      "seconds": "2880",
+      "saving": "40000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C04",
+      "capacity": 25,
+      "purchase": "260467695",
+      "kit": "260427695",
+      "work": "4",
+      "seconds": "576",
+      "saving": "40000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C04",
+      "capacity": 50,
+      "purchase": "260467695",
+      "kit": "260427695",
+      "work": "4",
+      "seconds": "288",
+      "saving": "40000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C05",
+      "capacity": 5,
+      "purchase": "260547695",
+      "kit": "260475695",
+      "work": "8",
+      "seconds": "5760",
+      "saving": "72000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "21300417"
+    },
+    {
+      "position": "1000000",
+      "id": "C05",
+      "capacity": 25,
+      "purchase": "260547695",
+      "kit": "260475695",
+      "work": "8",
+      "seconds": "1152",
+      "saving": "72000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "4248716"
+    },
+    {
+      "position": "1000000",
+      "id": "C05",
+      "capacity": 50,
+      "purchase": "260547695",
+      "kit": "260475695",
+      "work": "8",
+      "seconds": "576",
+      "saving": "72000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "2123650"
+    },
+    {
+      "position": "1000000",
+      "id": "C06",
+      "capacity": 5,
+      "purchase": "260667695",
+      "kit": "260547695",
+      "work": "12",
+      "seconds": "8640",
+      "saving": "120000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C06",
+      "capacity": 25,
+      "purchase": "260667695",
+      "kit": "260547695",
+      "work": "12",
+      "seconds": "1728",
+      "saving": "120000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C06",
+      "capacity": 50,
+      "purchase": "260667695",
+      "kit": "260547695",
+      "work": "12",
+      "seconds": "864",
+      "saving": "120000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C07",
+      "capacity": 5,
+      "purchase": "260517695",
+      "kit": "260457695",
+      "work": "6",
+      "seconds": "4320",
+      "saving": "60000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C07",
+      "capacity": 25,
+      "purchase": "260517695",
+      "kit": "260457695",
+      "work": "6",
+      "seconds": "864",
+      "saving": "60000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C07",
+      "capacity": 50,
+      "purchase": "260517695",
+      "kit": "260457695",
+      "work": "6",
+      "seconds": "432",
+      "saving": "60000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C08",
+      "capacity": 5,
+      "purchase": "260867695",
+      "kit": "260667695",
+      "work": "20",
+      "seconds": "14400",
+      "saving": "200000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C08",
+      "capacity": 25,
+      "purchase": "260867695",
+      "kit": "260667695",
+      "work": "20",
+      "seconds": "2880",
+      "saving": "200000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C08",
+      "capacity": 50,
+      "purchase": "260867695",
+      "kit": "260667695",
+      "work": "20",
+      "seconds": "1440",
+      "saving": "200000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C09",
+      "capacity": 5,
+      "purchase": "260617695",
+      "kit": "260517695",
+      "work": "10",
+      "seconds": "7200",
+      "saving": "100000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C09",
+      "capacity": 25,
+      "purchase": "260617695",
+      "kit": "260517695",
+      "work": "10",
+      "seconds": "1440",
+      "saving": "100000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C09",
+      "capacity": 50,
+      "purchase": "260617695",
+      "kit": "260517695",
+      "work": "10",
+      "seconds": "720",
+      "saving": "100000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C10",
+      "capacity": 5,
+      "purchase": "260967695",
+      "kit": "260727695",
+      "work": "24",
+      "seconds": "17280",
+      "saving": "240000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C10",
+      "capacity": 25,
+      "purchase": "260967695",
+      "kit": "260727695",
+      "work": "24",
+      "seconds": "3456",
+      "saving": "240000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C10",
+      "capacity": 50,
+      "purchase": "260967695",
+      "kit": "260727695",
+      "work": "24",
+      "seconds": "1728",
+      "saving": "240000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C11",
+      "capacity": 5,
+      "purchase": "261867695",
+      "kit": "261267695",
+      "work": "60",
+      "seconds": "43200",
+      "saving": "600000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C11",
+      "capacity": 25,
+      "purchase": "261867695",
+      "kit": "261267695",
+      "work": "60",
+      "seconds": "8640",
+      "saving": "600000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C11",
+      "capacity": 50,
+      "purchase": "261867695",
+      "kit": "261267695",
+      "work": "60",
+      "seconds": "4320",
+      "saving": "600000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "1000000",
+      "id": "C12",
+      "capacity": 5,
+      "purchase": "265367695",
+      "kit": "263367695",
+      "work": "200",
+      "seconds": "144000",
+      "saving": "2000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "19163966"
+    },
+    {
+      "position": "1000000",
+      "id": "C12",
+      "capacity": 25,
+      "purchase": "265367695",
+      "kit": "263367695",
+      "work": "200",
+      "seconds": "28800",
+      "saving": "2000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "3823589"
+    },
+    {
+      "position": "1000000",
+      "id": "C12",
+      "capacity": 50,
+      "purchase": "265367695",
+      "kit": "263367695",
+      "work": "200",
+      "seconds": "14400",
+      "saving": "2000000",
+      "factoryCost": "265367695",
+      "idealPaybackSeconds": "1911221"
+    },
+    {
+      "position": "2003750",
+      "id": "L01",
+      "capacity": 5,
+      "purchase": "350500000",
+      "kit": "350300000",
+      "work": "20",
+      "seconds": "14400",
+      "saving": "200000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L01",
+      "capacity": 25,
+      "purchase": "350500000",
+      "kit": "350300000",
+      "work": "20",
+      "seconds": "2880",
+      "saving": "200000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L01",
+      "capacity": 50,
+      "purchase": "350500000",
+      "kit": "350300000",
+      "work": "20",
+      "seconds": "1440",
+      "saving": "200000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L02",
+      "capacity": 5,
+      "purchase": "352500000",
+      "kit": "351500000",
+      "work": "100",
+      "seconds": "72000",
+      "saving": "1000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L02",
+      "capacity": 25,
+      "purchase": "352500000",
+      "kit": "351500000",
+      "work": "100",
+      "seconds": "14400",
+      "saving": "1000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L02",
+      "capacity": 50,
+      "purchase": "352500000",
+      "kit": "351500000",
+      "work": "100",
+      "seconds": "7200",
+      "saving": "1000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L03",
+      "capacity": 5,
+      "purchase": "360000000",
+      "kit": "356000000",
+      "work": "400",
+      "seconds": "288000",
+      "saving": "4000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L03",
+      "capacity": 25,
+      "purchase": "360000000",
+      "kit": "356000000",
+      "work": "400",
+      "seconds": "57600",
+      "saving": "4000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L03",
+      "capacity": 50,
+      "purchase": "360000000",
+      "kit": "356000000",
+      "work": "400",
+      "seconds": "28800",
+      "saving": "4000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L04",
+      "capacity": 5,
+      "purchase": "400000000",
+      "kit": "380000000",
+      "work": "2000",
+      "seconds": "1440000",
+      "saving": "20000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L04",
+      "capacity": 25,
+      "purchase": "400000000",
+      "kit": "380000000",
+      "work": "2000",
+      "seconds": "288000",
+      "saving": "20000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L04",
+      "capacity": 50,
+      "purchase": "400000000",
+      "kit": "380000000",
+      "work": "2000",
+      "seconds": "144000",
+      "saving": "20000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L05",
+      "capacity": 5,
+      "purchase": "600000000",
+      "kit": "500000000",
+      "work": "10000",
+      "seconds": "7200000",
+      "saving": "100000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L05",
+      "capacity": 25,
+      "purchase": "600000000",
+      "kit": "500000000",
+      "work": "10000",
+      "seconds": "1440000",
+      "saving": "100000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L05",
+      "capacity": 50,
+      "purchase": "600000000",
+      "kit": "500000000",
+      "work": "10000",
+      "seconds": "720000",
+      "saving": "100000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L06",
+      "capacity": 5,
+      "purchase": "1350000000",
+      "kit": "950000000",
+      "work": "40000",
+      "seconds": "28800000",
+      "saving": "400000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L06",
+      "capacity": 25,
+      "purchase": "1350000000",
+      "kit": "950000000",
+      "work": "40000",
+      "seconds": "5760000",
+      "saving": "400000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L06",
+      "capacity": 50,
+      "purchase": "1350000000",
+      "kit": "950000000",
+      "work": "40000",
+      "seconds": "2880000",
+      "saving": "400000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L07",
+      "capacity": 5,
+      "purchase": "10350000000",
+      "kit": "6350000000",
+      "work": "400000",
+      "seconds": "288000000",
+      "saving": "4000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L07",
+      "capacity": 25,
+      "purchase": "10350000000",
+      "kit": "6350000000",
+      "work": "400000",
+      "seconds": "57600000",
+      "saving": "4000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L07",
+      "capacity": 50,
+      "purchase": "10350000000",
+      "kit": "6350000000",
+      "work": "400000",
+      "seconds": "28800000",
+      "saving": "4000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L08",
+      "capacity": 5,
+      "purchase": "100350000000",
+      "kit": "60350000000",
+      "work": "4000000",
+      "seconds": "2880000000",
+      "saving": "40000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L08",
+      "capacity": 25,
+      "purchase": "100350000000",
+      "kit": "60350000000",
+      "work": "4000000",
+      "seconds": "576000000",
+      "saving": "40000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L08",
+      "capacity": 50,
+      "purchase": "100350000000",
+      "kit": "60350000000",
+      "work": "4000000",
+      "seconds": "288000000",
+      "saving": "40000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "L09",
+      "capacity": 5,
+      "purchase": "1000350000000",
+      "kit": "600350000000",
+      "work": "40000000",
+      "seconds": "28800000000",
+      "saving": "400000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "L09",
+      "capacity": 25,
+      "purchase": "1000350000000",
+      "kit": "600350000000",
+      "work": "40000000",
+      "seconds": "5760000000",
+      "saving": "400000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "L09",
+      "capacity": 50,
+      "purchase": "1000350000000",
+      "kit": "600350000000",
+      "work": "40000000",
+      "seconds": "2880000000",
+      "saving": "400000000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C01",
+      "capacity": 5,
+      "purchase": "350025000",
+      "kit": "350015000",
+      "work": "1",
+      "seconds": "720",
+      "saving": "10000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C01",
+      "capacity": 25,
+      "purchase": "350025000",
+      "kit": "350015000",
+      "work": "1",
+      "seconds": "144",
+      "saving": "10000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C01",
+      "capacity": 50,
+      "purchase": "350025000",
+      "kit": "350015000",
+      "work": "1",
+      "seconds": "72",
+      "saving": "10000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C02",
+      "capacity": 5,
+      "purchase": "350045000",
+      "kit": "350027000",
+      "work": "2",
+      "seconds": "1440",
+      "saving": "18000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "28494984"
+    },
+    {
+      "position": "2003750",
+      "id": "C02",
+      "capacity": 25,
+      "purchase": "350045000",
+      "kit": "350027000",
+      "work": "2",
+      "seconds": "288",
+      "saving": "18000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5683790"
+    },
+    {
+      "position": "2003750",
+      "id": "C02",
+      "capacity": 50,
+      "purchase": "350045000",
+      "kit": "350027000",
+      "work": "2",
+      "seconds": "144",
+      "saving": "18000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2840947"
+    },
+    {
+      "position": "2003750",
+      "id": "C03",
+      "capacity": 5,
+      "purchase": "350080000",
+      "kit": "350048000",
+      "work": "4",
+      "seconds": "2880",
+      "saving": "32000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "32070264"
+    },
+    {
+      "position": "2003750",
+      "id": "C03",
+      "capacity": 25,
+      "purchase": "350080000",
+      "kit": "350048000",
+      "work": "4",
+      "seconds": "576",
+      "saving": "32000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "6394797"
+    },
+    {
+      "position": "2003750",
+      "id": "C03",
+      "capacity": 50,
+      "purchase": "350080000",
+      "kit": "350048000",
+      "work": "4",
+      "seconds": "288",
+      "saving": "32000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "3196199"
+    },
+    {
+      "position": "2003750",
+      "id": "C04",
+      "capacity": 5,
+      "purchase": "350100000",
+      "kit": "350060000",
+      "work": "4",
+      "seconds": "2880",
+      "saving": "40000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C04",
+      "capacity": 25,
+      "purchase": "350100000",
+      "kit": "350060000",
+      "work": "4",
+      "seconds": "576",
+      "saving": "40000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C04",
+      "capacity": 50,
+      "purchase": "350100000",
+      "kit": "350060000",
+      "work": "4",
+      "seconds": "288",
+      "saving": "40000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C05",
+      "capacity": 5,
+      "purchase": "350180000",
+      "kit": "350108000",
+      "work": "8",
+      "seconds": "5760",
+      "saving": "72000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "28494984"
+    },
+    {
+      "position": "2003750",
+      "id": "C05",
+      "capacity": 25,
+      "purchase": "350180000",
+      "kit": "350108000",
+      "work": "8",
+      "seconds": "1152",
+      "saving": "72000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5683790"
+    },
+    {
+      "position": "2003750",
+      "id": "C05",
+      "capacity": 50,
+      "purchase": "350180000",
+      "kit": "350108000",
+      "work": "8",
+      "seconds": "576",
+      "saving": "72000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2840947"
+    },
+    {
+      "position": "2003750",
+      "id": "C06",
+      "capacity": 5,
+      "purchase": "350300000",
+      "kit": "350180000",
+      "work": "12",
+      "seconds": "8640",
+      "saving": "120000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C06",
+      "capacity": 25,
+      "purchase": "350300000",
+      "kit": "350180000",
+      "work": "12",
+      "seconds": "1728",
+      "saving": "120000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C06",
+      "capacity": 50,
+      "purchase": "350300000",
+      "kit": "350180000",
+      "work": "12",
+      "seconds": "864",
+      "saving": "120000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C07",
+      "capacity": 5,
+      "purchase": "350150000",
+      "kit": "350090000",
+      "work": "6",
+      "seconds": "4320",
+      "saving": "60000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C07",
+      "capacity": 25,
+      "purchase": "350150000",
+      "kit": "350090000",
+      "work": "6",
+      "seconds": "864",
+      "saving": "60000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C07",
+      "capacity": 50,
+      "purchase": "350150000",
+      "kit": "350090000",
+      "work": "6",
+      "seconds": "432",
+      "saving": "60000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C08",
+      "capacity": 5,
+      "purchase": "350500000",
+      "kit": "350300000",
+      "work": "20",
+      "seconds": "14400",
+      "saving": "200000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C08",
+      "capacity": 25,
+      "purchase": "350500000",
+      "kit": "350300000",
+      "work": "20",
+      "seconds": "2880",
+      "saving": "200000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C08",
+      "capacity": 50,
+      "purchase": "350500000",
+      "kit": "350300000",
+      "work": "20",
+      "seconds": "1440",
+      "saving": "200000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C09",
+      "capacity": 5,
+      "purchase": "350250000",
+      "kit": "350150000",
+      "work": "10",
+      "seconds": "7200",
+      "saving": "100000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C09",
+      "capacity": 25,
+      "purchase": "350250000",
+      "kit": "350150000",
+      "work": "10",
+      "seconds": "1440",
+      "saving": "100000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C09",
+      "capacity": 50,
+      "purchase": "350250000",
+      "kit": "350150000",
+      "work": "10",
+      "seconds": "720",
+      "saving": "100000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C10",
+      "capacity": 5,
+      "purchase": "350600000",
+      "kit": "350360000",
+      "work": "24",
+      "seconds": "17280",
+      "saving": "240000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C10",
+      "capacity": 25,
+      "purchase": "350600000",
+      "kit": "350360000",
+      "work": "24",
+      "seconds": "3456",
+      "saving": "240000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C10",
+      "capacity": 50,
+      "purchase": "350600000",
+      "kit": "350360000",
+      "work": "24",
+      "seconds": "1728",
+      "saving": "240000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C11",
+      "capacity": 5,
+      "purchase": "351500000",
+      "kit": "350900000",
+      "work": "60",
+      "seconds": "43200",
+      "saving": "600000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C11",
+      "capacity": 25,
+      "purchase": "351500000",
+      "kit": "350900000",
+      "work": "60",
+      "seconds": "8640",
+      "saving": "600000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C11",
+      "capacity": 50,
+      "purchase": "351500000",
+      "kit": "350900000",
+      "work": "60",
+      "seconds": "4320",
+      "saving": "600000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "2003750",
+      "id": "C12",
+      "capacity": 5,
+      "purchase": "355000000",
+      "kit": "353000000",
+      "work": "200",
+      "seconds": "144000",
+      "saving": "2000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "25636911"
+    },
+    {
+      "position": "2003750",
+      "id": "C12",
+      "capacity": 25,
+      "purchase": "355000000",
+      "kit": "353000000",
+      "work": "200",
+      "seconds": "28800",
+      "saving": "2000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "5115070"
+    },
+    {
+      "position": "2003750",
+      "id": "C12",
+      "capacity": 50,
+      "purchase": "355000000",
+      "kit": "353000000",
+      "work": "200",
+      "seconds": "14400",
+      "saving": "2000000",
+      "factoryCost": "355000000",
+      "idealPaybackSeconds": "2556768"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L01",
+      "capacity": 5,
+      "purchase": "2100500000",
+      "kit": "2100300000",
+      "work": "20",
+      "seconds": "14400",
+      "saving": "200000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L01",
+      "capacity": 25,
+      "purchase": "2100500000",
+      "kit": "2100300000",
+      "work": "20",
+      "seconds": "2880",
+      "saving": "200000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L01",
+      "capacity": 50,
+      "purchase": "2100500000",
+      "kit": "2100300000",
+      "work": "20",
+      "seconds": "1440",
+      "saving": "200000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L02",
+      "capacity": 5,
+      "purchase": "2102500000",
+      "kit": "2101500000",
+      "work": "100",
+      "seconds": "72000",
+      "saving": "1000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L02",
+      "capacity": 25,
+      "purchase": "2102500000",
+      "kit": "2101500000",
+      "work": "100",
+      "seconds": "14400",
+      "saving": "1000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L02",
+      "capacity": 50,
+      "purchase": "2102500000",
+      "kit": "2101500000",
+      "work": "100",
+      "seconds": "7200",
+      "saving": "1000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L03",
+      "capacity": 5,
+      "purchase": "2110000000",
+      "kit": "2106000000",
+      "work": "400",
+      "seconds": "288000",
+      "saving": "4000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L03",
+      "capacity": 25,
+      "purchase": "2110000000",
+      "kit": "2106000000",
+      "work": "400",
+      "seconds": "57600",
+      "saving": "4000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L03",
+      "capacity": 50,
+      "purchase": "2110000000",
+      "kit": "2106000000",
+      "work": "400",
+      "seconds": "28800",
+      "saving": "4000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L04",
+      "capacity": 5,
+      "purchase": "2150000000",
+      "kit": "2130000000",
+      "work": "2000",
+      "seconds": "1440000",
+      "saving": "20000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L04",
+      "capacity": 25,
+      "purchase": "2150000000",
+      "kit": "2130000000",
+      "work": "2000",
+      "seconds": "288000",
+      "saving": "20000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L04",
+      "capacity": 50,
+      "purchase": "2150000000",
+      "kit": "2130000000",
+      "work": "2000",
+      "seconds": "144000",
+      "saving": "20000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L05",
+      "capacity": 5,
+      "purchase": "2350000000",
+      "kit": "2250000000",
+      "work": "10000",
+      "seconds": "7200000",
+      "saving": "100000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L05",
+      "capacity": 25,
+      "purchase": "2350000000",
+      "kit": "2250000000",
+      "work": "10000",
+      "seconds": "1440000",
+      "saving": "100000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L05",
+      "capacity": 50,
+      "purchase": "2350000000",
+      "kit": "2250000000",
+      "work": "10000",
+      "seconds": "720000",
+      "saving": "100000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L06",
+      "capacity": 5,
+      "purchase": "3100000000",
+      "kit": "2700000000",
+      "work": "40000",
+      "seconds": "28800000",
+      "saving": "400000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L06",
+      "capacity": 25,
+      "purchase": "3100000000",
+      "kit": "2700000000",
+      "work": "40000",
+      "seconds": "5760000",
+      "saving": "400000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L06",
+      "capacity": 50,
+      "purchase": "3100000000",
+      "kit": "2700000000",
+      "work": "40000",
+      "seconds": "2880000",
+      "saving": "400000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L07",
+      "capacity": 5,
+      "purchase": "12100000000",
+      "kit": "8100000000",
+      "work": "400000",
+      "seconds": "288000000",
+      "saving": "4000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L07",
+      "capacity": 25,
+      "purchase": "12100000000",
+      "kit": "8100000000",
+      "work": "400000",
+      "seconds": "57600000",
+      "saving": "4000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L07",
+      "capacity": 50,
+      "purchase": "12100000000",
+      "kit": "8100000000",
+      "work": "400000",
+      "seconds": "28800000",
+      "saving": "4000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L08",
+      "capacity": 5,
+      "purchase": "102100000000",
+      "kit": "62100000000",
+      "work": "4000000",
+      "seconds": "2880000000",
+      "saving": "40000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L08",
+      "capacity": 25,
+      "purchase": "102100000000",
+      "kit": "62100000000",
+      "work": "4000000",
+      "seconds": "576000000",
+      "saving": "40000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L08",
+      "capacity": 50,
+      "purchase": "102100000000",
+      "kit": "62100000000",
+      "work": "4000000",
+      "seconds": "288000000",
+      "saving": "40000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L09",
+      "capacity": 5,
+      "purchase": "1002100000000",
+      "kit": "602100000000",
+      "work": "40000000",
+      "seconds": "28800000000",
+      "saving": "400000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L09",
+      "capacity": 25,
+      "purchase": "1002100000000",
+      "kit": "602100000000",
+      "work": "40000000",
+      "seconds": "5760000000",
+      "saving": "400000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "L09",
+      "capacity": 50,
+      "purchase": "1002100000000",
+      "kit": "602100000000",
+      "work": "40000000",
+      "seconds": "2880000000",
+      "saving": "400000000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C01",
+      "capacity": 5,
+      "purchase": "2100025000",
+      "kit": "2100015000",
+      "work": "1",
+      "seconds": "720",
+      "saving": "10000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C01",
+      "capacity": 25,
+      "purchase": "2100025000",
+      "kit": "2100015000",
+      "work": "1",
+      "seconds": "144",
+      "saving": "10000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C01",
+      "capacity": 50,
+      "purchase": "2100025000",
+      "kit": "2100015000",
+      "work": "1",
+      "seconds": "72",
+      "saving": "10000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C02",
+      "capacity": 5,
+      "purchase": "2100045000",
+      "kit": "2100027000",
+      "work": "2",
+      "seconds": "1440",
+      "saving": "18000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "168963211"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C02",
+      "capacity": 25,
+      "purchase": "2100045000",
+      "kit": "2100027000",
+      "work": "2",
+      "seconds": "288",
+      "saving": "18000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "33702469"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C02",
+      "capacity": 50,
+      "purchase": "2100045000",
+      "kit": "2100027000",
+      "work": "2",
+      "seconds": "144",
+      "saving": "18000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "16845616"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C03",
+      "capacity": 5,
+      "purchase": "2100080000",
+      "kit": "2100048000",
+      "work": "4",
+      "seconds": "2880",
+      "saving": "32000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "190163112"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C03",
+      "capacity": 25,
+      "purchase": "2100080000",
+      "kit": "2100048000",
+      "work": "4",
+      "seconds": "576",
+      "saving": "32000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "37918439"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C03",
+      "capacity": 50,
+      "purchase": "2100080000",
+      "kit": "2100048000",
+      "work": "4",
+      "seconds": "288",
+      "saving": "32000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "18952108"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C04",
+      "capacity": 5,
+      "purchase": "2100100000",
+      "kit": "2100060000",
+      "work": "4",
+      "seconds": "2880",
+      "saving": "40000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C04",
+      "capacity": 25,
+      "purchase": "2100100000",
+      "kit": "2100060000",
+      "work": "4",
+      "seconds": "576",
+      "saving": "40000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C04",
+      "capacity": 50,
+      "purchase": "2100100000",
+      "kit": "2100060000",
+      "work": "4",
+      "seconds": "288",
+      "saving": "40000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C05",
+      "capacity": 5,
+      "purchase": "2100180000",
+      "kit": "2100108000",
+      "work": "8",
+      "seconds": "5760",
+      "saving": "72000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "168963211"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C05",
+      "capacity": 25,
+      "purchase": "2100180000",
+      "kit": "2100108000",
+      "work": "8",
+      "seconds": "1152",
+      "saving": "72000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "33702469"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C05",
+      "capacity": 50,
+      "purchase": "2100180000",
+      "kit": "2100108000",
+      "work": "8",
+      "seconds": "576",
+      "saving": "72000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "16845616"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C06",
+      "capacity": 5,
+      "purchase": "2100300000",
+      "kit": "2100180000",
+      "work": "12",
+      "seconds": "8640",
+      "saving": "120000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C06",
+      "capacity": 25,
+      "purchase": "2100300000",
+      "kit": "2100180000",
+      "work": "12",
+      "seconds": "1728",
+      "saving": "120000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C06",
+      "capacity": 50,
+      "purchase": "2100300000",
+      "kit": "2100180000",
+      "work": "12",
+      "seconds": "864",
+      "saving": "120000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C07",
+      "capacity": 5,
+      "purchase": "2100150000",
+      "kit": "2100090000",
+      "work": "6",
+      "seconds": "4320",
+      "saving": "60000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C07",
+      "capacity": 25,
+      "purchase": "2100150000",
+      "kit": "2100090000",
+      "work": "6",
+      "seconds": "864",
+      "saving": "60000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C07",
+      "capacity": 50,
+      "purchase": "2100150000",
+      "kit": "2100090000",
+      "work": "6",
+      "seconds": "432",
+      "saving": "60000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C08",
+      "capacity": 5,
+      "purchase": "2100500000",
+      "kit": "2100300000",
+      "work": "20",
+      "seconds": "14400",
+      "saving": "200000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C08",
+      "capacity": 25,
+      "purchase": "2100500000",
+      "kit": "2100300000",
+      "work": "20",
+      "seconds": "2880",
+      "saving": "200000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C08",
+      "capacity": 50,
+      "purchase": "2100500000",
+      "kit": "2100300000",
+      "work": "20",
+      "seconds": "1440",
+      "saving": "200000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C09",
+      "capacity": 5,
+      "purchase": "2100250000",
+      "kit": "2100150000",
+      "work": "10",
+      "seconds": "7200",
+      "saving": "100000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C09",
+      "capacity": 25,
+      "purchase": "2100250000",
+      "kit": "2100150000",
+      "work": "10",
+      "seconds": "1440",
+      "saving": "100000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C09",
+      "capacity": 50,
+      "purchase": "2100250000",
+      "kit": "2100150000",
+      "work": "10",
+      "seconds": "720",
+      "saving": "100000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C10",
+      "capacity": 5,
+      "purchase": "2100600000",
+      "kit": "2100360000",
+      "work": "24",
+      "seconds": "17280",
+      "saving": "240000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C10",
+      "capacity": 25,
+      "purchase": "2100600000",
+      "kit": "2100360000",
+      "work": "24",
+      "seconds": "3456",
+      "saving": "240000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C10",
+      "capacity": 50,
+      "purchase": "2100600000",
+      "kit": "2100360000",
+      "work": "24",
+      "seconds": "1728",
+      "saving": "240000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C11",
+      "capacity": 5,
+      "purchase": "2101500000",
+      "kit": "2100900000",
+      "work": "60",
+      "seconds": "43200",
+      "saving": "600000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C11",
+      "capacity": 25,
+      "purchase": "2101500000",
+      "kit": "2100900000",
+      "work": "60",
+      "seconds": "8640",
+      "saving": "600000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C11",
+      "capacity": 50,
+      "purchase": "2101500000",
+      "kit": "2100900000",
+      "work": "60",
+      "seconds": "4320",
+      "saving": "600000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C12",
+      "capacity": 5,
+      "purchase": "2105000000",
+      "kit": "2103000000",
+      "work": "200",
+      "seconds": "144000",
+      "saving": "2000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "152016049"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C12",
+      "capacity": 25,
+      "purchase": "2105000000",
+      "kit": "2103000000",
+      "work": "200",
+      "seconds": "28800",
+      "saving": "2000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "30330199"
+    },
+    {
+      "position": "473036523629040000",
+      "id": "C12",
+      "capacity": 50,
+      "purchase": "2105000000",
+      "kit": "2103000000",
+      "work": "200",
+      "seconds": "14400",
+      "saving": "2000000",
+      "factoryCost": "2105000000",
+      "idealPaybackSeconds": "15160549"
+    }
+  ],
+  "schedule": [
+    {
+      "labRate": 0,
+      "finished": 29398740,
+      "remainingRP": 378499,
+      "completed": [
+        {
+          "id": "T00",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 3600,
+          "completed": 3660,
+          "rp": 1
+        },
+        {
+          "id": "U-C01-1",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 7200,
+          "completed": 7260,
+          "rp": 1
+        },
+        {
+          "id": "U-L01-1",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 10800,
+          "completed": 10860,
+          "rp": 1
+        },
+        {
+          "id": "T-ENERGY",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 18000,
+          "completed": 18120,
+          "rp": 2
+        },
+        {
+          "id": "A01",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 25200,
+          "completed": 25320,
+          "rp": 2
+        },
+        {
+          "id": "U-C01-2",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 32400,
+          "completed": 32520,
+          "rp": 2
+        },
+        {
+          "id": "U-L01-2",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 39600,
+          "completed": 39720,
+          "rp": 2
+        },
+        {
+          "id": "U-C01-3",
+          "world": 0,
+          "cost": 180,
+          "enqueued": 50400,
+          "completed": 50580,
+          "rp": 3
+        },
+        {
+          "id": "U-L01-3",
+          "world": 0,
+          "cost": 180,
+          "enqueued": 61200,
+          "completed": 61380,
+          "rp": 3
+        },
+        {
+          "id": "U-C01-4",
+          "world": 0,
+          "cost": 240,
+          "enqueued": 75600,
+          "completed": 75840,
+          "rp": 4
+        },
+        {
+          "id": "U-L01-4",
+          "world": 0,
+          "cost": 240,
+          "enqueued": 90000,
+          "completed": 90240,
+          "rp": 4
+        },
+        {
+          "id": "U-C01-5",
+          "world": 0,
+          "cost": 300,
+          "enqueued": 108000,
+          "completed": 108300,
+          "rp": 5
+        },
+        {
+          "id": "U-L01-5",
+          "world": 0,
+          "cost": 300,
+          "enqueued": 126000,
+          "completed": 126300,
+          "rp": 5
+        },
+        {
+          "id": "F-C02",
+          "world": 1,
+          "cost": 240,
+          "enqueued": 140400,
+          "completed": 140640,
+          "rp": 4
+        },
+        {
+          "id": "U-C02-1",
+          "world": 1,
+          "cost": 120,
+          "enqueued": 147600,
+          "completed": 147720,
+          "rp": 2
+        },
+        {
+          "id": "T-LOG",
+          "world": 1,
+          "cost": 180,
+          "enqueued": 158400,
+          "completed": 158580,
+          "rp": 3
+        },
+        {
+          "id": "U-C02-2",
+          "world": 1,
+          "cost": 240,
+          "enqueued": 172800,
+          "completed": 173040,
+          "rp": 4
+        },
+        {
+          "id": "U-C02-3",
+          "world": 1,
+          "cost": 360,
+          "enqueued": 194400,
+          "completed": 194760,
+          "rp": 6
+        },
+        {
+          "id": "U-C02-4",
+          "world": 1,
+          "cost": 480,
+          "enqueued": 223200,
+          "completed": 223680,
+          "rp": 8
+        },
+        {
+          "id": "U-C02-5",
+          "world": 1,
+          "cost": 600,
+          "enqueued": 259200,
+          "completed": 259800,
+          "rp": 10
+        },
+        {
+          "id": "T-INFRA",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 273600,
+          "completed": 273840,
+          "rp": 4
+        },
+        {
+          "id": "F-C03",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 295200,
+          "completed": 295560,
+          "rp": 6
+        },
+        {
+          "id": "U-C03-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 306000,
+          "completed": 306180,
+          "rp": 3
+        },
+        {
+          "id": "F-C04",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 327600,
+          "completed": 327960,
+          "rp": 6
+        },
+        {
+          "id": "U-C04-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 338400,
+          "completed": 338580,
+          "rp": 3
+        },
+        {
+          "id": "F-C07",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 360000,
+          "completed": 360360,
+          "rp": 6
+        },
+        {
+          "id": "U-C07-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 370800,
+          "completed": 370980,
+          "rp": 3
+        },
+        {
+          "id": "F-C09",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 392400,
+          "completed": 392760,
+          "rp": 6
+        },
+        {
+          "id": "U-C09-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 403200,
+          "completed": 403380,
+          "rp": 3
+        },
+        {
+          "id": "T-MAINT",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 417600,
+          "completed": 417840,
+          "rp": 4
+        },
+        {
+          "id": "A02",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 432000,
+          "completed": 432240,
+          "rp": 4
+        },
+        {
+          "id": "F-L02",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 453600,
+          "completed": 453960,
+          "rp": 6
+        },
+        {
+          "id": "U-L02-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 464400,
+          "completed": 464580,
+          "rp": 3
+        },
+        {
+          "id": "U-C03-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 486000,
+          "completed": 486360,
+          "rp": 6
+        },
+        {
+          "id": "U-C04-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 507600,
+          "completed": 507960,
+          "rp": 6
+        },
+        {
+          "id": "U-C07-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 529200,
+          "completed": 529560,
+          "rp": 6
+        },
+        {
+          "id": "U-C09-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 550800,
+          "completed": 551160,
+          "rp": 6
+        },
+        {
+          "id": "U-L02-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 572400,
+          "completed": 572760,
+          "rp": 6
+        },
+        {
+          "id": "U-C03-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 604800,
+          "completed": 605340,
+          "rp": 9
+        },
+        {
+          "id": "U-C04-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 637200,
+          "completed": 637740,
+          "rp": 9
+        },
+        {
+          "id": "U-C07-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 669600,
+          "completed": 670140,
+          "rp": 9
+        },
+        {
+          "id": "U-C09-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 702000,
+          "completed": 702540,
+          "rp": 9
+        },
+        {
+          "id": "U-L02-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 734400,
+          "completed": 734940,
+          "rp": 9
+        },
+        {
+          "id": "U-C03-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 777600,
+          "completed": 778320,
+          "rp": 12
+        },
+        {
+          "id": "U-C04-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 820800,
+          "completed": 821520,
+          "rp": 12
+        },
+        {
+          "id": "U-C07-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 864000,
+          "completed": 864720,
+          "rp": 12
+        },
+        {
+          "id": "U-C09-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 907200,
+          "completed": 907920,
+          "rp": 12
+        },
+        {
+          "id": "U-L02-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 950400,
+          "completed": 951120,
+          "rp": 12
+        },
+        {
+          "id": "U-C03-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 1004400,
+          "completed": 1005300,
+          "rp": 15
+        },
+        {
+          "id": "U-C04-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 1058400,
+          "completed": 1059300,
+          "rp": 15
+        },
+        {
+          "id": "U-C07-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 1112400,
+          "completed": 1113300,
+          "rp": 15
+        },
+        {
+          "id": "U-C09-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 1166400,
+          "completed": 1167300,
+          "rp": 15
+        },
+        {
+          "id": "U-L02-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 1220400,
+          "completed": 1221300,
+          "rp": 15
+        },
+        {
+          "id": "A03",
+          "world": 3,
+          "cost": 360,
+          "enqueued": 1242000,
+          "completed": 1242360,
+          "rp": 6
+        },
+        {
+          "id": "F-C05",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1270800,
+          "completed": 1271280,
+          "rp": 8
+        },
+        {
+          "id": "U-C05-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1285200,
+          "completed": 1285440,
+          "rp": 4
+        },
+        {
+          "id": "F-C06",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1314000,
+          "completed": 1314480,
+          "rp": 8
+        },
+        {
+          "id": "U-C06-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1328400,
+          "completed": 1328640,
+          "rp": 4
+        },
+        {
+          "id": "F-C10",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1357200,
+          "completed": 1357680,
+          "rp": 8
+        },
+        {
+          "id": "U-C10-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1371600,
+          "completed": 1371840,
+          "rp": 4
+        },
+        {
+          "id": "F-L03",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1400400,
+          "completed": 1400880,
+          "rp": 8
+        },
+        {
+          "id": "U-L03-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1414800,
+          "completed": 1415040,
+          "rp": 4
+        },
+        {
+          "id": "U-C05-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1443600,
+          "completed": 1444080,
+          "rp": 8
+        },
+        {
+          "id": "U-C06-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1472400,
+          "completed": 1472880,
+          "rp": 8
+        },
+        {
+          "id": "U-C10-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1501200,
+          "completed": 1501680,
+          "rp": 8
+        },
+        {
+          "id": "U-L03-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1530000,
+          "completed": 1530480,
+          "rp": 8
+        },
+        {
+          "id": "U-C05-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1573200,
+          "completed": 1573920,
+          "rp": 12
+        },
+        {
+          "id": "U-C06-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1616400,
+          "completed": 1617120,
+          "rp": 12
+        },
+        {
+          "id": "U-C10-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1659600,
+          "completed": 1660320,
+          "rp": 12
+        },
+        {
+          "id": "U-L03-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1702800,
+          "completed": 1703520,
+          "rp": 12
+        },
+        {
+          "id": "U-C05-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1760400,
+          "completed": 1761360,
+          "rp": 16
+        },
+        {
+          "id": "U-C06-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1818000,
+          "completed": 1818960,
+          "rp": 16
+        },
+        {
+          "id": "U-C10-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1875600,
+          "completed": 1876560,
+          "rp": 16
+        },
+        {
+          "id": "U-L03-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1933200,
+          "completed": 1934160,
+          "rp": 16
+        },
+        {
+          "id": "U-C05-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 2005200,
+          "completed": 2006400,
+          "rp": 20
+        },
+        {
+          "id": "U-C06-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 2077200,
+          "completed": 2078400,
+          "rp": 20
+        },
+        {
+          "id": "U-C10-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 2149200,
+          "completed": 2150400,
+          "rp": 20
+        },
+        {
+          "id": "U-L03-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 2221200,
+          "completed": 2222400,
+          "rp": 20
+        },
+        {
+          "id": "F-C08",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2257200,
+          "completed": 2257800,
+          "rp": 10
+        },
+        {
+          "id": "U-C08-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 2275200,
+          "completed": 2275500,
+          "rp": 5
+        },
+        {
+          "id": "F-C11",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2311200,
+          "completed": 2311800,
+          "rp": 10
+        },
+        {
+          "id": "U-C11-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 2329200,
+          "completed": 2329500,
+          "rp": 5
+        },
+        {
+          "id": "T-LAB",
+          "world": 4,
+          "cost": 480,
+          "enqueued": 2358000,
+          "completed": 2358480,
+          "rp": 8
+        },
+        {
+          "id": "F-L04",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2394000,
+          "completed": 2394600,
+          "rp": 10
+        },
+        {
+          "id": "U-L04-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 2412000,
+          "completed": 2412300,
+          "rp": 5
+        },
+        {
+          "id": "U-C08-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2448000,
+          "completed": 2448600,
+          "rp": 10
+        },
+        {
+          "id": "U-C11-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2484000,
+          "completed": 2484600,
+          "rp": 10
+        },
+        {
+          "id": "U-L04-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2520000,
+          "completed": 2520600,
+          "rp": 10
+        },
+        {
+          "id": "U-C08-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 2574000,
+          "completed": 2574900,
+          "rp": 15
+        },
+        {
+          "id": "U-C11-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 2628000,
+          "completed": 2628900,
+          "rp": 15
+        },
+        {
+          "id": "U-L04-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 2682000,
+          "completed": 2682900,
+          "rp": 15
+        },
+        {
+          "id": "U-C08-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 2754000,
+          "completed": 2755200,
+          "rp": 20
+        },
+        {
+          "id": "U-C11-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 2826000,
+          "completed": 2827200,
+          "rp": 20
+        },
+        {
+          "id": "U-L04-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 2898000,
+          "completed": 2899200,
+          "rp": 20
+        },
+        {
+          "id": "U-C08-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 2988000,
+          "completed": 2989500,
+          "rp": 25
+        },
+        {
+          "id": "U-C11-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 3078000,
+          "completed": 3079500,
+          "rp": 25
+        },
+        {
+          "id": "U-L04-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 3168000,
+          "completed": 3169500,
+          "rp": 25
+        },
+        {
+          "id": "F-C12",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3211200,
+          "completed": 3211920,
+          "rp": 12
+        },
+        {
+          "id": "U-C12-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 3232800,
+          "completed": 3233160,
+          "rp": 6
+        },
+        {
+          "id": "T-MFG",
+          "world": 5,
+          "cost": 600,
+          "enqueued": 3268800,
+          "completed": 3269400,
+          "rp": 10
+        },
+        {
+          "id": "A04",
+          "world": 5,
+          "cost": 600,
+          "enqueued": 3304800,
+          "completed": 3305400,
+          "rp": 10
+        },
+        {
+          "id": "F-L05",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3348000,
+          "completed": 3348720,
+          "rp": 12
+        },
+        {
+          "id": "U-L05-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 3369600,
+          "completed": 3369960,
+          "rp": 6
+        },
+        {
+          "id": "F-L06",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3412800,
+          "completed": 3413520,
+          "rp": 12
+        },
+        {
+          "id": "U-L06-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 3434400,
+          "completed": 3434760,
+          "rp": 6
+        },
+        {
+          "id": "U-C12-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3477600,
+          "completed": 3478320,
+          "rp": 12
+        },
+        {
+          "id": "U-L05-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3520800,
+          "completed": 3521520,
+          "rp": 12
+        },
+        {
+          "id": "U-L06-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3564000,
+          "completed": 3564720,
+          "rp": 12
+        },
+        {
+          "id": "A05",
+          "world": 5,
+          "cost": 900,
+          "enqueued": 3618000,
+          "completed": 3618900,
+          "rp": 15
+        },
+        {
+          "id": "U-C12-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 3682800,
+          "completed": 3683880,
+          "rp": 18
+        },
+        {
+          "id": "U-L05-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 3747600,
+          "completed": 3748680,
+          "rp": 18
+        },
+        {
+          "id": "U-L06-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 3812400,
+          "completed": 3813480,
+          "rp": 18
+        },
+        {
+          "id": "U-C12-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 3898800,
+          "completed": 3900240,
+          "rp": 24
+        },
+        {
+          "id": "U-L05-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 3985200,
+          "completed": 3986640,
+          "rp": 24
+        },
+        {
+          "id": "U-L06-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 4071600,
+          "completed": 4073040,
+          "rp": 24
+        },
+        {
+          "id": "U-C12-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 4179600,
+          "completed": 4181400,
+          "rp": 30
+        },
+        {
+          "id": "U-L05-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 4287600,
+          "completed": 4289400,
+          "rp": 30
+        },
+        {
+          "id": "U-L06-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 4395600,
+          "completed": 4397400,
+          "rp": 30
+        },
+        {
+          "id": "T-COSMIC",
+          "world": 6,
+          "cost": 720,
+          "enqueued": 4438800,
+          "completed": 4439520,
+          "rp": 12
+        },
+        {
+          "id": "F-L07",
+          "world": 7,
+          "cost": 960,
+          "enqueued": 4496400,
+          "completed": 4497360,
+          "rp": 16
+        },
+        {
+          "id": "U-L07-1",
+          "world": 7,
+          "cost": 480,
+          "enqueued": 4525200,
+          "completed": 4525680,
+          "rp": 8
+        },
+        {
+          "id": "U-L07-2",
+          "world": 7,
+          "cost": 960,
+          "enqueued": 4582800,
+          "completed": 4583760,
+          "rp": 16
+        },
+        {
+          "id": "U-L07-3",
+          "world": 7,
+          "cost": 1440,
+          "enqueued": 4669200,
+          "completed": 4670640,
+          "rp": 24
+        },
+        {
+          "id": "U-L07-4",
+          "world": 7,
+          "cost": 1920,
+          "enqueued": 4784400,
+          "completed": 4786320,
+          "rp": 32
+        },
+        {
+          "id": "U-L07-5",
+          "world": 7,
+          "cost": 2400,
+          "enqueued": 4928400,
+          "completed": 4930800,
+          "rp": 40
+        },
+        {
+          "id": "F-L08",
+          "world": 9,
+          "cost": 1200,
+          "enqueued": 9392400,
+          "completed": 9393600,
+          "rp": 73220
+        },
+        {
+          "id": "U-L08-1",
+          "world": 9,
+          "cost": 600,
+          "enqueued": 9393600,
+          "completed": 9394200,
+          "rp": 72630
+        },
+        {
+          "id": "U-L08-2",
+          "world": 9,
+          "cost": 1200,
+          "enqueued": 9394200,
+          "completed": 9395400,
+          "rp": 71450
+        },
+        {
+          "id": "U-L08-3",
+          "world": 9,
+          "cost": 1800,
+          "enqueued": 9395400,
+          "completed": 9397200,
+          "rp": 69680
+        },
+        {
+          "id": "U-L08-4",
+          "world": 9,
+          "cost": 2400,
+          "enqueued": 9397200,
+          "completed": 9399600,
+          "rp": 67320
+        },
+        {
+          "id": "U-L08-5",
+          "world": 9,
+          "cost": 3000,
+          "enqueued": 9399600,
+          "completed": 9402600,
+          "rp": 64370
+        },
+        {
+          "id": "F-L09",
+          "world": 16,
+          "cost": 2040,
+          "enqueued": 29379600,
+          "completed": 29381640,
+          "rp": 395314
+        },
+        {
+          "id": "U-L09-1",
+          "world": 16,
+          "cost": 1020,
+          "enqueued": 29381640,
+          "completed": 29382660,
+          "rp": 394311
+        },
+        {
+          "id": "A06",
+          "world": 16,
+          "cost": 1800,
+          "enqueued": 29382660,
+          "completed": 29384460,
+          "rp": 392541
+        },
+        {
+          "id": "U-L09-2",
+          "world": 16,
+          "cost": 2040,
+          "enqueued": 29384460,
+          "completed": 29386500,
+          "rp": 390535
+        },
+        {
+          "id": "U-L09-3",
+          "world": 16,
+          "cost": 3060,
+          "enqueued": 29386500,
+          "completed": 29389560,
+          "rp": 387526
+        },
+        {
+          "id": "U-L09-4",
+          "world": 16,
+          "cost": 4080,
+          "enqueued": 29389560,
+          "completed": 29393640,
+          "rp": 383514
+        },
+        {
+          "id": "U-L09-5",
+          "world": 16,
+          "cost": 5100,
+          "enqueued": 29393640,
+          "completed": 29398740,
+          "rp": 378499
+        }
+      ]
+    },
+    {
+      "labRate": 10,
+      "finished": 29398740,
+      "remainingRP": 460162,
+      "completed": [
+        {
+          "id": "T00",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 3086,
+          "completed": 3146,
+          "rp": 1
+        },
+        {
+          "id": "U-C01-1",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 6172,
+          "completed": 6232,
+          "rp": 1
+        },
+        {
+          "id": "U-L01-1",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 9258,
+          "completed": 9318,
+          "rp": 1
+        },
+        {
+          "id": "T-ENERGY",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 15429,
+          "completed": 15549,
+          "rp": 2
+        },
+        {
+          "id": "A01",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 21600,
+          "completed": 21720,
+          "rp": 2
+        },
+        {
+          "id": "U-C01-2",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 27772,
+          "completed": 27892,
+          "rp": 2
+        },
+        {
+          "id": "U-L01-2",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 33943,
+          "completed": 34063,
+          "rp": 2
+        },
+        {
+          "id": "U-C01-3",
+          "world": 0,
+          "cost": 180,
+          "enqueued": 43200,
+          "completed": 43380,
+          "rp": 3
+        },
+        {
+          "id": "U-L01-3",
+          "world": 0,
+          "cost": 180,
+          "enqueued": 52458,
+          "completed": 52638,
+          "rp": 3
+        },
+        {
+          "id": "U-C01-4",
+          "world": 0,
+          "cost": 240,
+          "enqueued": 64800,
+          "completed": 65040,
+          "rp": 4
+        },
+        {
+          "id": "U-L01-4",
+          "world": 0,
+          "cost": 240,
+          "enqueued": 77143,
+          "completed": 77383,
+          "rp": 4
+        },
+        {
+          "id": "U-C01-5",
+          "world": 0,
+          "cost": 300,
+          "enqueued": 92572,
+          "completed": 92872,
+          "rp": 5
+        },
+        {
+          "id": "U-L01-5",
+          "world": 0,
+          "cost": 300,
+          "enqueued": 108000,
+          "completed": 108300,
+          "rp": 5
+        },
+        {
+          "id": "F-C02",
+          "world": 1,
+          "cost": 240,
+          "enqueued": 120343,
+          "completed": 120583,
+          "rp": 4
+        },
+        {
+          "id": "U-C02-1",
+          "world": 1,
+          "cost": 120,
+          "enqueued": 126515,
+          "completed": 126635,
+          "rp": 2
+        },
+        {
+          "id": "T-LOG",
+          "world": 1,
+          "cost": 180,
+          "enqueued": 135772,
+          "completed": 135952,
+          "rp": 3
+        },
+        {
+          "id": "U-C02-2",
+          "world": 1,
+          "cost": 240,
+          "enqueued": 148115,
+          "completed": 148355,
+          "rp": 4
+        },
+        {
+          "id": "U-C02-3",
+          "world": 1,
+          "cost": 360,
+          "enqueued": 166629,
+          "completed": 166989,
+          "rp": 7
+        },
+        {
+          "id": "U-C02-4",
+          "world": 1,
+          "cost": 480,
+          "enqueued": 191315,
+          "completed": 191795,
+          "rp": 9
+        },
+        {
+          "id": "U-C02-5",
+          "world": 1,
+          "cost": 600,
+          "enqueued": 222172,
+          "completed": 222772,
+          "rp": 11
+        },
+        {
+          "id": "T-INFRA",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 234515,
+          "completed": 234755,
+          "rp": 4
+        },
+        {
+          "id": "F-C03",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 253029,
+          "completed": 253389,
+          "rp": 7
+        },
+        {
+          "id": "U-C03-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 262286,
+          "completed": 262466,
+          "rp": 3
+        },
+        {
+          "id": "F-C04",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 280800,
+          "completed": 281160,
+          "rp": 7
+        },
+        {
+          "id": "U-C04-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 290058,
+          "completed": 290238,
+          "rp": 3
+        },
+        {
+          "id": "F-C07",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 308572,
+          "completed": 308932,
+          "rp": 7
+        },
+        {
+          "id": "U-C07-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 317829,
+          "completed": 318009,
+          "rp": 3
+        },
+        {
+          "id": "F-C09",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 336343,
+          "completed": 336703,
+          "rp": 7
+        },
+        {
+          "id": "U-C09-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 345600,
+          "completed": 345780,
+          "rp": 3
+        },
+        {
+          "id": "T-MAINT",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 357943,
+          "completed": 358183,
+          "rp": 4
+        },
+        {
+          "id": "A02",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 370286,
+          "completed": 370526,
+          "rp": 4
+        },
+        {
+          "id": "F-L02",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 388800,
+          "completed": 389160,
+          "rp": 7
+        },
+        {
+          "id": "U-L02-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 398058,
+          "completed": 398238,
+          "rp": 3
+        },
+        {
+          "id": "U-C03-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 416572,
+          "completed": 416932,
+          "rp": 7
+        },
+        {
+          "id": "U-C04-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 435086,
+          "completed": 435446,
+          "rp": 7
+        },
+        {
+          "id": "U-C07-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 453600,
+          "completed": 453960,
+          "rp": 7
+        },
+        {
+          "id": "U-C09-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 472115,
+          "completed": 472475,
+          "rp": 7
+        },
+        {
+          "id": "U-L02-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 490629,
+          "completed": 490989,
+          "rp": 7
+        },
+        {
+          "id": "U-C03-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 518400,
+          "completed": 518940,
+          "rp": 10
+        },
+        {
+          "id": "U-C04-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 546172,
+          "completed": 546712,
+          "rp": 10
+        },
+        {
+          "id": "U-C07-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 573943,
+          "completed": 574483,
+          "rp": 10
+        },
+        {
+          "id": "U-C09-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 601715,
+          "completed": 602255,
+          "rp": 10
+        },
+        {
+          "id": "U-L02-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 629486,
+          "completed": 630026,
+          "rp": 10
+        },
+        {
+          "id": "U-C03-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 666515,
+          "completed": 667235,
+          "rp": 14
+        },
+        {
+          "id": "U-C04-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 703543,
+          "completed": 704263,
+          "rp": 14
+        },
+        {
+          "id": "U-C07-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 740572,
+          "completed": 741292,
+          "rp": 14
+        },
+        {
+          "id": "U-C09-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 777600,
+          "completed": 778320,
+          "rp": 14
+        },
+        {
+          "id": "U-L02-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 814629,
+          "completed": 815349,
+          "rp": 14
+        },
+        {
+          "id": "U-C03-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 860915,
+          "completed": 861815,
+          "rp": 17
+        },
+        {
+          "id": "U-C04-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 907200,
+          "completed": 908100,
+          "rp": 17
+        },
+        {
+          "id": "U-C07-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 953486,
+          "completed": 954386,
+          "rp": 17
+        },
+        {
+          "id": "U-C09-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 999772,
+          "completed": 1000672,
+          "rp": 17
+        },
+        {
+          "id": "U-L02-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 1046058,
+          "completed": 1046958,
+          "rp": 17
+        },
+        {
+          "id": "A03",
+          "world": 3,
+          "cost": 360,
+          "enqueued": 1064572,
+          "completed": 1064932,
+          "rp": 7
+        },
+        {
+          "id": "F-C05",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1089258,
+          "completed": 1089738,
+          "rp": 9
+        },
+        {
+          "id": "U-C05-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1101600,
+          "completed": 1101840,
+          "rp": 4
+        },
+        {
+          "id": "F-C06",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1126286,
+          "completed": 1126766,
+          "rp": 9
+        },
+        {
+          "id": "U-C06-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1138629,
+          "completed": 1138869,
+          "rp": 4
+        },
+        {
+          "id": "F-C10",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1163315,
+          "completed": 1163795,
+          "rp": 9
+        },
+        {
+          "id": "U-C10-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1175658,
+          "completed": 1175898,
+          "rp": 4
+        },
+        {
+          "id": "F-L03",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1200343,
+          "completed": 1200823,
+          "rp": 9
+        },
+        {
+          "id": "U-L03-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 1212686,
+          "completed": 1212926,
+          "rp": 4
+        },
+        {
+          "id": "U-C05-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1237372,
+          "completed": 1237852,
+          "rp": 9
+        },
+        {
+          "id": "U-C06-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1262058,
+          "completed": 1262538,
+          "rp": 9
+        },
+        {
+          "id": "U-C10-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1286743,
+          "completed": 1287223,
+          "rp": 9
+        },
+        {
+          "id": "U-L03-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 1311429,
+          "completed": 1311909,
+          "rp": 9
+        },
+        {
+          "id": "U-C05-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1348458,
+          "completed": 1349178,
+          "rp": 14
+        },
+        {
+          "id": "U-C06-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1385486,
+          "completed": 1386206,
+          "rp": 14
+        },
+        {
+          "id": "U-C10-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1422515,
+          "completed": 1423235,
+          "rp": 14
+        },
+        {
+          "id": "U-L03-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 1459543,
+          "completed": 1460263,
+          "rp": 14
+        },
+        {
+          "id": "U-C05-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1508915,
+          "completed": 1509875,
+          "rp": 18
+        },
+        {
+          "id": "U-C06-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1558286,
+          "completed": 1559246,
+          "rp": 18
+        },
+        {
+          "id": "U-C10-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1607658,
+          "completed": 1608618,
+          "rp": 18
+        },
+        {
+          "id": "U-L03-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 1657029,
+          "completed": 1657989,
+          "rp": 18
+        },
+        {
+          "id": "U-C05-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 1718743,
+          "completed": 1719943,
+          "rp": 23
+        },
+        {
+          "id": "U-C06-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 1780458,
+          "completed": 1781658,
+          "rp": 23
+        },
+        {
+          "id": "U-C10-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 1842172,
+          "completed": 1843372,
+          "rp": 23
+        },
+        {
+          "id": "U-L03-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 1903886,
+          "completed": 1905086,
+          "rp": 23
+        },
+        {
+          "id": "F-C08",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 1934743,
+          "completed": 1935343,
+          "rp": 11
+        },
+        {
+          "id": "U-C08-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 1950172,
+          "completed": 1950472,
+          "rp": 5
+        },
+        {
+          "id": "F-C11",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 1981029,
+          "completed": 1981629,
+          "rp": 11
+        },
+        {
+          "id": "U-C11-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 1996458,
+          "completed": 1996758,
+          "rp": 5
+        },
+        {
+          "id": "T-LAB",
+          "world": 4,
+          "cost": 480,
+          "enqueued": 2021143,
+          "completed": 2021623,
+          "rp": 9
+        },
+        {
+          "id": "F-L04",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2052000,
+          "completed": 2052600,
+          "rp": 11
+        },
+        {
+          "id": "U-L04-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 2067429,
+          "completed": 2067729,
+          "rp": 5
+        },
+        {
+          "id": "U-C08-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2098286,
+          "completed": 2098886,
+          "rp": 11
+        },
+        {
+          "id": "U-C11-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2129143,
+          "completed": 2129743,
+          "rp": 11
+        },
+        {
+          "id": "U-L04-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 2160000,
+          "completed": 2160600,
+          "rp": 11
+        },
+        {
+          "id": "U-C08-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 2206286,
+          "completed": 2207186,
+          "rp": 17
+        },
+        {
+          "id": "U-C11-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 2252572,
+          "completed": 2253472,
+          "rp": 17
+        },
+        {
+          "id": "U-L04-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 2298858,
+          "completed": 2299758,
+          "rp": 17
+        },
+        {
+          "id": "U-C08-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 2360572,
+          "completed": 2361772,
+          "rp": 23
+        },
+        {
+          "id": "U-C11-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 2422286,
+          "completed": 2423486,
+          "rp": 23
+        },
+        {
+          "id": "U-L04-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 2484000,
+          "completed": 2485200,
+          "rp": 23
+        },
+        {
+          "id": "U-C08-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 2561143,
+          "completed": 2562643,
+          "rp": 29
+        },
+        {
+          "id": "U-C11-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 2638286,
+          "completed": 2639786,
+          "rp": 29
+        },
+        {
+          "id": "U-L04-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 2715429,
+          "completed": 2716929,
+          "rp": 29
+        },
+        {
+          "id": "F-C12",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 2752458,
+          "completed": 2753178,
+          "rp": 14
+        },
+        {
+          "id": "U-C12-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 2770972,
+          "completed": 2771332,
+          "rp": 7
+        },
+        {
+          "id": "T-MFG",
+          "world": 5,
+          "cost": 600,
+          "enqueued": 2801829,
+          "completed": 2802429,
+          "rp": 11
+        },
+        {
+          "id": "A04",
+          "world": 5,
+          "cost": 600,
+          "enqueued": 2832686,
+          "completed": 2833286,
+          "rp": 11
+        },
+        {
+          "id": "F-L05",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 2869715,
+          "completed": 2870435,
+          "rp": 14
+        },
+        {
+          "id": "U-L05-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 2888229,
+          "completed": 2888589,
+          "rp": 7
+        },
+        {
+          "id": "F-L06",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 2925258,
+          "completed": 2925978,
+          "rp": 14
+        },
+        {
+          "id": "U-L06-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 2943772,
+          "completed": 2944132,
+          "rp": 7
+        },
+        {
+          "id": "U-C12-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 2980800,
+          "completed": 2981520,
+          "rp": 14
+        },
+        {
+          "id": "U-L05-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3017829,
+          "completed": 3018549,
+          "rp": 14
+        },
+        {
+          "id": "U-L06-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 3054858,
+          "completed": 3055578,
+          "rp": 14
+        },
+        {
+          "id": "A05",
+          "world": 5,
+          "cost": 900,
+          "enqueued": 3101143,
+          "completed": 3102043,
+          "rp": 17
+        },
+        {
+          "id": "U-C12-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 3156686,
+          "completed": 3157766,
+          "rp": 21
+        },
+        {
+          "id": "U-L05-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 3212229,
+          "completed": 3213309,
+          "rp": 21
+        },
+        {
+          "id": "U-L06-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 3267772,
+          "completed": 3268852,
+          "rp": 21
+        },
+        {
+          "id": "U-C12-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 3341829,
+          "completed": 3343269,
+          "rp": 28
+        },
+        {
+          "id": "U-L05-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 3415886,
+          "completed": 3417326,
+          "rp": 28
+        },
+        {
+          "id": "U-L06-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 3489943,
+          "completed": 3491383,
+          "rp": 28
+        },
+        {
+          "id": "U-C12-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 3582515,
+          "completed": 3584315,
+          "rp": 35
+        },
+        {
+          "id": "U-L05-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 3675086,
+          "completed": 3676886,
+          "rp": 35
+        },
+        {
+          "id": "U-L06-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 3767658,
+          "completed": 3769458,
+          "rp": 35
+        },
+        {
+          "id": "T-COSMIC",
+          "world": 6,
+          "cost": 720,
+          "enqueued": 3804686,
+          "completed": 3805406,
+          "rp": 14
+        },
+        {
+          "id": "F-L07",
+          "world": 7,
+          "cost": 960,
+          "enqueued": 3854058,
+          "completed": 3855018,
+          "rp": 18
+        },
+        {
+          "id": "U-L07-1",
+          "world": 7,
+          "cost": 480,
+          "enqueued": 3878743,
+          "completed": 3879223,
+          "rp": 9
+        },
+        {
+          "id": "U-L07-2",
+          "world": 7,
+          "cost": 960,
+          "enqueued": 3928115,
+          "completed": 3929075,
+          "rp": 18
+        },
+        {
+          "id": "U-L07-3",
+          "world": 7,
+          "cost": 1440,
+          "enqueued": 4002172,
+          "completed": 4003612,
+          "rp": 28
+        },
+        {
+          "id": "U-L07-4",
+          "world": 7,
+          "cost": 1920,
+          "enqueued": 4100915,
+          "completed": 4102835,
+          "rp": 37
+        },
+        {
+          "id": "U-L07-5",
+          "world": 7,
+          "cost": 2400,
+          "enqueued": 4224343,
+          "completed": 4226743,
+          "rp": 46
+        },
+        {
+          "id": "F-L08",
+          "world": 9,
+          "cost": 1200,
+          "enqueued": 9392400,
+          "completed": 9393600,
+          "rp": 99313
+        },
+        {
+          "id": "U-L08-1",
+          "world": 9,
+          "cost": 600,
+          "enqueued": 9393600,
+          "completed": 9394200,
+          "rp": 98725
+        },
+        {
+          "id": "U-L08-2",
+          "world": 9,
+          "cost": 1200,
+          "enqueued": 9394200,
+          "completed": 9395400,
+          "rp": 97548
+        },
+        {
+          "id": "U-L08-3",
+          "world": 9,
+          "cost": 1800,
+          "enqueued": 9395400,
+          "completed": 9397200,
+          "rp": 95783
+        },
+        {
+          "id": "U-L08-4",
+          "world": 9,
+          "cost": 2400,
+          "enqueued": 9397200,
+          "completed": 9399600,
+          "rp": 93430
+        },
+        {
+          "id": "U-L08-5",
+          "world": 9,
+          "cost": 3000,
+          "enqueued": 9399600,
+          "completed": 9402600,
+          "rp": 90488
+        },
+        {
+          "id": "F-L09",
+          "world": 16,
+          "cost": 2040,
+          "enqueued": 29379600,
+          "completed": 29381640,
+          "rp": 476929
+        },
+        {
+          "id": "U-L09-1",
+          "world": 16,
+          "cost": 1020,
+          "enqueued": 29381640,
+          "completed": 29382660,
+          "rp": 475929
+        },
+        {
+          "id": "A06",
+          "world": 16,
+          "cost": 1800,
+          "enqueued": 29382660,
+          "completed": 29384460,
+          "rp": 474164
+        },
+        {
+          "id": "U-L09-2",
+          "world": 16,
+          "cost": 2040,
+          "enqueued": 29384460,
+          "completed": 29386500,
+          "rp": 472164
+        },
+        {
+          "id": "U-L09-3",
+          "world": 16,
+          "cost": 3060,
+          "enqueued": 29386500,
+          "completed": 29389560,
+          "rp": 469163
+        },
+        {
+          "id": "U-L09-4",
+          "world": 16,
+          "cost": 4080,
+          "enqueued": 29389560,
+          "completed": 29393640,
+          "rp": 465163
+        },
+        {
+          "id": "U-L09-5",
+          "world": 16,
+          "cost": 5100,
+          "enqueued": 29393640,
+          "completed": 29398740,
+          "rp": 460162
+        }
+      ]
+    },
+    {
+      "labRate": 100,
+      "finished": 29398740,
+      "remainingRP": 1195130,
+      "completed": [
+        {
+          "id": "T00",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 1350,
+          "completed": 1410,
+          "rp": 2
+        },
+        {
+          "id": "U-C01-1",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 2700,
+          "completed": 2760,
+          "rp": 2
+        },
+        {
+          "id": "U-L01-1",
+          "world": 0,
+          "cost": 60,
+          "enqueued": 4050,
+          "completed": 4110,
+          "rp": 2
+        },
+        {
+          "id": "T-ENERGY",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 6750,
+          "completed": 6870,
+          "rp": 5
+        },
+        {
+          "id": "A01",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 9450,
+          "completed": 9570,
+          "rp": 5
+        },
+        {
+          "id": "U-C01-2",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 12150,
+          "completed": 12270,
+          "rp": 5
+        },
+        {
+          "id": "U-L01-2",
+          "world": 0,
+          "cost": 120,
+          "enqueued": 14850,
+          "completed": 14970,
+          "rp": 5
+        },
+        {
+          "id": "U-C01-3",
+          "world": 0,
+          "cost": 180,
+          "enqueued": 18900,
+          "completed": 19080,
+          "rp": 8
+        },
+        {
+          "id": "U-L01-3",
+          "world": 0,
+          "cost": 180,
+          "enqueued": 22950,
+          "completed": 23130,
+          "rp": 8
+        },
+        {
+          "id": "U-C01-4",
+          "world": 0,
+          "cost": 240,
+          "enqueued": 28350,
+          "completed": 28590,
+          "rp": 10
+        },
+        {
+          "id": "U-L01-4",
+          "world": 0,
+          "cost": 240,
+          "enqueued": 33750,
+          "completed": 33990,
+          "rp": 10
+        },
+        {
+          "id": "U-C01-5",
+          "world": 0,
+          "cost": 300,
+          "enqueued": 40500,
+          "completed": 40800,
+          "rp": 13
+        },
+        {
+          "id": "U-L01-5",
+          "world": 0,
+          "cost": 300,
+          "enqueued": 47250,
+          "completed": 47550,
+          "rp": 13
+        },
+        {
+          "id": "F-C02",
+          "world": 1,
+          "cost": 240,
+          "enqueued": 52650,
+          "completed": 52890,
+          "rp": 10
+        },
+        {
+          "id": "U-C02-1",
+          "world": 1,
+          "cost": 120,
+          "enqueued": 55350,
+          "completed": 55470,
+          "rp": 5
+        },
+        {
+          "id": "T-LOG",
+          "world": 1,
+          "cost": 180,
+          "enqueued": 59400,
+          "completed": 59580,
+          "rp": 8
+        },
+        {
+          "id": "U-C02-2",
+          "world": 1,
+          "cost": 240,
+          "enqueued": 64800,
+          "completed": 65040,
+          "rp": 10
+        },
+        {
+          "id": "U-C02-3",
+          "world": 1,
+          "cost": 360,
+          "enqueued": 72900,
+          "completed": 73260,
+          "rp": 16
+        },
+        {
+          "id": "U-C02-4",
+          "world": 1,
+          "cost": 480,
+          "enqueued": 83700,
+          "completed": 84180,
+          "rp": 21
+        },
+        {
+          "id": "U-C02-5",
+          "world": 1,
+          "cost": 600,
+          "enqueued": 97200,
+          "completed": 97800,
+          "rp": 26
+        },
+        {
+          "id": "T-INFRA",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 102600,
+          "completed": 102840,
+          "rp": 10
+        },
+        {
+          "id": "F-C03",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 110700,
+          "completed": 111060,
+          "rp": 16
+        },
+        {
+          "id": "U-C03-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 114750,
+          "completed": 114930,
+          "rp": 8
+        },
+        {
+          "id": "F-C04",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 122850,
+          "completed": 123210,
+          "rp": 16
+        },
+        {
+          "id": "U-C04-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 126900,
+          "completed": 127080,
+          "rp": 8
+        },
+        {
+          "id": "F-C07",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 135000,
+          "completed": 135360,
+          "rp": 16
+        },
+        {
+          "id": "U-C07-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 139050,
+          "completed": 139230,
+          "rp": 8
+        },
+        {
+          "id": "F-C09",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 147150,
+          "completed": 147510,
+          "rp": 16
+        },
+        {
+          "id": "U-C09-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 151200,
+          "completed": 151380,
+          "rp": 8
+        },
+        {
+          "id": "T-MAINT",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 156600,
+          "completed": 156840,
+          "rp": 10
+        },
+        {
+          "id": "A02",
+          "world": 2,
+          "cost": 240,
+          "enqueued": 162000,
+          "completed": 162240,
+          "rp": 10
+        },
+        {
+          "id": "F-L02",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 170100,
+          "completed": 170460,
+          "rp": 16
+        },
+        {
+          "id": "U-L02-1",
+          "world": 2,
+          "cost": 180,
+          "enqueued": 174150,
+          "completed": 174330,
+          "rp": 8
+        },
+        {
+          "id": "U-C03-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 182250,
+          "completed": 182610,
+          "rp": 16
+        },
+        {
+          "id": "U-C04-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 190350,
+          "completed": 190710,
+          "rp": 16
+        },
+        {
+          "id": "U-C07-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 198450,
+          "completed": 198810,
+          "rp": 16
+        },
+        {
+          "id": "U-C09-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 206550,
+          "completed": 206910,
+          "rp": 16
+        },
+        {
+          "id": "U-L02-2",
+          "world": 2,
+          "cost": 360,
+          "enqueued": 214650,
+          "completed": 215010,
+          "rp": 16
+        },
+        {
+          "id": "U-C03-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 226800,
+          "completed": 227340,
+          "rp": 24
+        },
+        {
+          "id": "U-C04-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 238950,
+          "completed": 239490,
+          "rp": 24
+        },
+        {
+          "id": "U-C07-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 251100,
+          "completed": 251640,
+          "rp": 24
+        },
+        {
+          "id": "U-C09-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 263250,
+          "completed": 263790,
+          "rp": 24
+        },
+        {
+          "id": "U-L02-3",
+          "world": 2,
+          "cost": 540,
+          "enqueued": 275400,
+          "completed": 275940,
+          "rp": 24
+        },
+        {
+          "id": "U-C03-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 291600,
+          "completed": 292320,
+          "rp": 32
+        },
+        {
+          "id": "U-C04-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 307800,
+          "completed": 308520,
+          "rp": 32
+        },
+        {
+          "id": "U-C07-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 324000,
+          "completed": 324720,
+          "rp": 32
+        },
+        {
+          "id": "U-C09-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 340200,
+          "completed": 340920,
+          "rp": 32
+        },
+        {
+          "id": "U-L02-4",
+          "world": 2,
+          "cost": 720,
+          "enqueued": 356400,
+          "completed": 357120,
+          "rp": 32
+        },
+        {
+          "id": "U-C03-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 376650,
+          "completed": 377550,
+          "rp": 40
+        },
+        {
+          "id": "U-C04-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 396900,
+          "completed": 397800,
+          "rp": 40
+        },
+        {
+          "id": "U-C07-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 417150,
+          "completed": 418050,
+          "rp": 40
+        },
+        {
+          "id": "U-C09-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 437400,
+          "completed": 438300,
+          "rp": 40
+        },
+        {
+          "id": "U-L02-5",
+          "world": 2,
+          "cost": 900,
+          "enqueued": 457650,
+          "completed": 458550,
+          "rp": 40
+        },
+        {
+          "id": "A03",
+          "world": 3,
+          "cost": 360,
+          "enqueued": 465750,
+          "completed": 466110,
+          "rp": 16
+        },
+        {
+          "id": "F-C05",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 476550,
+          "completed": 477030,
+          "rp": 21
+        },
+        {
+          "id": "U-C05-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 481950,
+          "completed": 482190,
+          "rp": 10
+        },
+        {
+          "id": "F-C06",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 492750,
+          "completed": 493230,
+          "rp": 21
+        },
+        {
+          "id": "U-C06-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 498150,
+          "completed": 498390,
+          "rp": 10
+        },
+        {
+          "id": "F-C10",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 508950,
+          "completed": 509430,
+          "rp": 21
+        },
+        {
+          "id": "U-C10-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 514350,
+          "completed": 514590,
+          "rp": 10
+        },
+        {
+          "id": "F-L03",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 525150,
+          "completed": 525630,
+          "rp": 21
+        },
+        {
+          "id": "U-L03-1",
+          "world": 3,
+          "cost": 240,
+          "enqueued": 530550,
+          "completed": 530790,
+          "rp": 10
+        },
+        {
+          "id": "U-C05-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 541350,
+          "completed": 541830,
+          "rp": 21
+        },
+        {
+          "id": "U-C06-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 552150,
+          "completed": 552630,
+          "rp": 21
+        },
+        {
+          "id": "U-C10-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 562950,
+          "completed": 563430,
+          "rp": 21
+        },
+        {
+          "id": "U-L03-2",
+          "world": 3,
+          "cost": 480,
+          "enqueued": 573750,
+          "completed": 574230,
+          "rp": 21
+        },
+        {
+          "id": "U-C05-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 589950,
+          "completed": 590670,
+          "rp": 32
+        },
+        {
+          "id": "U-C06-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 606150,
+          "completed": 606870,
+          "rp": 32
+        },
+        {
+          "id": "U-C10-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 622350,
+          "completed": 623070,
+          "rp": 32
+        },
+        {
+          "id": "U-L03-3",
+          "world": 3,
+          "cost": 720,
+          "enqueued": 638550,
+          "completed": 639270,
+          "rp": 32
+        },
+        {
+          "id": "U-C05-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 660150,
+          "completed": 661110,
+          "rp": 42
+        },
+        {
+          "id": "U-C06-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 681750,
+          "completed": 682710,
+          "rp": 42
+        },
+        {
+          "id": "U-C10-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 703350,
+          "completed": 704310,
+          "rp": 42
+        },
+        {
+          "id": "U-L03-4",
+          "world": 3,
+          "cost": 960,
+          "enqueued": 724950,
+          "completed": 725910,
+          "rp": 42
+        },
+        {
+          "id": "U-C05-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 751950,
+          "completed": 753150,
+          "rp": 53
+        },
+        {
+          "id": "U-C06-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 778950,
+          "completed": 780150,
+          "rp": 53
+        },
+        {
+          "id": "U-C10-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 805950,
+          "completed": 807150,
+          "rp": 53
+        },
+        {
+          "id": "U-L03-5",
+          "world": 3,
+          "cost": 1200,
+          "enqueued": 832950,
+          "completed": 834150,
+          "rp": 53
+        },
+        {
+          "id": "F-C08",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 846450,
+          "completed": 847050,
+          "rp": 26
+        },
+        {
+          "id": "U-C08-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 853200,
+          "completed": 853500,
+          "rp": 13
+        },
+        {
+          "id": "F-C11",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 866700,
+          "completed": 867300,
+          "rp": 26
+        },
+        {
+          "id": "U-C11-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 873450,
+          "completed": 873750,
+          "rp": 13
+        },
+        {
+          "id": "T-LAB",
+          "world": 4,
+          "cost": 480,
+          "enqueued": 884250,
+          "completed": 884730,
+          "rp": 21
+        },
+        {
+          "id": "F-L04",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 897750,
+          "completed": 898350,
+          "rp": 26
+        },
+        {
+          "id": "U-L04-1",
+          "world": 4,
+          "cost": 300,
+          "enqueued": 904500,
+          "completed": 904800,
+          "rp": 13
+        },
+        {
+          "id": "U-C08-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 918000,
+          "completed": 918600,
+          "rp": 26
+        },
+        {
+          "id": "U-C11-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 931500,
+          "completed": 932100,
+          "rp": 26
+        },
+        {
+          "id": "U-L04-2",
+          "world": 4,
+          "cost": 600,
+          "enqueued": 945000,
+          "completed": 945600,
+          "rp": 26
+        },
+        {
+          "id": "U-C08-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 965250,
+          "completed": 966150,
+          "rp": 40
+        },
+        {
+          "id": "U-C11-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 985500,
+          "completed": 986400,
+          "rp": 40
+        },
+        {
+          "id": "U-L04-3",
+          "world": 4,
+          "cost": 900,
+          "enqueued": 1005750,
+          "completed": 1006650,
+          "rp": 40
+        },
+        {
+          "id": "U-C08-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 1032750,
+          "completed": 1033950,
+          "rp": 53
+        },
+        {
+          "id": "U-C11-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 1059750,
+          "completed": 1060950,
+          "rp": 53
+        },
+        {
+          "id": "U-L04-4",
+          "world": 4,
+          "cost": 1200,
+          "enqueued": 1086750,
+          "completed": 1087950,
+          "rp": 53
+        },
+        {
+          "id": "U-C08-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 1120500,
+          "completed": 1122000,
+          "rp": 66
+        },
+        {
+          "id": "U-C11-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 1154250,
+          "completed": 1155750,
+          "rp": 66
+        },
+        {
+          "id": "U-L04-5",
+          "world": 4,
+          "cost": 1500,
+          "enqueued": 1188000,
+          "completed": 1189500,
+          "rp": 66
+        },
+        {
+          "id": "F-C12",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 1458000,
+          "completed": 1458720,
+          "rp": 11312
+        },
+        {
+          "id": "U-C12-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 1458720,
+          "completed": 1459080,
+          "rp": 10968
+        },
+        {
+          "id": "T-MFG",
+          "world": 5,
+          "cost": 600,
+          "enqueued": 1459080,
+          "completed": 1459680,
+          "rp": 10394
+        },
+        {
+          "id": "A04",
+          "world": 5,
+          "cost": 600,
+          "enqueued": 1459680,
+          "completed": 1460280,
+          "rp": 9821
+        },
+        {
+          "id": "F-L05",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 1460280,
+          "completed": 1461000,
+          "rp": 9133
+        },
+        {
+          "id": "U-L05-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 1461000,
+          "completed": 1461360,
+          "rp": 8789
+        },
+        {
+          "id": "F-L06",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 1461360,
+          "completed": 1462080,
+          "rp": 8101
+        },
+        {
+          "id": "U-L06-1",
+          "world": 5,
+          "cost": 360,
+          "enqueued": 1462080,
+          "completed": 1462440,
+          "rp": 7757
+        },
+        {
+          "id": "U-C12-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 1462440,
+          "completed": 1463160,
+          "rp": 7069
+        },
+        {
+          "id": "U-L05-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 1463160,
+          "completed": 1463880,
+          "rp": 6381
+        },
+        {
+          "id": "U-L06-2",
+          "world": 5,
+          "cost": 720,
+          "enqueued": 1463880,
+          "completed": 1464600,
+          "rp": 5693
+        },
+        {
+          "id": "A05",
+          "world": 5,
+          "cost": 900,
+          "enqueued": 1464600,
+          "completed": 1465500,
+          "rp": 4833
+        },
+        {
+          "id": "U-C12-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 1465500,
+          "completed": 1466580,
+          "rp": 3801
+        },
+        {
+          "id": "U-L05-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 1466580,
+          "completed": 1467660,
+          "rp": 2769
+        },
+        {
+          "id": "U-L06-3",
+          "world": 5,
+          "cost": 1080,
+          "enqueued": 1467660,
+          "completed": 1468740,
+          "rp": 1737
+        },
+        {
+          "id": "U-C12-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 1468740,
+          "completed": 1470180,
+          "rp": 361
+        },
+        {
+          "id": "U-L05-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 1494450,
+          "completed": 1495890,
+          "rp": 64
+        },
+        {
+          "id": "U-L06-4",
+          "world": 5,
+          "cost": 1440,
+          "enqueued": 1526850,
+          "completed": 1528290,
+          "rp": 64
+        },
+        {
+          "id": "U-C12-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 1567350,
+          "completed": 1569150,
+          "rp": 80
+        },
+        {
+          "id": "U-L05-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 1607850,
+          "completed": 1609650,
+          "rp": 80
+        },
+        {
+          "id": "U-L06-5",
+          "world": 5,
+          "cost": 1800,
+          "enqueued": 1648350,
+          "completed": 1650150,
+          "rp": 80
+        },
+        {
+          "id": "T-COSMIC",
+          "world": 6,
+          "cost": 720,
+          "enqueued": 1908000,
+          "completed": 1908720,
+          "rp": 10852
+        },
+        {
+          "id": "F-L07",
+          "world": 7,
+          "cost": 960,
+          "enqueued": 3780000,
+          "completed": 3780960,
+          "rp": 93102
+        },
+        {
+          "id": "U-L07-1",
+          "world": 7,
+          "cost": 480,
+          "enqueued": 3780960,
+          "completed": 3781440,
+          "rp": 92644
+        },
+        {
+          "id": "U-L07-2",
+          "world": 7,
+          "cost": 960,
+          "enqueued": 3781440,
+          "completed": 3782400,
+          "rp": 91726
+        },
+        {
+          "id": "U-L07-3",
+          "world": 7,
+          "cost": 1440,
+          "enqueued": 3782400,
+          "completed": 3783840,
+          "rp": 90350
+        },
+        {
+          "id": "U-L07-4",
+          "world": 7,
+          "cost": 1920,
+          "enqueued": 3783840,
+          "completed": 3785760,
+          "rp": 88516
+        },
+        {
+          "id": "U-L07-5",
+          "world": 7,
+          "cost": 2400,
+          "enqueued": 3785760,
+          "completed": 3788160,
+          "rp": 86222
+        },
+        {
+          "id": "F-L08",
+          "world": 9,
+          "cost": 1200,
+          "enqueued": 9392400,
+          "completed": 9393600,
+          "rp": 334153
+        },
+        {
+          "id": "U-L08-1",
+          "world": 9,
+          "cost": 600,
+          "enqueued": 9393600,
+          "completed": 9394200,
+          "rp": 333580
+        },
+        {
+          "id": "U-L08-2",
+          "world": 9,
+          "cost": 1200,
+          "enqueued": 9394200,
+          "completed": 9395400,
+          "rp": 332433
+        },
+        {
+          "id": "U-L08-3",
+          "world": 9,
+          "cost": 1800,
+          "enqueued": 9395400,
+          "completed": 9397200,
+          "rp": 330713
+        },
+        {
+          "id": "U-L08-4",
+          "world": 9,
+          "cost": 2400,
+          "enqueued": 9397200,
+          "completed": 9399600,
+          "rp": 328420
+        },
+        {
+          "id": "U-L08-5",
+          "world": 9,
+          "cost": 3000,
+          "enqueued": 9399600,
+          "completed": 9402600,
+          "rp": 325553
+        },
+        {
+          "id": "F-L09",
+          "world": 16,
+          "cost": 2040,
+          "enqueued": 29379600,
+          "completed": 29381640,
+          "rp": 1211470
+        },
+        {
+          "id": "U-L09-1",
+          "world": 16,
+          "cost": 1020,
+          "enqueued": 29381640,
+          "completed": 29382660,
+          "rp": 1210496
+        },
+        {
+          "id": "A06",
+          "world": 16,
+          "cost": 1800,
+          "enqueued": 29382660,
+          "completed": 29384460,
+          "rp": 1208776
+        },
+        {
+          "id": "U-L09-2",
+          "world": 16,
+          "cost": 2040,
+          "enqueued": 29384460,
+          "completed": 29386500,
+          "rp": 1206826
+        },
+        {
+          "id": "U-L09-3",
+          "world": 16,
+          "cost": 3060,
+          "enqueued": 29386500,
+          "completed": 29389560,
+          "rp": 1203902
+        },
+        {
+          "id": "U-L09-4",
+          "world": 16,
+          "cost": 4080,
+          "enqueued": 29389560,
+          "completed": 29393640,
+          "rp": 1200004
+        },
+        {
+          "id": "U-L09-5",
+          "world": 16,
+          "cost": 5100,
+          "enqueued": 29393640,
+          "completed": 29398740,
+          "rp": 1195130
+        }
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "id": "L01",
+      "level": 0,
+      "traction": "100000",
+      "power": "500000",
+      "fuel": "10",
+      "upkeep": "100",
+      "maxBoxcars": "12",
+      "gross": "6132",
+      "netHour": "22038847",
+      "capital": "4550800453",
+      "paybackHours": "207"
+    },
+    {
+      "id": "L01",
+      "level": 1,
+      "traction": "110000",
+      "power": "550000",
+      "fuel": "11",
+      "upkeep": "110",
+      "maxBoxcars": "13",
+      "gross": "6643",
+      "netHour": "23874816",
+      "capital": "4900925528",
+      "paybackHours": "206"
+    },
+    {
+      "id": "L01",
+      "level": 2,
+      "traction": "120000",
+      "power": "600000",
+      "fuel": "12",
+      "upkeep": "120",
+      "maxBoxcars": "15",
+      "gross": "7665",
+      "netHour": "27550364",
+      "capital": "5601175697",
+      "paybackHours": "204"
+    },
+    {
+      "id": "L01",
+      "level": 3,
+      "traction": "130000",
+      "power": "650000",
+      "fuel": "13",
+      "upkeep": "130",
+      "maxBoxcars": "16",
+      "gross": "8176",
+      "netHour": "29386333",
+      "capital": "5951500789",
+      "paybackHours": "203"
+    },
+    {
+      "id": "L01",
+      "level": 4,
+      "traction": "140000",
+      "power": "700000",
+      "fuel": "14",
+      "upkeep": "140",
+      "maxBoxcars": "18",
+      "gross": "9198",
+      "netHour": "33061881",
+      "capital": "6651950993",
+      "paybackHours": "202"
+    },
+    {
+      "id": "L01",
+      "level": 5,
+      "traction": "150000",
+      "power": "750000",
+      "fuel": "15",
+      "upkeep": "150",
+      "maxBoxcars": "19",
+      "gross": "9709",
+      "netHour": "34897850",
+      "capital": "7002476103",
+      "paybackHours": "201"
+    },
+    {
+      "id": "L02",
+      "level": 0,
+      "traction": "200000",
+      "power": "1500000",
+      "fuel": "32",
+      "upkeep": "180",
+      "maxBoxcars": "40",
+      "gross": "20440",
+      "netHour": "73467779",
+      "capital": "14353504762",
+      "paybackHours": "196"
+    },
+    {
+      "id": "L02",
+      "level": 1,
+      "traction": "220000",
+      "power": "1650000",
+      "fuel": "36",
+      "upkeep": "198",
+      "maxBoxcars": "44",
+      "gross": "22484",
+      "netHour": "80811677",
+      "capital": "15754105750",
+      "paybackHours": "195"
+    },
+    {
+      "id": "L02",
+      "level": 2,
+      "traction": "240000",
+      "power": "1800000",
+      "fuel": "40",
+      "upkeep": "216",
+      "maxBoxcars": "48",
+      "gross": "24528",
+      "netHour": "88155575",
+      "capital": "17155206830",
+      "paybackHours": "195"
+    },
+    {
+      "id": "L02",
+      "level": 3,
+      "traction": "260000",
+      "power": "1950000",
+      "fuel": "42",
+      "upkeep": "234",
+      "maxBoxcars": "52",
+      "gross": "26572",
+      "netHour": "95506673",
+      "capital": "18556808004",
+      "paybackHours": "195"
+    },
+    {
+      "id": "L02",
+      "level": 4,
+      "traction": "280000",
+      "power": "2100000",
+      "fuel": "46",
+      "upkeep": "252",
+      "maxBoxcars": "56",
+      "gross": "28616",
+      "netHour": "102850571",
+      "capital": "19958909270",
+      "paybackHours": "195"
+    },
+    {
+      "id": "L02",
+      "level": 5,
+      "traction": "300000",
+      "power": "2250000",
+      "fuel": "48",
+      "upkeep": "270",
+      "maxBoxcars": "60",
+      "gross": "30660",
+      "netHour": "110201669",
+      "capital": "21361510629",
+      "paybackHours": "194"
+    },
+    {
+      "id": "L03",
+      "level": 0,
+      "traction": "250000",
+      "power": "3000000",
+      "fuel": "40",
+      "upkeep": "220",
+      "maxBoxcars": "81",
+      "gross": "41391",
+      "netHour": "148861678",
+      "capital": "28712044289",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L03",
+      "level": 1,
+      "traction": "275000",
+      "power": "3300000",
+      "fuel": "44",
+      "upkeep": "242",
+      "maxBoxcars": "90",
+      "gross": "45990",
+      "netHour": "165403467",
+      "capital": "31864273785",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L03",
+      "level": 2,
+      "traction": "300000",
+      "power": "3600000",
+      "fuel": "48",
+      "upkeep": "264",
+      "maxBoxcars": "98",
+      "gross": "50078",
+      "netHour": "180105677",
+      "capital": "34668478176",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L03",
+      "level": 3,
+      "traction": "325000",
+      "power": "3900000",
+      "fuel": "52",
+      "upkeep": "286",
+      "maxBoxcars": "106",
+      "gross": "54166",
+      "netHour": "194807887",
+      "capital": "37474682939",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L03",
+      "level": 4,
+      "traction": "350000",
+      "power": "4200000",
+      "fuel": "56",
+      "upkeep": "308",
+      "maxBoxcars": "115",
+      "gross": "58765",
+      "netHour": "211349676",
+      "capital": "40632913742",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L03",
+      "level": 5,
+      "traction": "375000",
+      "power": "4500000",
+      "fuel": "60",
+      "upkeep": "330",
+      "maxBoxcars": "123",
+      "gross": "62853",
+      "netHour": "226051886",
+      "capital": "43443119295",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L04",
+      "level": 0,
+      "traction": "300000",
+      "power": "4000000",
+      "fuel": "72",
+      "upkeep": "260",
+      "maxBoxcars": "109",
+      "gross": "55699",
+      "netHour": "200254650",
+      "capital": "38552759821",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L04",
+      "level": 1,
+      "traction": "330000",
+      "power": "4400000",
+      "fuel": "81",
+      "upkeep": "286",
+      "maxBoxcars": "120",
+      "gross": "61320",
+      "netHour": "220457593",
+      "capital": "42413042169",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L04",
+      "level": 2,
+      "traction": "360000",
+      "power": "4800000",
+      "fuel": "87",
+      "upkeep": "312",
+      "maxBoxcars": "131",
+      "gross": "66941",
+      "netHour": "240671336",
+      "capital": "46283325219",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L04",
+      "level": 3,
+      "traction": "390000",
+      "power": "5200000",
+      "fuel": "96",
+      "upkeep": "338",
+      "maxBoxcars": "142",
+      "gross": "72562",
+      "netHour": "260874279",
+      "capital": "50163608973",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L04",
+      "level": 4,
+      "traction": "420000",
+      "power": "5600000",
+      "fuel": "102",
+      "upkeep": "364",
+      "maxBoxcars": "153",
+      "gross": "78183",
+      "netHour": "281088022",
+      "capital": "54053893429",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L04",
+      "level": 5,
+      "traction": "450000",
+      "power": "6000000",
+      "fuel": "108",
+      "upkeep": "390",
+      "maxBoxcars": "164",
+      "gross": "83804",
+      "netHour": "301301765",
+      "capital": "57954178588",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L05",
+      "level": 0,
+      "traction": "400000",
+      "power": "6000000",
+      "fuel": "120",
+      "upkeep": "320",
+      "maxBoxcars": "165",
+      "gross": "84315",
+      "netHour": "303098214",
+      "capital": "58354204546",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L05",
+      "level": 1,
+      "traction": "440000",
+      "power": "6600000",
+      "fuel": "132",
+      "upkeep": "352",
+      "maxBoxcars": "181",
+      "gross": "92491",
+      "netHour": "332488246",
+      "capital": "64004620671",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L05",
+      "level": 2,
+      "traction": "480000",
+      "power": "7200000",
+      "fuel": "144",
+      "upkeep": "384",
+      "maxBoxcars": "198",
+      "gross": "101178",
+      "netHour": "363717857",
+      "capital": "70055064432",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L05",
+      "level": 3,
+      "traction": "520000",
+      "power": "7800000",
+      "fuel": "156",
+      "upkeep": "416",
+      "maxBoxcars": "215",
+      "gross": "109865",
+      "netHour": "394947468",
+      "capital": "76155509872",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L05",
+      "level": 4,
+      "traction": "560000",
+      "power": "8400000",
+      "fuel": "168",
+      "upkeep": "448",
+      "maxBoxcars": "231",
+      "gross": "118041",
+      "netHour": "424337500",
+      "capital": "81955930643",
+      "paybackHours": "194"
+    },
+    {
+      "id": "L05",
+      "level": 5,
+      "traction": "600000",
+      "power": "9000000",
+      "fuel": "180",
+      "upkeep": "480",
+      "maxBoxcars": "248",
+      "gross": "126728",
+      "netHour": "455567111",
+      "capital": "88156379342",
+      "paybackHours": "194"
+    },
+    {
+      "id": "L06",
+      "level": 0,
+      "traction": "600000",
+      "power": "12000000",
+      "fuel": "90",
+      "upkeep": "500",
+      "maxBoxcars": "331",
+      "gross": "169141",
+      "netHour": "608576148",
+      "capital": "117208594151",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L06",
+      "level": 1,
+      "traction": "660000",
+      "power": "13200000",
+      "fuel": "100",
+      "upkeep": "550",
+      "maxBoxcars": "365",
+      "gross": "186515",
+      "netHour": "671085784",
+      "capital": "129309512976",
+      "paybackHours": "193"
+    },
+    {
+      "id": "L06",
+      "level": 2,
+      "traction": "720000",
+      "power": "14400000",
+      "fuel": "108",
+      "upkeep": "600",
+      "maxBoxcars": "398",
+      "gross": "203378",
+      "netHour": "731763041",
+      "capital": "141260411197",
+      "paybackHours": "194"
+    },
+    {
+      "id": "L06",
+      "level": 3,
+      "traction": "780000",
+      "power": "15600000",
+      "fuel": "118",
+      "upkeep": "650",
+      "maxBoxcars": "431",
+      "gross": "220241",
+      "netHour": "792433098",
+      "capital": "153411315744",
+      "paybackHours": "194"
+    },
+    {
+      "id": "L06",
+      "level": 4,
+      "traction": "840000",
+      "power": "16800000",
+      "fuel": "126",
+      "upkeep": "700",
+      "maxBoxcars": "465",
+      "gross": "237615",
+      "netHour": "854949934",
+      "capital": "166112254318",
+      "paybackHours": "195"
+    },
+    {
+      "id": "L06",
+      "level": 5,
+      "traction": "900000",
+      "power": "18000000",
+      "fuel": "136",
+      "upkeep": "750",
+      "maxBoxcars": "498",
+      "gross": "254478",
+      "netHour": "915619991",
+      "capital": "178663171707",
+      "paybackHours": "196"
+    },
+    {
+      "id": "L07",
+      "level": 0,
+      "traction": "1200000",
+      "power": "40000000",
+      "fuel": "640",
+      "upkeep": "900",
+      "maxBoxcars": "664",
+      "gross": "339304",
+      "netHour": "1219175555",
+      "capital": "242767882393",
+      "paybackHours": "200"
+    },
+    {
+      "id": "L07",
+      "level": 1,
+      "traction": "1320000",
+      "power": "44000000",
+      "fuel": "704",
+      "upkeep": "990",
+      "maxBoxcars": "731",
+      "gross": "373541",
+      "netHour": "1342196858",
+      "capital": "268219829031",
+      "paybackHours": "200"
+    },
+    {
+      "id": "L07",
+      "level": 2,
+      "traction": "1440000",
+      "power": "48000000",
+      "fuel": "768",
+      "upkeep": "1080",
+      "maxBoxcars": "798",
+      "gross": "407778",
+      "netHour": "1465218161",
+      "capital": "295671801744",
+      "paybackHours": "202"
+    },
+    {
+      "id": "L07",
+      "level": 3,
+      "traction": "1560000",
+      "power": "52000000",
+      "fuel": "832",
+      "upkeep": "1170",
+      "maxBoxcars": "864",
+      "gross": "441504",
+      "netHour": "1586399885",
+      "capital": "324773770507",
+      "paybackHours": "205"
+    },
+    {
+      "id": "L07",
+      "level": 4,
+      "traction": "1680000",
+      "power": "56000000",
+      "fuel": "896",
+      "upkeep": "1260",
+      "maxBoxcars": "931",
+      "gross": "475741",
+      "netHour": "1709421188",
+      "capital": "356225794979",
+      "paybackHours": "209"
+    },
+    {
+      "id": "L07",
+      "level": 5,
+      "traction": "1800000",
+      "power": "60000000",
+      "fuel": "960",
+      "upkeep": "1350",
+      "maxBoxcars": "998",
+      "gross": "509978",
+      "netHour": "1832442491",
+      "capital": "389677845526",
+      "paybackHours": "213"
+    },
+    {
+      "id": "L08",
+      "level": 0,
+      "traction": "3000000",
+      "power": "200000000",
+      "fuel": "2400",
+      "upkeep": "1800",
+      "maxBoxcars": "1664",
+      "gross": "850304",
+      "netHour": "3052417655",
+      "capital": "682799646351",
+      "paybackHours": "224"
+    },
+    {
+      "id": "L08",
+      "level": 1,
+      "traction": "3300000",
+      "power": "220000000",
+      "fuel": "2640",
+      "upkeep": "1980",
+      "maxBoxcars": "1830",
+      "gross": "935130",
+      "netHour": "3356923589",
+      "capital": "760905481300",
+      "paybackHours": "227"
+    },
+    {
+      "id": "L08",
+      "level": 2,
+      "traction": "3600000",
+      "power": "240000000",
+      "fuel": "2880",
+      "upkeep": "2160",
+      "maxBoxcars": "1997",
+      "gross": "1020467",
+      "netHour": "3663269102",
+      "capital": "859361512906",
+      "paybackHours": "235"
+    },
+    {
+      "id": "L08",
+      "level": 3,
+      "traction": "3900000",
+      "power": "260000000",
+      "fuel": "3120",
+      "upkeep": "2340",
+      "maxBoxcars": "2164",
+      "gross": "1105804",
+      "netHour": "3969614615",
+      "capital": "977817706505",
+      "paybackHours": "247"
+    },
+    {
+      "id": "L08",
+      "level": 4,
+      "traction": "4200000",
+      "power": "280000000",
+      "fuel": "3360",
+      "upkeep": "2520",
+      "maxBoxcars": "2330",
+      "gross": "1190630",
+      "netHour": "4274120549",
+      "capital": "1115924023556",
+      "paybackHours": "262"
+    },
+    {
+      "id": "L08",
+      "level": 5,
+      "traction": "4500000",
+      "power": "300000000",
+      "fuel": "3600",
+      "upkeep": "2700",
+      "maxBoxcars": "2497",
+      "gross": "1275967",
+      "netHour": "4580466062",
+      "capital": "1274380540170",
+      "paybackHours": "279"
+    },
+    {
+      "id": "L09",
+      "level": 0,
+      "traction": "10000000",
+      "power": "2000000000",
+      "fuel": "4800",
+      "upkeep": "4000",
+      "maxBoxcars": "5552",
+      "gross": "2837072",
+      "netHour": "10196058607",
+      "capital": "2943778338244",
+      "paybackHours": "289"
+    },
+    {
+      "id": "L09",
+      "level": 1,
+      "traction": "11000000",
+      "power": "2200000000",
+      "fuel": "5280",
+      "upkeep": "4400",
+      "maxBoxcars": "6107",
+      "gross": "3120677",
+      "netHour": "11215296552",
+      "capital": "3338061007406",
+      "paybackHours": "298"
+    },
+    {
+      "id": "L09",
+      "level": 2,
+      "traction": "12000000",
+      "power": "2400000000",
+      "fuel": "5760",
+      "upkeep": "4800",
+      "maxBoxcars": "6663",
+      "gross": "3404793",
+      "netHour": "12236374076",
+      "capital": "3932695529423",
+      "paybackHours": "322"
+    },
+    {
+      "id": "L09",
+      "level": 3,
+      "traction": "13000000",
+      "power": "2600000000",
+      "fuel": "6240",
+      "upkeep": "5200",
+      "maxBoxcars": "7218",
+      "gross": "3688398",
+      "netHour": "13255612021",
+      "capital": "4726981780115",
+      "paybackHours": "357"
+    },
+    {
+      "id": "L09",
+      "level": 4,
+      "traction": "14000000",
+      "power": "2800000000",
+      "fuel": "6720",
+      "upkeep": "5600",
+      "maxBoxcars": "7774",
+      "gross": "3972514",
+      "netHour": "14276689545",
+      "capital": "5721619890114",
+      "paybackHours": "401"
+    },
+    {
+      "id": "L09",
+      "level": 5,
+      "traction": "15000000",
+      "power": "3000000000",
+      "fuel": "7200",
+      "upkeep": "6000",
+      "maxBoxcars": "8330",
+      "gross": "4256630",
+      "netHour": "15297767069",
+      "capital": "6916259795719",
+      "paybackHours": "453"
+    },
+    {
+      "id": "C01",
+      "level": 0,
+      "capacity": "40000",
+      "payload": "40000",
+      "gross": "511",
+      "aux": "0",
+      "upkeep": "20",
+      "netHour": "1839579",
+      "capital": "350025000",
+      "paybackHours": "191"
+    },
+    {
+      "id": "C01",
+      "level": 1,
+      "capacity": "44000",
+      "payload": "44000",
+      "gross": "562",
+      "aux": "0",
+      "upkeep": "22",
+      "netHour": "2023177",
+      "capital": "350030000",
+      "paybackHours": "174"
+    },
+    {
+      "id": "C01",
+      "level": 2,
+      "capacity": "48000",
+      "payload": "48000",
+      "gross": "613",
+      "aux": "0",
+      "upkeep": "24",
+      "netHour": "2206775",
+      "capital": "350040000",
+      "paybackHours": "159"
+    },
+    {
+      "id": "C01",
+      "level": 3,
+      "capacity": "52000",
+      "payload": "52000",
+      "gross": "664",
+      "aux": "0",
+      "upkeep": "26",
+      "netHour": "2390373",
+      "capital": "350055000",
+      "paybackHours": "147"
+    },
+    {
+      "id": "C01",
+      "level": 4,
+      "capacity": "56000",
+      "payload": "56000",
+      "gross": "715",
+      "aux": "0",
+      "upkeep": "28",
+      "netHour": "2573971",
+      "capital": "350075000",
+      "paybackHours": "137"
+    },
+    {
+      "id": "C01",
+      "level": 5,
+      "capacity": "60000",
+      "payload": "60000",
+      "gross": "766",
+      "aux": "0",
+      "upkeep": "30",
+      "netHour": "2757569",
+      "capital": "350100000",
+      "paybackHours": "127"
+    },
+    {
+      "id": "C02",
+      "level": 0,
+      "capacity": "60000",
+      "payload": "60000",
+      "gross": "700",
+      "aux": "0",
+      "upkeep": "25",
+      "netHour": "2519974",
+      "capital": "350045000",
+      "paybackHours": "139"
+    },
+    {
+      "id": "C02",
+      "level": 1,
+      "capacity": "66000",
+      "payload": "66000",
+      "gross": "770",
+      "aux": "0",
+      "upkeep": "28",
+      "netHour": "2771971",
+      "capital": "350054000",
+      "paybackHours": "127"
+    },
+    {
+      "id": "C02",
+      "level": 2,
+      "capacity": "72000",
+      "payload": "72000",
+      "gross": "840",
+      "aux": "0",
+      "upkeep": "30",
+      "netHour": "3023969",
+      "capital": "350072000",
+      "paybackHours": "116"
+    },
+    {
+      "id": "C02",
+      "level": 3,
+      "capacity": "78000",
+      "payload": "78000",
+      "gross": "910",
+      "aux": "0",
+      "upkeep": "33",
+      "netHour": "3275966",
+      "capital": "350099000",
+      "paybackHours": "107"
+    },
+    {
+      "id": "C02",
+      "level": 4,
+      "capacity": "84000",
+      "payload": "84000",
+      "gross": "980",
+      "aux": "0",
+      "upkeep": "35",
+      "netHour": "3527964",
+      "capital": "350135000",
+      "paybackHours": "100"
+    },
+    {
+      "id": "C02",
+      "level": 5,
+      "capacity": "90000",
+      "payload": "90000",
+      "gross": "1050",
+      "aux": "0",
+      "upkeep": "38",
+      "netHour": "3779961",
+      "capital": "350180000",
+      "paybackHours": "93"
+    },
+    {
+      "id": "C03",
+      "level": 0,
+      "capacity": "50000",
+      "payload": "50000",
+      "gross": "1000",
+      "aux": "0",
+      "upkeep": "30",
+      "netHour": "3599969",
+      "capital": "350080000",
+      "paybackHours": "98"
+    },
+    {
+      "id": "C03",
+      "level": 1,
+      "capacity": "55000",
+      "payload": "55000",
+      "gross": "1100",
+      "aux": "0",
+      "upkeep": "33",
+      "netHour": "3959966",
+      "capital": "350096000",
+      "paybackHours": "89"
+    },
+    {
+      "id": "C03",
+      "level": 2,
+      "capacity": "60000",
+      "payload": "60000",
+      "gross": "1200",
+      "aux": "0",
+      "upkeep": "36",
+      "netHour": "4319963",
+      "capital": "350128000",
+      "paybackHours": "82"
+    },
+    {
+      "id": "C03",
+      "level": 3,
+      "capacity": "65000",
+      "payload": "65000",
+      "gross": "1300",
+      "aux": "0",
+      "upkeep": "39",
+      "netHour": "4679960",
+      "capital": "350176000",
+      "paybackHours": "75"
+    },
+    {
+      "id": "C03",
+      "level": 4,
+      "capacity": "70000",
+      "payload": "70000",
+      "gross": "1400",
+      "aux": "0",
+      "upkeep": "42",
+      "netHour": "5039957",
+      "capital": "350240000",
+      "paybackHours": "70"
+    },
+    {
+      "id": "C03",
+      "level": 5,
+      "capacity": "75000",
+      "payload": "75000",
+      "gross": "1500",
+      "aux": "0",
+      "upkeep": "45",
+      "netHour": "5399954",
+      "capital": "350320000",
+      "paybackHours": "65"
+    },
+    {
+      "id": "C04",
+      "level": 0,
+      "capacity": "55000",
+      "payload": "55000",
+      "gross": "1400",
+      "aux": "0",
+      "upkeep": "25",
+      "netHour": "5039974",
+      "capital": "350100000",
+      "paybackHours": "70"
+    },
+    {
+      "id": "C04",
+      "level": 1,
+      "capacity": "60500",
+      "payload": "60500",
+      "gross": "1540",
+      "aux": "0",
+      "upkeep": "28",
+      "netHour": "5543971",
+      "capital": "350120000",
+      "paybackHours": "64"
+    },
+    {
+      "id": "C04",
+      "level": 2,
+      "capacity": "66000",
+      "payload": "66000",
+      "gross": "1680",
+      "aux": "0",
+      "upkeep": "30",
+      "netHour": "6047969",
+      "capital": "350160000",
+      "paybackHours": "58"
+    },
+    {
+      "id": "C04",
+      "level": 3,
+      "capacity": "71500",
+      "payload": "71500",
+      "gross": "1820",
+      "aux": "0",
+      "upkeep": "33",
+      "netHour": "6551966",
+      "capital": "350220000",
+      "paybackHours": "54"
+    },
+    {
+      "id": "C04",
+      "level": 4,
+      "capacity": "77000",
+      "payload": "77000",
+      "gross": "1960",
+      "aux": "0",
+      "upkeep": "35",
+      "netHour": "7055964",
+      "capital": "350300000",
+      "paybackHours": "50"
+    },
+    {
+      "id": "C04",
+      "level": 5,
+      "capacity": "82500",
+      "payload": "82500",
+      "gross": "2100",
+      "aux": "0",
+      "upkeep": "38",
+      "netHour": "7559961",
+      "capital": "350400000",
+      "paybackHours": "47"
+    },
+    {
+      "id": "C05",
+      "level": 0,
+      "capacity": "70000",
+      "payload": "70000",
+      "gross": "2200",
+      "aux": "0",
+      "upkeep": "35",
+      "netHour": "7919964",
+      "capital": "350180000",
+      "paybackHours": "45"
+    },
+    {
+      "id": "C05",
+      "level": 1,
+      "capacity": "77000",
+      "payload": "77000",
+      "gross": "2420",
+      "aux": "0",
+      "upkeep": "39",
+      "netHour": "8711960",
+      "capital": "350216000",
+      "paybackHours": "41"
+    },
+    {
+      "id": "C05",
+      "level": 2,
+      "capacity": "84000",
+      "payload": "84000",
+      "gross": "2640",
+      "aux": "0",
+      "upkeep": "42",
+      "netHour": "9503957",
+      "capital": "350288000",
+      "paybackHours": "37"
+    },
+    {
+      "id": "C05",
+      "level": 3,
+      "capacity": "91000",
+      "payload": "91000",
+      "gross": "2860",
+      "aux": "0",
+      "upkeep": "46",
+      "netHour": "10295953",
+      "capital": "350396000",
+      "paybackHours": "35"
+    },
+    {
+      "id": "C05",
+      "level": 4,
+      "capacity": "98000",
+      "payload": "98000",
+      "gross": "3080",
+      "aux": "0",
+      "upkeep": "49",
+      "netHour": "11087950",
+      "capital": "350540000",
+      "paybackHours": "32"
+    },
+    {
+      "id": "C05",
+      "level": 5,
+      "capacity": "105000",
+      "payload": "105000",
+      "gross": "3300",
+      "aux": "0",
+      "upkeep": "53",
+      "netHour": "11879946",
+      "capital": "350720000",
+      "paybackHours": "30"
+    },
+    {
+      "id": "C06",
+      "level": 0,
+      "capacity": "40000",
+      "payload": "40000",
+      "gross": "3400",
+      "aux": "4",
+      "upkeep": "50",
+      "netHour": "12225549",
+      "capital": "350300000",
+      "paybackHours": "29"
+    },
+    {
+      "id": "C06",
+      "level": 1,
+      "capacity": "44000",
+      "payload": "44000",
+      "gross": "3740",
+      "aux": "6",
+      "upkeep": "55",
+      "netHour": "13442344",
+      "capital": "350360000",
+      "paybackHours": "27"
+    },
+    {
+      "id": "C06",
+      "level": 2,
+      "capacity": "48000",
+      "payload": "48000",
+      "gross": "4080",
+      "aux": "6",
+      "upkeep": "60",
+      "netHour": "14666339",
+      "capital": "350480000",
+      "paybackHours": "24"
+    },
+    {
+      "id": "C06",
+      "level": 3,
+      "capacity": "52000",
+      "payload": "52000",
+      "gross": "4420",
+      "aux": "6",
+      "upkeep": "65",
+      "netHour": "15890334",
+      "capital": "350660000",
+      "paybackHours": "23"
+    },
+    {
+      "id": "C06",
+      "level": 4,
+      "capacity": "56000",
+      "payload": "56000",
+      "gross": "4760",
+      "aux": "6",
+      "upkeep": "70",
+      "netHour": "17114329",
+      "capital": "350900000",
+      "paybackHours": "21"
+    },
+    {
+      "id": "C06",
+      "level": 5,
+      "capacity": "60000",
+      "payload": "60000",
+      "gross": "5100",
+      "aux": "6",
+      "upkeep": "75",
+      "netHour": "18338324",
+      "capital": "351200000",
+      "paybackHours": "20"
+    },
+    {
+      "id": "C07",
+      "level": 0,
+      "capacity": "80",
+      "payload": "10000",
+      "gross": "1600",
+      "aux": "0",
+      "upkeep": "45",
+      "netHour": "5759954",
+      "capital": "350150000",
+      "paybackHours": "61"
+    },
+    {
+      "id": "C07",
+      "level": 1,
+      "capacity": "88",
+      "payload": "11000",
+      "gross": "1760",
+      "aux": "0",
+      "upkeep": "50",
+      "netHour": "6335949",
+      "capital": "350180000",
+      "paybackHours": "56"
+    },
+    {
+      "id": "C07",
+      "level": 2,
+      "capacity": "96",
+      "payload": "12000",
+      "gross": "1920",
+      "aux": "0",
+      "upkeep": "54",
+      "netHour": "6911945",
+      "capital": "350240000",
+      "paybackHours": "51"
+    },
+    {
+      "id": "C07",
+      "level": 3,
+      "capacity": "104",
+      "payload": "13000",
+      "gross": "2080",
+      "aux": "0",
+      "upkeep": "59",
+      "netHour": "7487940",
+      "capital": "350330000",
+      "paybackHours": "47"
+    },
+    {
+      "id": "C07",
+      "level": 4,
+      "capacity": "112",
+      "payload": "14000",
+      "gross": "2240",
+      "aux": "0",
+      "upkeep": "63",
+      "netHour": "8063936",
+      "capital": "350450000",
+      "paybackHours": "44"
+    },
+    {
+      "id": "C07",
+      "level": 5,
+      "capacity": "120",
+      "payload": "15000",
+      "gross": "2400",
+      "aux": "0",
+      "upkeep": "68",
+      "netHour": "8639931",
+      "capital": "350600000",
+      "paybackHours": "41"
+    },
+    {
+      "id": "C08",
+      "level": 0,
+      "capacity": "40",
+      "payload": "6000",
+      "gross": "5000",
+      "aux": "0",
+      "upkeep": "80",
+      "netHour": "17999919",
+      "capital": "350500000",
+      "paybackHours": "20"
+    },
+    {
+      "id": "C08",
+      "level": 1,
+      "capacity": "44",
+      "payload": "6600",
+      "gross": "5500",
+      "aux": "0",
+      "upkeep": "88",
+      "netHour": "19799911",
+      "capital": "350600000",
+      "paybackHours": "18"
+    },
+    {
+      "id": "C08",
+      "level": 2,
+      "capacity": "48",
+      "payload": "7200",
+      "gross": "6000",
+      "aux": "0",
+      "upkeep": "96",
+      "netHour": "21599903",
+      "capital": "350800000",
+      "paybackHours": "17"
+    },
+    {
+      "id": "C08",
+      "level": 3,
+      "capacity": "52",
+      "payload": "7800",
+      "gross": "6500",
+      "aux": "0",
+      "upkeep": "104",
+      "netHour": "23399895",
+      "capital": "351100000",
+      "paybackHours": "16"
+    },
+    {
+      "id": "C08",
+      "level": 4,
+      "capacity": "56",
+      "payload": "8400",
+      "gross": "7000",
+      "aux": "0",
+      "upkeep": "112",
+      "netHour": "25199887",
+      "capital": "351500000",
+      "paybackHours": "14"
+    },
+    {
+      "id": "C08",
+      "level": 5,
+      "capacity": "60",
+      "payload": "9000",
+      "gross": "7500",
+      "aux": "0",
+      "upkeep": "120",
+      "netHour": "26999879",
+      "capital": "352000000",
+      "paybackHours": "14"
+    },
+    {
+      "id": "C09",
+      "level": 0,
+      "capacity": "100",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "60",
+      "netHour": "-61",
+      "capital": "350250000",
+      "paybackHours": null
+    },
+    {
+      "id": "C09",
+      "level": 1,
+      "capacity": "110",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "66",
+      "netHour": "-67",
+      "capital": "350300000",
+      "paybackHours": null
+    },
+    {
+      "id": "C09",
+      "level": 2,
+      "capacity": "120",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "72",
+      "netHour": "-73",
+      "capital": "350400000",
+      "paybackHours": null
+    },
+    {
+      "id": "C09",
+      "level": 3,
+      "capacity": "130",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "78",
+      "netHour": "-79",
+      "capital": "350550000",
+      "paybackHours": null
+    },
+    {
+      "id": "C09",
+      "level": 4,
+      "capacity": "140",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "84",
+      "netHour": "-85",
+      "capital": "350750000",
+      "paybackHours": null
+    },
+    {
+      "id": "C09",
+      "level": 5,
+      "capacity": "150",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "90",
+      "netHour": "-91",
+      "capital": "351000000",
+      "paybackHours": null
+    },
+    {
+      "id": "C10",
+      "level": 0,
+      "capacity": "10000",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "50",
+      "netHour": "-51",
+      "capital": "350600000",
+      "paybackHours": null
+    },
+    {
+      "id": "C10",
+      "level": 1,
+      "capacity": "11000",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "55",
+      "netHour": "-56",
+      "capital": "350720000",
+      "paybackHours": null
+    },
+    {
+      "id": "C10",
+      "level": 2,
+      "capacity": "12000",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "60",
+      "netHour": "-61",
+      "capital": "350960000",
+      "paybackHours": null
+    },
+    {
+      "id": "C10",
+      "level": 3,
+      "capacity": "13000",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "65",
+      "netHour": "-66",
+      "capital": "351320000",
+      "paybackHours": null
+    },
+    {
+      "id": "C10",
+      "level": 4,
+      "capacity": "14000",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "70",
+      "netHour": "-71",
+      "capital": "351800000",
+      "paybackHours": null
+    },
+    {
+      "id": "C10",
+      "level": 5,
+      "capacity": "15000",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "75",
+      "netHour": "-76",
+      "capital": "352400000",
+      "paybackHours": null
+    },
+    {
+      "id": "C11",
+      "level": 0,
+      "capacity": "10",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "90",
+      "netHour": "-91",
+      "capital": "351500000",
+      "paybackHours": null
+    },
+    {
+      "id": "C11",
+      "level": 1,
+      "capacity": "11",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "99",
+      "netHour": "-100",
+      "capital": "351800000",
+      "paybackHours": null
+    },
+    {
+      "id": "C11",
+      "level": 2,
+      "capacity": "12",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "108",
+      "netHour": "-109",
+      "capital": "352400000",
+      "paybackHours": null
+    },
+    {
+      "id": "C11",
+      "level": 3,
+      "capacity": "13",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "117",
+      "netHour": "-118",
+      "capital": "353300000",
+      "paybackHours": null
+    },
+    {
+      "id": "C11",
+      "level": 4,
+      "capacity": "14",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "126",
+      "netHour": "-127",
+      "capital": "354500000",
+      "paybackHours": null
+    },
+    {
+      "id": "C11",
+      "level": 5,
+      "capacity": "15",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "135",
+      "netHour": "-136",
+      "capital": "356000000",
+      "paybackHours": null
+    },
+    {
+      "id": "C12",
+      "level": 0,
+      "capacity": "5",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "150",
+      "netHour": "-151",
+      "capital": "355000000",
+      "paybackHours": null
+    },
+    {
+      "id": "C12",
+      "level": 1,
+      "capacity": "5",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "165",
+      "netHour": "-166",
+      "capital": "356000000",
+      "paybackHours": null
+    },
+    {
+      "id": "C12",
+      "level": 2,
+      "capacity": "6",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "180",
+      "netHour": "-181",
+      "capital": "358000000",
+      "paybackHours": null
+    },
+    {
+      "id": "C12",
+      "level": 3,
+      "capacity": "6",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "195",
+      "netHour": "-196",
+      "capital": "361000000",
+      "paybackHours": null
+    },
+    {
+      "id": "C12",
+      "level": 4,
+      "capacity": "7",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "210",
+      "netHour": "-211",
+      "capital": "365000000",
+      "paybackHours": null
+    },
+    {
+      "id": "C12",
+      "level": 5,
+      "capacity": "7",
+      "payload": "0",
+      "gross": "0",
+      "aux": "0",
+      "upkeep": "225",
+      "netHour": "-226",
+      "capital": "370000000",
+      "paybackHours": null
+    }
+  ],
+  "automation": [
+    [
+      "1 Assisted",
+      "A01",
+      "Cargo utilization and fuel settings within ECO-03"
+    ],
+    [
+      "2 Management",
+      "A02",
+      "Repairs, maintenance priority, operating budget"
+    ],
+    [
+      "3 Expansion",
+      "A03",
+      "Bulk engines/stock and composition targets"
+    ],
+    [
+      "4 Industrial",
+      "A04",
+      "Research, manufacture, allowlisted upgrades/conversion"
+    ],
+    [
+      "5 Logistics",
+      "A05",
+      "Contracts, optional infrastructure, ranked plans"
+    ],
+    [
+      "6 Cosmic",
+      "A06",
+      "Authorized route selection, frontier expansion, recovery integration"
+    ]
+  ],
+  "checks": [
+    {
+      "name": "kit guard L01 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 1000000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 1000000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 1000000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 2003750 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 2003750 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 2003750 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L01 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L02 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L03 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L04 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L05 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L06 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L07 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L08 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard L09 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C01 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C02 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C03 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C04 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C05 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C06 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C07 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C08 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C09 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C10 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C11 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 473036523629040000 5",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 473036523629040000 25",
+      "ok": true
+    },
+    {
+      "name": "kit guard C12 473036523629040000 50",
+      "ok": true
+    },
+    {
+      "name": "research all nodes 0",
+      "ok": true
+    },
+    {
+      "name": "research conserved 0",
+      "ok": true
+    },
+    {
+      "name": "research all nodes 10",
+      "ok": true
+    },
+    {
+      "name": "research conserved 10",
+      "ok": true
+    },
+    {
+      "name": "research all nodes 100",
+      "ok": true
+    },
+    {
+      "name": "research conserved 100",
+      "ok": true
+    },
+    {
+      "name": "all family levels",
+      "ok": true
+    },
+    {
+      "name": "recipe rows",
+      "ok": true
+    },
+    {
+      "name": "automation tiers",
+      "ok": true
+    },
+    {
+      "name": "all family base prices",
+      "ok": true
+    }
+  ],
+  "passed": 199,
+  "total": 199
+}
