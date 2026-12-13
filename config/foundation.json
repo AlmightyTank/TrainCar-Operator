@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "diagnostic_capacity": 256,
+  "diagnostic_record_bytes": 2048,
+  "storage_namespace": "foundation-v1",
+  "ruleset": "balance-v2-design",
+  "gameplay_enabled": false
+}
