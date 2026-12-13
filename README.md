@@ -5,7 +5,7 @@ One continuous train. Earth first. The universe next.
 A single-player, offline-first, 2D side-scrolling incremental train tycoon planned for Windows, Android and Web using Godot 4.x and GDScript. Build a train long enough to encircle Earth, then extend it into space without resetting progress.
 
 ## Planning status
-v0.0A merged (PR #1); v0.0B design candidate. Gameplay is not implemented.
+v0.0A merged (PR #1); v0.0B merged (PR #2); v0.0C design candidate. Gameplay is not implemented.
 
 - [Master game design](docs/GAME_DESIGN.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -20,3 +20,11 @@ No hosted dependencies, CI workflows, commercial SDKs or deployment are authoriz
 - [Locomotives](docs/LOCOMOTIVES.md)
 - [Operating mechanics](docs/OPERATING_MECHANICS.md)
 - [v0.0B acceptance](docs/acceptance/V0.0B_ACCEPTANCE.md)
+
+## Economy planning
+- [ECONOMY.md](docs/ECONOMY.md)
+- [CARGO_SYSTEMS.md](docs/CARGO_SYSTEMS.md)
+- [FREIGHT_CONTRACTS.md](docs/FREIGHT_CONTRACTS.md)
+- [PRICING_AND_SCALING.md](docs/PRICING_AND_SCALING.md)
+- [ECONOMIC_RECOVERY.md](docs/ECONOMIC_RECOVERY.md)
+- [V0.0C_ACCEPTANCE.md](docs/acceptance/V0.0C_ACCEPTANCE.md)
