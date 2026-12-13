@@ -26,3 +26,6 @@ All runtime criteria below are planned and unexecuted. P performance and balance
 
 ## Failure and release policy
 Fail closed on invalid commands or corrupt saves; record defects and reproduce locally. Do not treat design review, synthetic tests or an open PR as runtime acceptance. Final release requires approved numerical rules, all applicable runtime tests, platform export verification, accessibility review and documented licensing/privacy decisions.
+
+## v0.0B gate
+[Detailed B acceptance](acceptance/V0.0B_ACCEPTANCE.md) maps TS, LOCO, RS and OM requirements to 16 future runtime scenarios and 14 golden fixtures. Documentation arithmetic checks are not gameplay test results. Preserve AC-01–15.
