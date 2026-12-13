@@ -85,3 +85,7 @@ No mandatory reset, forced online service or paid world may be introduced throug
 ## H.1.1 batch 4
 - DEC-57 (P): full common surcharge at manufacture settlement, issue-only acquisition counter, conversion priced without increment, completion re-quote. Candidate factory50 and rate/upgrade adjustments.
 - DEC-58 (O): ordinary recovery 15min funding reference, severe size-based credit rejected for deliberate-failure incentive; safe practical alternative required.
+
+## H.1.1 batch 4.1
+- DEC-59 (P/O): productive depot envelope candidate rejects count-only credit; zero-cargo fallback and custody rule approval unresolved.
+- DEC-60 (O): normalized cargo rates tested across seven world-gated profiles; passenger and service pacing require further design and research-gated validation.

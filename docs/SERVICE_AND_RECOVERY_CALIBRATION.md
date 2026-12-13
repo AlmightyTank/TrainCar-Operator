@@ -64,3 +64,6 @@ If repaired fully loaded consist fails positive margin or minimum 50% speed, IF-
 
 ## HS-06 — Evidence and release status
 199/199 service reference assertions, 42/42 recovery assertions, 19/19 extension assertions, total 260. Passing assertions include successful detection of a design defect, not passage of severe recovery acceptance. No actual manufacturing job settlement, full strategy trajectory, recovery restart or Godot runtime execution. Current C01-only terrestrial/cosmic calibration not transferable to other fleets until candidate rates/upgrade/service changes tested. Preserve all 18 milestone thresholds and eight-hour free offline cap. Explicit owner review required, v0.0I blocked. 
+
+## H.1.1 batch 4.1
+[Batch 4.1](MIXED_FLEET_AND_RECOVERY_REFINEMENT.md): retain HS-05 rejection, ordinary aid separate from severe depot candidate. Mixed-fleet results and remaining blockers recorded.

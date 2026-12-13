@@ -27,3 +27,6 @@ H.1.1 batch 3 cosmic/frontier reference and specification committed. Batch 4 man
 
 ## H.1.1 batch 4
 H.1.1 batch 4 service and recovery reference audit committed; severe recovery incentive defect and mixed-fleet/service recalibration remain design blockers. Batch 5 approval package must retain these failures; I blocked.
+
+## H.1.1 batch 4.1
+H.1.1 batch 4.1 reference audit committed; severe recovery guarantee and mixed-fleet pacing remain open. Batch 5 cannot approve V2 while these gates remain; I blocked.

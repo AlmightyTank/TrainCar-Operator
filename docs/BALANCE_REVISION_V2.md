@@ -69,3 +69,6 @@ Affected PS-02/03, ECO-01/02/03, TS-04, MF-01/02, UP-01/02, AU-02/03/04, ER-02/I
 
 ## H.1.1 batch 4
 [HS-01–06](SERVICE_AND_RECOVERY_CALIBRATION.md): candidate length-normalized freight rates, capacity50 factory and work reduction, revised counter/quote policy and ordinary recovery assistance. Severe size-based recovery rejected; advanced fleet calibration and final approval pending.
+
+## H.1.1 batch 4.1
+[HSR-01–03](MIXED_FLEET_AND_RECOVERY_REFINEMENT.md): productive depot envelope removes count-only credit in reference but zero-cargo recovery and whole-consist return unproven; seven mixed-fleet trajectories reveal passenger acceleration and service slowdown. No final approval.
