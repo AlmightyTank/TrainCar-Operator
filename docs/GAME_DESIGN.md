@@ -70,3 +70,6 @@ E merged PR #5. See [visual design](VISUAL_DESIGN.md), [stock art](ROLLING_STOCK
 
 ## v0.0G refinement candidate
 F merged PR #6. See [architecture](TECHNICAL_ARCHITECTURE.md), [arithmetic](EXACT_ARITHMETIC.md), [storage](AGGREGATED_TRAIN_STORAGE.md), [simulation](SIMULATION_ENGINE.md), [commands](COMMAND_PROTOCOL.md), [persistence](SAVE_PERSISTENCE.md), [offline](OFFLINE_SETTLEMENT.md), [platforms](PLATFORM_ARCHITECTURE.md), [budgets](PERFORMANCE_BUDGETS.md) and [G acceptance](acceptance/V0.0G_ACCEPTANCE.md). A–F formulas and IDs preserved.
+
+## v0.0H refinement candidate
+G merged PR #7. See [balance](BALANCE_DESIGN.md), [simulations](ECONOMIC_SIMULATIONS.md), [monetization](MONETIZATION.md), [release acceptance](RELEASE_ACCEPTANCE.md), [implementation roadmap](IMPLEMENTATION_ROADMAP.md). Proposed changes are not amendments. Existing A–G values unchanged; pacing and full runtime validation remain open.
