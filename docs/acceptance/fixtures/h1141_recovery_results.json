@@ -1,0 +1,314 @@
+{
+  "result": [
+    {
+      "name": "zero cash",
+      "engines": "1",
+      "cars": "1",
+      "activeEngines": "1",
+      "activeCars": "1",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "speed": "20000",
+      "productiveNetHour": "1803478",
+      "creditRateHour": "1803478",
+      "aid": "602",
+      "cycles": "15",
+      "normalViable": true,
+      "fallback": false,
+      "wholeConsistRestored": true
+    },
+    {
+      "name": "depleted fuel",
+      "engines": "1",
+      "cars": "10",
+      "activeEngines": "1",
+      "activeCars": "10",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "speed": "20000",
+      "productiveNetHour": "18359689",
+      "creditRateHour": "18359689",
+      "aid": "1205",
+      "cycles": "15",
+      "normalViable": true,
+      "fallback": false,
+      "wholeConsistRestored": true
+    },
+    {
+      "name": "degraded engines",
+      "engines": "1",
+      "cars": "10",
+      "activeEngines": "1",
+      "activeCars": "10",
+      "parkedEngines": "0",
+      "parkedCars": "0",
+      "speed": "20000",
+      "productiveNetHour": "18359689",
+      "creditRateHour": "18359689",
+      "aid": "11205",
+      "cycles": "15",
+      "normalViable": true,
+      "fallback": false,
+      "wholeConsistRestored": true
+    },
+    {
+      "name": "overload",
+      "engines": "1",
+      "cars": "1000000",
+      "activeEngines": "1",
+      "activeCars": "12",
+      "parkedEngines": "0",
+      "parkedCars": "999988",
+      "speed": "20000",
+      "productiveNetHour": "22038847",
+      "creditRateHour": "22038847",
+      "aid": "1206",
+      "cycles": "15",
+      "normalViable": false,
+      "fallback": false,
+      "wholeConsistRestored": false
+    },
+    {
+      "name": "engine-only excess",
+      "engines": "1000000",
+      "cars": "0",
+      "activeEngines": "1",
+      "activeCars": "0",
+      "parkedEngines": "999999",
+      "parkedCars": "0",
+      "speed": "20000",
+      "productiveNetHour": "0",
+      "creditRateHour": "0",
+      "aid": "1202",
+      "cycles": "15",
+      "normalViable": false,
+      "fallback": true,
+      "wholeConsistRestored": false
+    },
+    {
+      "name": "excess engines with cargo",
+      "engines": "1000000",
+      "cars": "1",
+      "activeEngines": "1",
+      "activeCars": "1",
+      "parkedEngines": "999999",
+      "parkedCars": "0",
+      "speed": "20000",
+      "productiveNetHour": "1803478",
+      "creditRateHour": "1803478",
+      "aid": "1202",
+      "cycles": "15",
+      "normalViable": false,
+      "fallback": false,
+      "wholeConsistRestored": false
+    },
+    {
+      "name": "astronomical overload",
+      "engines": "1",
+      "cars": "100000000000000000000",
+      "activeEngines": "1",
+      "activeCars": "12",
+      "parkedEngines": "0",
+      "parkedCars": "99999999999999999988",
+      "speed": "20000",
+      "productiveNetHour": "22038847",
+      "creditRateHour": "22038847",
+      "aid": "1206",
+      "cycles": "15",
+      "normalViable": false,
+      "fallback": false,
+      "wholeConsistRestored": false
+    },
+    {
+      "name": "astronomical viable",
+      "engines": "100000000000000000000",
+      "cars": "1000000000000000000000",
+      "activeEngines": "83333333333333333334",
+      "activeCars": "1000000000000000000000",
+      "parkedEngines": "16666666666666666666",
+      "parkedCars": "0",
+      "speed": "20000",
+      "productiveNetHour": "1836570583333333333333309266",
+      "creditRateHour": "1836570583333333333333309266",
+      "aid": "1933805555555555555563024",
+      "cycles": "15",
+      "normalViable": false,
+      "fallback": false,
+      "wholeConsistRestored": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "zero cash owned subset",
+      "ok": true
+    },
+    {
+      "name": "zero cash credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "zero cash funding cycles",
+      "ok": true
+    },
+    {
+      "name": "zero cash no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel owned subset",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel funding cycles",
+      "ok": true
+    },
+    {
+      "name": "depleted fuel no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "degraded engines owned subset",
+      "ok": true
+    },
+    {
+      "name": "degraded engines credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "degraded engines funding cycles",
+      "ok": true
+    },
+    {
+      "name": "degraded engines no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "overload owned subset",
+      "ok": true
+    },
+    {
+      "name": "overload credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "overload funding cycles",
+      "ok": true
+    },
+    {
+      "name": "overload no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "engine-only excess owned subset",
+      "ok": true
+    },
+    {
+      "name": "engine-only excess credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "engine-only excess funding cycles",
+      "ok": true
+    },
+    {
+      "name": "engine-only excess no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "excess engines with cargo owned subset",
+      "ok": true
+    },
+    {
+      "name": "excess engines with cargo credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "excess engines with cargo funding cycles",
+      "ok": true
+    },
+    {
+      "name": "excess engines with cargo no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload owned subset",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload funding cycles",
+      "ok": true
+    },
+    {
+      "name": "astronomical overload no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable owned subset",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable credit bounded by actual net",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable funding cycles",
+      "ok": true
+    },
+    {
+      "name": "astronomical viable no output for engine-only",
+      "ok": true
+    },
+    {
+      "name": "historical cap 1/1",
+      "ok": true
+    },
+    {
+      "name": "historical cap 1/10",
+      "ok": true
+    },
+    {
+      "name": "historical cap 1/100000000000000000000",
+      "ok": true
+    },
+    {
+      "name": "historical cap 1000000/0",
+      "ok": true
+    },
+    {
+      "name": "historical cap 1000000/1",
+      "ok": true
+    },
+    {
+      "name": "engine-only size exploit eliminated",
+      "ok": true
+    },
+    {
+      "name": "extra inactive engines cannot inflate one-car service",
+      "ok": true
+    },
+    {
+      "name": "extra unpowered cargo cannot inflate one-engine service beyond envelope",
+      "ok": true
+    },
+    {
+      "name": "recapture exact and no negative cash",
+      "ok": true
+    }
+  ],
+  "passed": 41,
+  "total": 41,
+  "zeroCargoFallback": {
+    "rate": "0",
+    "positiveCost": true,
+    "result": "FAIL: engine-only train has no productive work under strict no-grant rule; guaranteed recovery requires a defined exception."
+  },
+  "oldEngineOnlyCredit": "1669060967301"
+}
